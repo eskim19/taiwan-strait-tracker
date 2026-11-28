@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-28T07:54:10Z",
+ "updated": "2026-11-28T17:35:40Z",
  "checked": "2026-11-28",
- "duration_sec": 32.4,
+ "duration_sec": 29.4,
  "rolling_days": 14,
- "n_events": 299,
- "n_articles": 337,
+ "n_events": 304,
+ "n_articles": 343,
  "grades": {
-  "D": 141,
-  "B": 12,
-  "C": 145,
+  "B": 13,
+  "D": 146,
+  "C": 144,
   "A": 1
  },
- "cross_language_events": 2,
+ "cross_language_events": 3,
  "tension_error": null,
  "archive_months": [
   "2026-11"
@@ -20,9 +20,9 @@
  "tier_articles": {
   "T1": 10,
   "T2": 150,
-  "T3": 54,
+  "T3": 52,
   "T4": 1,
-  "T5": 102,
+  "T5": 111,
   "TA": 6
  },
  "t1_domains": [
@@ -40,8 +40,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 100,
-   "n_adopted": 16,
+   "n_entries": 60,
+   "n_adopted": 5,
    "newest": "2026-11-26T13:28:30+00:00",
    "stale": false,
    "error": null
@@ -53,9 +53,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 41,
-   "n_adopted": 25,
-   "newest": "2026-11-28T06:45:33+00:00",
+   "n_entries": 46,
+   "n_adopted": 31,
+   "newest": "2026-11-28T14:41:13+00:00",
    "stale": false,
    "error": null
   },
@@ -80,8 +80,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 51,
-   "newest": "2026-11-28T06:57:46+00:00",
+   "n_adopted": 53,
+   "newest": "2026-11-28T14:34:37+00:00",
    "stale": false,
    "error": null
   },
@@ -94,7 +94,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 9,
-   "newest": "2026-11-27T01:49:02+00:00",
+   "newest": "2026-11-27T15:44:00+00:00",
    "stale": false,
    "error": null
   },
@@ -106,8 +106,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 3,
-   "newest": "2026-11-28T05:48:00+00:00",
+   "n_adopted": 2,
+   "newest": "2026-11-28T14:31:00+00:00",
    "stale": false,
    "error": null
   },
@@ -118,9 +118,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 43,
-   "n_adopted": 1,
-   "newest": "2026-11-28T04:41:04+00:00",
+   "n_entries": 52,
+   "n_adopted": 0,
+   "newest": "2026-11-28T14:47:18+00:00",
    "stale": false,
    "error": null
   },
@@ -131,9 +131,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 46,
+   "n_entries": 38,
    "n_adopted": 0,
-   "newest": "2026-11-28T00:00:00+00:00",
+   "newest": "2026-11-29T00:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -146,7 +146,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 2,
-   "newest": "2026-11-28T06:00:13+00:00",
+   "newest": "2026-11-28T16:01:31+00:00",
    "stale": false,
    "error": null
   },
@@ -159,7 +159,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-11-28T06:22:00+00:00",
+   "newest": "2026-11-28T08:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -196,9 +196,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 93,
+   "n_entries": 94,
    "n_adopted": 0,
-   "newest": "2026-11-28T06:39:34+00:00",
+   "newest": "2026-11-28T08:53:50+00:00",
    "stale": false,
    "error": null
   },
@@ -224,7 +224,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-11-28T07:42:09+00:00",
+   "newest": "2026-11-28T17:07:44+00:00",
    "stale": false,
    "error": null
   },
@@ -244,19 +244,19 @@
  ],
  "unrated_domains": [
   {
-   "domain": "n.yam.com",
+   "domain": "today.line.me",
    "n_articles": 6,
-   "sample_title": "【湯紹成專欄】用AI為台海把脈"
+   "sample_title": "台灣地方選舉投票登場 中國機艦船台海周邊活動 | 路透社"
   },
   {
    "domain": "zaobao.com.sg",
-   "n_articles": 5,
-   "sample_title": "30 mainland Chinese military aircraft sorties reported on eve of Taiwan’s local "
+   "n_articles": 6,
+   "sample_title": "Mainland Chinese military flies 33 sorties around Taiwan ahead of local polls"
   },
   {
-   "domain": "today.line.me",
-   "n_articles": 5,
-   "sample_title": "共機選前大舉擾台！疑掛「1400」電碼偽裝美軍 空軍廣播全曝光 | 民視新聞網"
+   "domain": "n.yam.com",
+   "n_articles": 6,
+   "sample_title": "【湯紹成專欄】用AI為台海把脈"
   },
   {
    "domain": "thenewslens.com",
@@ -264,19 +264,24 @@
    "sample_title": "共軍百艘艦艇的無聲部署：從本島防衛走向區域預警，台灣必須擴大情報視野"
   },
   {
-   "domain": "hk.on.cc",
+   "domain": "gvm.com.tw",
    "n_articles": 3,
-   "sample_title": "九合一選舉前夕 解放軍30架次軍機現台海"
+   "sample_title": "台海戰爭一旦爆發，澎湖金門馬祖注定守不住？專家剖析「離島」真正戰略角色"
   },
   {
    "domain": "news.az",
    "n_articles": 2,
-   "sample_title": "Taiwan votes for local leaders amid Chinese military activity around island"
+   "sample_title": "China tests new amphibious landing tactics in military drills near Taiwan"
   },
   {
-   "domain": "en.yenisafak.com",
+   "domain": "moneycontrol.com",
    "n_articles": 2,
-   "sample_title": "After Taiwan buys arms, China holds military drills on southeast coast"
+   "sample_title": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure"
+  },
+  {
+   "domain": "moderndiplomacy.eu",
+   "n_articles": 2,
+   "sample_title": "Taiwan Votes Under Chinese Military Pressure as Beijing Escalates Political Thre"
   },
   {
    "domain": "wisevoter.com",
@@ -287,11 +292,6 @@
    "domain": "upmedia.mg",
    "n_articles": 2,
    "sample_title": "「台灣之盾」攔截9成飛彈！美智庫推演2032台海戰爭 北京受挫竟考慮核打擊"
-  },
-  {
-   "domain": "gvm.com.tw",
-   "n_articles": 2,
-   "sample_title": "中國對台胡蘿蔔與棍棒並用：當台海戰爭成現實風險，台灣準備好了嗎？"
   },
   {
    "domain": "businessinsider.tw",
@@ -309,6 +309,11 @@
    "sample_title": "氣球+共機齊飛 台海壓力升高"
   },
   {
+   "domain": "hk.on.cc",
+   "n_articles": 2,
+   "sample_title": "解放軍9機艦4空飄氣球現台海 台軍監控應處"
+  },
+  {
    "domain": "facebook.com",
    "n_articles": 2,
    "sample_title": "【紐時：輝達晶片流入共軍實驗室 協助攻台研究】 （#大表哥）"
@@ -324,24 +329,19 @@
    "sample_title": "輝達晶片恐成台海作戰研究工具？《紐時》追查阿里巴巴與中國軍方連結"
   },
   {
+   "domain": "open.kg",
+   "n_articles": 1,
+   "sample_title": "China tests new tactics for amphibious landings near Taiwan"
+  },
+  {
+   "domain": "von.gov.ng",
+   "n_articles": 1,
+   "sample_title": "Taiwan Votes Amid Rising Chinese Military, Political Pressure"
+  },
+  {
    "domain": "arise.tv",
    "n_articles": 1,
    "sample_title": "Taiwan Holds Local Elections Amid Fresh Chinese Military Pressure"
-  },
-  {
-   "domain": "innereastreview.com.au",
-   "n_articles": 1,
-   "sample_title": "Taiwan votes in elections as China flexes military"
-  },
-  {
-   "domain": "breakingthenews.net",
-   "n_articles": 1,
-   "sample_title": "Taiwan says 33 Chinese military aircraft detected"
-  },
-  {
-   "domain": "sfg.media",
-   "n_articles": 1,
-   "sample_title": "China Rehearses Potential Invasion of Taiwan Using Civilian Ships"
   }
  ]
 }
