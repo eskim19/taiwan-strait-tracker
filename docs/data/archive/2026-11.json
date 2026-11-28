@@ -1,7 +1,126 @@
 {
  "month": "2026-11",
- "n_events": 640,
+ "n_events": 642,
  "events": [
+  {
+   "id": "evt_20261128_c68ad4",
+   "headline": "美中台博弈／2028台海局勢再掀浪？九合一選後暗影浮現| 美中台關係",
+   "headline_source": "聯合報",
+   "headline_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hbnd6N1FudVdMRTgycnQwRERsaVQzTFU3ZFBpc04zakxtamVERTBRR2I2QllQbnVrUndFdjMteDZaU1BOc0V3eFRzRF9meXJQMGwzVU43dHpUS09fdG85MFZTbE9CQ09URFY1YmY3d2QxTGdRSldaaA?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-11-28T23:00:00Z",
+   "last_seen": "2026-11-28T23:00:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "1740cc0938b559c6"
+    ]
+   },
+   "articles": [
+    {
+     "id": "1740cc0938b559c6",
+     "title": "美中台博弈／2028台海局勢再掀浪？九合一選後暗影浮現| 美中台關係",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hbnd6N1FudVdMRTgycnQwRERsaVQzTFU3ZFBpc04zakxtamVERTBRR2I2QllQbnVrUndFdjMteDZaU1BOc0V3eFRzRF9meXJQMGwzVU43dHpUS09fdG85MFZTbE9CQ09URFY1YmY3d2QxTGdRSldaaA?oc=5",
+     "published": "2026-11-28T23:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "聯合報",
+     "source_domain": "udn.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범파란(친국민당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261128_0811c7",
+   "headline": "外媒關注台灣九合一大選！ NHK聚焦台北選戰及台海局勢",
+   "headline_source": "民視新聞",
+   "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xaFlKenpOanZyTUdCcjBvSTJHckloVDJvNTVGNy1DQ3otSlRKY05kSUR4Q09vX1F0bkZWS3JtMFVtanN4N3pGTXVWUlBuWFhycmtkNkd4NmdnbkoxODdWQQ?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-11-28T22:21:44Z",
+   "last_seen": "2026-11-28T22:21:44Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "65fc70e3745d9362"
+    ]
+   },
+   "articles": [
+    {
+     "id": "65fc70e3745d9362",
+     "title": "外媒關注台灣九合一大選！ NHK聚焦台北選戰及台海局勢",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xaFlKenpOanZyTUdCcjBvSTJHckloVDJvNTVGNy1DQ3otSlRKY05kSUR4Q09vX1F0bkZWS3JtMFVtanN4N3pGTXVWUlBuWFhycmtkNkd4NmdnbkoxODdWQQ?oc=5",
+     "published": "2026-11-28T22:21:44Z",
+     "lang": "zh",
+     "entities": [
+      "taipei",
+      "taiwan_strait"
+     ],
+     "source_name": "民視新聞",
+     "source_domain": "ftvnews.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색 성향",
+     "hedged": false
+    }
+   ]
+  },
   {
    "id": "evt_20261126_cfb38a",
    "headline": "Philippines deploys India’s BrahMos missiles in military exercise amid China-Taiwan tensions",
@@ -819,12 +938,12 @@
     "grade": "C",
     "d_reason": null,
     "grade_label": "단일 출처",
-    "n_originals": 3,
-    "n_unrated": 2,
+    "n_originals": 2,
+    "n_unrated": 1,
     "score": 47.9,
     "n_independent": 1,
-    "n_articles": 3,
-    "n_domains": 3,
+    "n_articles": 4,
+    "n_domains": 4,
     "blocs": [
      "independent",
      "unknown"
@@ -836,7 +955,8 @@
      "최고 등급 주요 일간",
      "2개 언어권에서 확인",
      "정부·군 공식 발표 인용",
-     "미분류 매체 2곳 추가 보도(교차검증 미산입)"
+     "新頭殼 등이 같은 발표 수치를 인용 — 1곳으로 계산",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
     ]
    },
    "perspectives": {
@@ -844,6 +964,7 @@
     "tw_west": [
      "8c17f9637f2ff501",
      "14aba55cc834418f",
+     "bf616b6ebc5018ee",
      "d52814ffd011ff96"
     ]
    },
@@ -878,6 +999,22 @@
      ],
      "source_name": "新頭殼",
      "source_domain": "newtalk.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "bf616b6ebc5018ee",
+     "title": "Taiwan tracks 33 Chinese military aircraft and 12 ships",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaYzFxSk9NTXVaOEtaSVgyaURSVlNOZHpDQm53WHJ6TEw0T25UUmxCREFrX1hWZ0tlckJUTGxTUzREbnp1aWRQOXBUZ0xFSmtQM1ZYRQ?oc=5",
+     "published": "2026-11-28T02:38:00Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Taiwan News",
+     "source_domain": "taiwannews.com.tw",
      "tier": "T2",
      "tier_label": "주요 일간",
      "bloc": "independent",
@@ -1676,7 +1813,7 @@
    ]
   },
   {
-   "id": "evt_20261127_2e5482",
+   "id": "evt_20261127_464f02",
    "headline": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
    "headline_source": "연합뉴스",
    "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82eFBxR2kxSWNoTFFwMHZuS1hkMWs0UGZuZWhFUWlMbGstYXlTRk1zWHlqdXA4S2FSNnVJVFgtM3Y3Y2ZlSnJCZkUzZlBoU2tvZTYyZ2xVMk1CRzNWM3JaQ9IBYEFVX3lxTE82eFBxR2kxSWNoTFFwMHZuS1hkMWs0UGZuZWhFUWlMbGstYXlTRk1zWHlqdXA4S2FSNnVJVFgtM3Y3Y2ZlSnJCZkUzZlBoU2tvZTYyZ2xVMk1CRzNWM3JaQw?oc=5",
@@ -1693,12 +1830,12 @@
     "grade": "A",
     "d_reason": null,
     "grade_label": "검증됨",
-    "n_originals": 7,
-    "n_unrated": 2,
+    "n_originals": 8,
+    "n_unrated": 3,
     "score": 91.1,
     "n_independent": 4,
-    "n_articles": 11,
-    "n_domains": 10,
+    "n_articles": 12,
+    "n_domains": 11,
     "blocs": [
      "independent",
      "unknown"
@@ -1711,7 +1848,7 @@
      "3개 언어권에서 확인",
      "정부·군 공식 발표 인용",
      "民視新聞 등이 같은 발표 수치를 인용 — 1곳으로 계산",
-     "미분류 매체 2곳 추가 보도(교차검증 미산입)"
+     "미분류 매체 3곳 추가 보도(교차검증 미산입)"
     ]
    },
    "perspectives": {
@@ -1724,6 +1861,7 @@
      "46e460a5a41bec55",
      "d3a3589fd7515b21",
      "3ec9c5e6ab304b7e",
+     "20a7db4070eff84f",
      "2cf057ac4c1df168",
      "7da8455ce205d44f",
      "20f646087538cbbd",
@@ -1866,6 +2004,26 @@
      ],
      "source_name": "联合早报",
      "source_domain": "zaobao.com.sg",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "20a7db4070eff84f",
+     "title": "九合一選舉前夕 解放軍30架次軍機現台海",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUHhENmpLVXRLN1kzOWRBTEtkX1R5ZEMxdjM3SDBBRERoTjNTTW9zd2lwYzJnaDZ0Q01UNGxnM19zT2FGQUhSUjRrZS03WDlleUotSDdqQTduMG1Tc2lzSGNzQ0lzZ21NT080TUk5alpxNHhRcjBoc202VkVhRW8tcnJKQktQYVZkdVFv?oc=5",
+     "published": "2026-11-27T08:05:09Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "pla",
+      "taiwan_strait"
+     ],
+     "source_name": "on.cc東網",
+     "source_domain": "hk.on.cc",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
@@ -2019,7 +2177,7 @@
    "id": "evt_20261127_8a2eca",
    "headline": "Ahead of Taiwan Local Elections, China Stages Show of Force with 'Military Aircraft Deployment'",
    "headline_source": "아시아경제",
-   "headline_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FQkNrZTdITVJTVm1fZ3o2Wm9nZDUzbWpJNVV3RG1uV3ZuRDc5VzQzbElLM3pfQnRsSUNrVVVvTjRLcGNlT0NYZjI2ZGFDWlRocUxQLTgwejJDaDB3VDRGNE10UUxqUjRlZnhVdFNrSkUyTU9qMmF3?oc=5",
+   "headline_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UQjhQemE1SlRQVGZ2RDhEMURYSGVRT0pDMDFUY0tGQ08wSmJKZlRuU0Z3OVdYNkVrNTY3QXM3dEpnTDU3eXBTWXdpSnVWcDhqb2hPdzlqZmxNb0lpc3lkR0EyVXY?oc=5",
    "headline_lang": "en",
    "first_seen": "2026-11-27T08:25:10Z",
    "last_seen": "2026-11-27T08:25:10Z",
@@ -2058,7 +2216,7 @@
     {
      "id": "50dcd63c5e586ca5",
      "title": "Ahead of Taiwan Local Elections, China Stages Show of Force with 'Military Aircraft Deployment'",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FQkNrZTdITVJTVm1fZ3o2Wm9nZDUzbWpJNVV3RG1uV3ZuRDc5VzQzbElLM3pfQnRsSUNrVVVvTjRLcGNlT0NYZjI2ZGFDWlRocUxQLTgwejJDaDB3VDRGNE10UUxqUjRlZnhVdFNrSkUyTU9qMmF3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UQjhQemE1SlRQVGZ2RDhEMURYSGVRT0pDMDFUY0tGQ08wSmJKZlRuU0Z3OVdYNkVrNTY3QXM3dEpnTDU3eXBTWXdpSnVWcDhqb2hPdzlqZmxNb0lpc3lkR0EyVXY?oc=5",
      "published": "2026-11-27T08:25:10Z",
      "lang": "en",
      "entities": [],
@@ -4600,12 +4758,12 @@
    ]
   },
   {
-   "id": "evt_20261124_806dfc",
+   "id": "evt_20261125_f86ced",
    "headline": "中國10艦機擾台海 國軍嚴密監控應處",
    "headline_source": "自由時報",
    "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1dnp1WEllRnVHOVItZ3hLQWRjWVFFMFZUbUExTkl5cmpCc3IzZU9wWW1GZGhVdUNOcHlla0NGYkNoR1I1UDVBc2EtTk8yVUJ2U29uSmp0LTN4OVdWRHpmNdIBZkFVX3lxTE1jNVpvdmtxeE15NHFXRFpTbHlBLVN6Tl9hdHM2UmJpWlRMdWdjcHpJLVJYMVVoUTVnS05PNWxLb3p6d2kzUzFoaGljQXZWaENyQktiQmVpZ1R5c0dNcjdzZThIRHRsdw?oc=5",
    "headline_lang": "zh",
-   "first_seen": "2026-11-24T04:40:00Z",
+   "first_seen": "2026-11-25T01:50:00Z",
    "last_seen": "2026-11-25T01:50:00Z",
    "langs": [
     "zh"
@@ -4615,50 +4773,29 @@
     "grade": "C",
     "d_reason": null,
     "grade_label": "단일 출처",
-    "n_originals": 2,
-    "n_unrated": 1,
-    "score": 32.8,
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
     "n_independent": 1,
-    "n_articles": 2,
-    "n_domains": 2,
+    "n_articles": 1,
+    "n_domains": 1,
     "blocs": [
-     "independent",
-     "unknown"
+     "independent"
     ],
     "top_tier": "T2",
     "primary_cited": false,
     "reasons": [
      "독립 출처 1곳",
-     "최고 등급 주요 일간",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+     "최고 등급 주요 일간"
     ]
    },
    "perspectives": {
     "prc": [],
     "tw_west": [
-     "81701bc4684453ba",
      "e9ce2b0f40d7d077"
     ]
    },
    "articles": [
-    {
-     "id": "81701bc4684453ba",
-     "title": "美中台最危險的10個月？《經濟學人》預測：2027台海大限延長了",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGeGNkQnpZNENjc2dQa3B2ZFJ3OVlaU0xQajY2b1Y4cGl2ZzZ2UWlXWU1zM0tCRTRocEtLUU54aEpJclFnc2JRNGtJWlhqUQ?oc=5",
-     "published": "2026-11-24T04:40:00Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "天下雜誌",
-     "source_domain": "cw.com.tw",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
     {
      "id": "e9ce2b0f40d7d077",
      "title": "中國10艦機擾台海 國軍嚴密監控應處",
@@ -8774,13 +8911,13 @@
    ]
   },
   {
-   "id": "evt_20261120_7fdd87",
+   "id": "evt_20261120_6b8578",
    "headline": "Japan PM Sanae Takaichi Gets Low-Key APEC Welcome in China Amid Taiwan Tensions",
    "headline_source": "Latin Times",
    "headline_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNURlQjRRZHRrVVQtZDktWW5ud0ItNlV4MFdlNERvMmVvcG5QdVJMX3VuTWNpTHlld0hMMWdrbFc1bGxvWlJYV0c5RmtkYTZYYmY1Q01ZS09wLTNHaDJxWndzeTJ1Z1NxVXhPSVdpd25nd3d0YTFOYWxPQW4tOFgzUUdR?oc=5",
    "headline_lang": "en",
    "first_seen": "2026-11-20T17:02:31Z",
-   "last_seen": "2026-11-20T19:07:57Z",
+   "last_seen": "2026-11-20T17:02:31Z",
    "langs": [
     "en"
    ],
@@ -8791,10 +8928,10 @@
     "grade_label": "출처 미확인",
     "n_originals": 1,
     "n_unrated": 1,
-    "score": 4.2,
+    "score": 2.1,
     "n_independent": 0,
-    "n_articles": 2,
-    "n_domains": 2,
+    "n_articles": 1,
+    "n_domains": 1,
     "blocs": [
      "unknown"
     ],
@@ -8803,15 +8940,13 @@
     "reasons": [
      "등급표에 없는 매체만 보도",
      "최고 등급 미분류",
-     "Latin Times 원고를 JournalArta 가 전재 — 1곳으로 계산",
      "미분류 매체 1곳 추가 보도(교차검증 미산입)"
     ]
    },
    "perspectives": {
     "prc": [],
     "tw_west": [
-     "f4ccf49b1b057beb",
-     "189d1f1ce58dc732"
+     "f4ccf49b1b057beb"
     ]
    },
    "articles": [
@@ -8824,22 +8959,6 @@
      "entities": [],
      "source_name": "Latin Times",
      "source_domain": "latintimes.com",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "189d1f1ce58dc732",
-     "title": "Sanae Takaichi Gets Muted Welcome in China as Taiwan Tensions Persist",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX19HRi1yNGk2Tkt3Y1piNmsyc1JCSUs5ZEtCck15MEw4OV92SElKN1JkZjVZcE1WeWEwMXJWeTdxcHc2dHBUSXlBNjE3QW1YaFNtaXlveXVXTERTU2VfbW1GX2JIUEVXSDlId2xKRzBmQ1ZxS2lZUkFlX0ZhdGNvLVFXOTYxVF9FOFE?oc=5",
-     "published": "2026-11-20T19:07:57Z",
-     "lang": "en",
-     "entities": [],
-     "source_name": "JournalArta",
-     "source_domain": "journalarta.com",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
