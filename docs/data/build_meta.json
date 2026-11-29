@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-28T23:42:56Z",
- "checked": "2026-11-28",
- "duration_sec": 31.9,
+ "updated": "2026-11-29T07:32:57Z",
+ "checked": "2026-11-29",
+ "duration_sec": 35.2,
  "rolling_days": 14,
- "n_events": 303,
- "n_articles": 342,
+ "n_events": 304,
+ "n_articles": 345,
  "grades": {
-  "C": 145,
+  "D": 146,
   "B": 13,
-  "D": 144,
+  "C": 144,
   "A": 1
  },
  "cross_language_events": 3,
@@ -18,14 +18,15 @@
  ],
  "all_feeds_failed": false,
  "tier_articles": {
-  "T1": 10,
-  "T2": 152,
-  "T3": 50,
+  "T1": 11,
+  "T2": 150,
+  "T3": 56,
   "T4": 1,
-  "T5": 110,
+  "T5": 109,
   "TA": 6
  },
  "t1_domains": [
+  "aljazeera.com",
   "bbc.co.uk",
   "pts.org.tw",
   "reuters.com",
@@ -41,8 +42,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 15,
-   "newest": "2026-11-26T13:28:30+00:00",
+   "n_adopted": 18,
+   "newest": "2026-11-29T03:58:29+00:00",
    "stale": false,
    "error": null
   },
@@ -53,8 +54,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 46,
-   "n_adopted": 31,
+   "n_entries": 42,
+   "n_adopted": 29,
    "newest": "2026-11-28T14:41:13+00:00",
    "stale": false,
    "error": null
@@ -80,8 +81,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 50,
-   "newest": "2026-11-28T23:00:00+00:00",
+   "n_adopted": 58,
+   "newest": "2026-11-29T05:10:00+00:00",
    "stale": false,
    "error": null
   },
@@ -93,8 +94,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 8,
-   "newest": "2026-11-27T01:49:02+00:00",
+   "n_adopted": 6,
+   "newest": "2026-11-29T02:59:52+00:00",
    "stale": false,
    "error": null
   },
@@ -107,7 +108,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 2,
-   "newest": "2026-11-28T23:29:08+00:00",
+   "newest": "2026-11-29T05:12:00+00:00",
    "stale": false,
    "error": null
   },
@@ -118,9 +119,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 55,
+   "n_entries": 59,
    "n_adopted": 0,
-   "newest": "2026-11-28T16:23:26+00:00",
+   "newest": "2026-11-29T05:58:51+00:00",
    "stale": false,
    "error": null
   },
@@ -145,8 +146,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 50,
-   "n_adopted": 2,
-   "newest": "2026-11-28T16:01:31+00:00",
+   "n_adopted": 3,
+   "newest": "2026-11-29T07:00:16+00:00",
    "stale": false,
    "error": null
   },
@@ -159,7 +160,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-11-28T23:18:00+00:00",
+   "newest": "2026-11-29T06:54:00+00:00",
    "stale": false,
    "error": null
   },
@@ -196,9 +197,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 94,
+   "n_entries": 96,
    "n_adopted": 0,
-   "newest": "2026-11-28T08:53:50+00:00",
+   "newest": "2026-11-29T07:27:23+00:00",
    "stale": false,
    "error": null
   },
@@ -211,7 +212,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-11-28T23:14:55+00:00",
+   "newest": "2026-11-29T02:17:31+00:00",
    "stale": false,
    "error": null
   },
@@ -223,8 +224,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 25,
-   "n_adopted": 0,
-   "newest": "2026-11-28T23:37:11+00:00",
+   "n_adopted": 1,
+   "newest": "2026-11-29T06:41:06+00:00",
    "stale": false,
    "error": null
   },
@@ -254,11 +255,6 @@
    "sample_title": "Mainland Chinese military flies 33 sorties around Taiwan ahead of local polls"
   },
   {
-   "domain": "n.yam.com",
-   "n_articles": 6,
-   "sample_title": "【湯紹成專欄】用AI為台海把脈"
-  },
-  {
    "domain": "thenewslens.com",
    "n_articles": 4,
    "sample_title": "共軍百艘艦艇的無聲部署：從本島防衛走向區域預警，台灣必須擴大情報視野"
@@ -269,9 +265,14 @@
    "sample_title": "台海戰爭一旦爆發，澎湖金門馬祖注定守不住？專家剖析「離島」真正戰略角色"
   },
   {
-   "domain": "hk.on.cc",
+   "domain": "n.yam.com",
    "n_articles": 3,
-   "sample_title": "九合一選舉前夕 解放軍30架次軍機現台海"
+   "sample_title": "【湯紹成專欄】用AI為台海把脈"
+  },
+  {
+   "domain": "orientaldaily.on.cc",
+   "n_articles": 2,
+   "sample_title": "解放軍機艦船 台海周邊戰備警巡"
   },
   {
    "domain": "news.az",
@@ -294,11 +295,6 @@
    "sample_title": "China Drills Floating Bridge Landings Near Taiwan"
   },
   {
-   "domain": "upmedia.mg",
-   "n_articles": 2,
-   "sample_title": "「台灣之盾」攔截9成飛彈！美智庫推演2032台海戰爭 北京受挫竟考慮核打擊"
-  },
-  {
    "domain": "businessinsider.tw",
    "n_articles": 2,
    "sample_title": "臺灣東部連 3 天偵獲共軍直升機 最新通報僅這 1 架次共機"
@@ -312,6 +308,11 @@
    "domain": "reader.turnnewsapp.com",
    "n_articles": 2,
    "sample_title": "氣球+共機齊飛 台海壓力升高"
+  },
+  {
+   "domain": "hk.on.cc",
+   "n_articles": 2,
+   "sample_title": "解放軍9機艦4空飄氣球現台海 台軍監控應處"
   },
   {
    "domain": "facebook.com",
@@ -329,19 +330,19 @@
    "sample_title": "輝達晶片恐成台海作戰研究工具？《紐時》追查阿里巴巴與中國軍方連結"
   },
   {
-   "domain": "open.kg",
+   "domain": "chinadailyasia.com",
    "n_articles": 1,
-   "sample_title": "China tests new tactics for amphibious landings near Taiwan"
+   "sample_title": "Mainland: People across Taiwan Strait share aspiration for exchanges, cooperatio"
   },
   {
-   "domain": "von.gov.ng",
+   "domain": "news.rthk.hk",
    "n_articles": 1,
-   "sample_title": "Taiwan Votes Amid Rising Chinese Military, Political Pressure"
+   "sample_title": "國台辦︰兩岸同胞對加強交流合作及維護台海和平穩定有共同期盼"
   },
   {
-   "domain": "arise.tv",
+   "domain": "metrohk.com.hk",
    "n_articles": 1,
-   "sample_title": "Taiwan Holds Local Elections Amid Fresh Chinese Military Pressure"
+   "sample_title": "國台辦：兩岸同胞盼交流合作 維護台海和平"
   }
  ]
 }
