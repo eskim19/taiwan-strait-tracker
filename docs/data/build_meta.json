@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T07:32:57Z",
+ "updated": "2026-11-29T17:54:54Z",
  "checked": "2026-11-29",
- "duration_sec": 35.2,
+ "duration_sec": 32.1,
  "rolling_days": 14,
- "n_events": 304,
- "n_articles": 345,
+ "n_events": 298,
+ "n_articles": 338,
  "grades": {
-  "D": 146,
-  "B": 13,
+  "D": 140,
   "C": 144,
+  "B": 13,
   "A": 1
  },
  "cross_language_events": 3,
@@ -19,10 +19,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 11,
-  "T2": 150,
-  "T3": 56,
+  "T2": 148,
+  "T3": 54,
   "T4": 1,
-  "T5": 109,
+  "T5": 105,
   "TA": 6
  },
  "t1_domains": [
@@ -41,8 +41,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 100,
-   "n_adopted": 18,
+   "n_entries": 62,
+   "n_adopted": 6,
    "newest": "2026-11-29T03:58:29+00:00",
    "stale": false,
    "error": null
@@ -54,8 +54,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 42,
-   "n_adopted": 29,
+   "n_entries": 44,
+   "n_adopted": 30,
    "newest": "2026-11-28T14:41:13+00:00",
    "stale": false,
    "error": null
@@ -81,8 +81,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 58,
-   "newest": "2026-11-29T05:10:00+00:00",
+   "n_adopted": 55,
+   "newest": "2026-11-29T14:32:06+00:00",
    "stale": false,
    "error": null
   },
@@ -94,8 +94,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 6,
-   "newest": "2026-11-29T02:59:52+00:00",
+   "n_adopted": 9,
+   "newest": "2026-11-29T16:21:09+00:00",
    "stale": false,
    "error": null
   },
@@ -107,8 +107,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 2,
-   "newest": "2026-11-29T05:12:00+00:00",
+   "n_adopted": 1,
+   "newest": "2026-11-29T14:31:00+00:00",
    "stale": false,
    "error": null
   },
@@ -119,9 +119,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 59,
+   "n_entries": 48,
    "n_adopted": 0,
-   "newest": "2026-11-29T05:58:51+00:00",
+   "newest": "2026-11-29T12:20:15+00:00",
    "stale": false,
    "error": null
   },
@@ -132,9 +132,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 38,
+   "n_entries": 48,
    "n_adopted": 0,
-   "newest": "2026-11-29T00:00:00+00:00",
+   "newest": "2026-11-30T00:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -147,7 +147,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 3,
-   "newest": "2026-11-29T07:00:16+00:00",
+   "newest": "2026-11-29T15:00:12+00:00",
    "stale": false,
    "error": null
   },
@@ -160,7 +160,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-11-29T06:54:00+00:00",
+   "newest": "2026-11-29T12:07:00+00:00",
    "stale": false,
    "error": null
   },
@@ -199,7 +199,7 @@
    "http": 200,
    "n_entries": 96,
    "n_adopted": 0,
-   "newest": "2026-11-29T07:27:23+00:00",
+   "newest": "2026-11-29T09:41:33+00:00",
    "stale": false,
    "error": null
   },
@@ -224,8 +224,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 25,
-   "n_adopted": 1,
-   "newest": "2026-11-29T06:41:06+00:00",
+   "n_adopted": 0,
+   "newest": "2026-11-29T17:35:01+00:00",
    "stale": false,
    "error": null
   },
@@ -260,14 +260,14 @@
    "sample_title": "共軍百艘艦艇的無聲部署：從本島防衛走向區域預警，台灣必須擴大情報視野"
   },
   {
-   "domain": "gvm.com.tw",
-   "n_articles": 3,
-   "sample_title": "台海戰爭一旦爆發，澎湖金門馬祖注定守不住？專家剖析「離島」真正戰略角色"
-  },
-  {
    "domain": "n.yam.com",
    "n_articles": 3,
    "sample_title": "【湯紹成專欄】用AI為台海把脈"
+  },
+  {
+   "domain": "gvm.com.tw",
+   "n_articles": 2,
+   "sample_title": "台海戰爭一旦爆發，澎湖金門馬祖注定守不住？專家剖析「離島」真正戰略角色"
   },
   {
    "domain": "orientaldaily.on.cc",
@@ -310,19 +310,9 @@
    "sample_title": "氣球+共機齊飛 台海壓力升高"
   },
   {
-   "domain": "hk.on.cc",
-   "n_articles": 2,
-   "sample_title": "解放軍9機艦4空飄氣球現台海 台軍監控應處"
-  },
-  {
    "domain": "facebook.com",
    "n_articles": 2,
    "sample_title": "【紐時：輝達晶片流入共軍實驗室 協助攻台研究】 （#大表哥）"
-  },
-  {
-   "domain": "businesstoday.com.tw",
-   "n_articles": 2,
-   "sample_title": "輝達晶片被爆流入共軍攻台實驗室！紐時追查與阿里巴巴有關聯：對華府來說是最糟的噩夢"
   },
   {
    "domain": "news.cnyes.com",
@@ -343,6 +333,16 @@
    "domain": "metrohk.com.hk",
    "n_articles": 1,
    "sample_title": "國台辦：兩岸同胞盼交流合作 維護台海和平"
+  },
+  {
+   "domain": "open.kg",
+   "n_articles": 1,
+   "sample_title": "China tests new tactics for amphibious landings near Taiwan"
+  },
+  {
+   "domain": "von.gov.ng",
+   "n_articles": 1,
+   "sample_title": "Taiwan Votes Amid Rising Chinese Military, Political Pressure"
   }
  ]
 }
