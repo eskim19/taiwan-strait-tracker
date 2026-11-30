@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T00:21:46Z",
+ "updated": "2026-11-30T13:47:35Z",
  "checked": "2026-11-30",
- "duration_sec": 30.6,
+ "duration_sec": 31.7,
  "rolling_days": 14,
- "n_events": 299,
- "n_articles": 338,
+ "n_events": 304,
+ "n_articles": 345,
  "grades": {
-  "C": 147,
-  "D": 138,
+  "D": 150,
+  "C": 140,
   "B": 13,
   "A": 1
  },
@@ -19,10 +19,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 11,
-  "T2": 151,
-  "T3": 54,
+  "T2": 145,
+  "T3": 60,
   "T4": 1,
-  "T5": 102,
+  "T5": 107,
   "TA": 6
  },
  "t1_domains": [
@@ -38,14 +38,14 @@
    "id": "gn_en",
    "name": "Google News (영어)",
    "critical": true,
-   "status": "ok",
-   "health": "ok",
-   "http": 200,
-   "n_entries": 100,
-   "n_adopted": 18,
-   "newest": "2026-11-29T03:58:29+00:00",
+   "status": "error",
+   "health": "error",
+   "http": 429,
+   "n_entries": 0,
+   "n_adopted": 0,
+   "newest": null,
    "stale": false,
-   "error": null
+   "error": "HTTP 429"
   },
   {
    "id": "gn_en_mil",
@@ -54,9 +54,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 42,
-   "n_adopted": 29,
-   "newest": "2026-11-28T14:41:13+00:00",
+   "n_entries": 36,
+   "n_adopted": 26,
+   "newest": "2026-11-30T11:55:35+00:00",
    "stale": false,
    "error": null
   },
@@ -67,9 +67,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 59,
+   "n_entries": 60,
    "n_adopted": 4,
-   "newest": "2026-11-27T09:05:48+00:00",
+   "newest": "2026-11-29T10:09:00+00:00",
    "stale": false,
    "error": null
   },
@@ -81,8 +81,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 62,
-   "newest": "2026-11-29T23:35:51+00:00",
+   "n_adopted": 55,
+   "newest": "2026-11-30T13:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -94,8 +94,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 7,
-   "newest": "2026-11-29T16:21:09+00:00",
+   "n_adopted": 8,
+   "newest": "2026-11-30T12:33:09+00:00",
    "stale": false,
    "error": null
   },
@@ -107,8 +107,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 1,
-   "newest": "2026-11-29T23:42:00+00:00",
+   "n_adopted": 10,
+   "newest": "2026-11-30T12:40:46+00:00",
    "stale": false,
    "error": null
   },
@@ -119,9 +119,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 48,
+   "n_entries": 67,
    "n_adopted": 0,
-   "newest": "2026-11-29T12:20:15+00:00",
+   "newest": "2026-11-30T12:39:24+00:00",
    "stale": false,
    "error": null
   },
@@ -147,7 +147,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 3,
-   "newest": "2026-11-30T00:07:00+00:00",
+   "newest": "2026-11-30T13:43:59+00:00",
    "stale": false,
    "error": null
   },
@@ -160,7 +160,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-11-29T23:30:00+00:00",
+   "newest": "2026-11-30T11:07:00+00:00",
    "stale": false,
    "error": null
   },
@@ -197,9 +197,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 95,
+   "n_entries": 103,
    "n_adopted": 0,
-   "newest": "2026-11-30T00:02:44+00:00",
+   "newest": "2026-11-30T11:18:18+00:00",
    "stale": false,
    "error": null
   },
@@ -210,9 +210,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 17,
+   "n_entries": 16,
    "n_adopted": 0,
-   "newest": "2026-11-29T23:19:35+00:00",
+   "newest": "2026-11-30T10:17:10+00:00",
    "stale": false,
    "error": null
   },
@@ -225,7 +225,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-11-29T23:19:13+00:00",
+   "newest": "2026-11-30T13:32:07+00:00",
    "stale": false,
    "error": null
   },
@@ -246,8 +246,8 @@
  "unrated_domains": [
   {
    "domain": "today.line.me",
-   "n_articles": 6,
-   "sample_title": "台灣地方選舉投票登場 中國機艦船台海周邊活動 | 路透社"
+   "n_articles": 7,
+   "sample_title": "2027世界巨變？「盲眼龍婆」預言瘋傳 人類獲超能力、台海恐爆衝突 | CTWANT"
   },
   {
    "domain": "zaobao.com.sg",
@@ -260,9 +260,24 @@
    "sample_title": "共軍百艘艦艇的無聲部署：從本島防衛走向區域預警，台灣必須擴大情報視野"
   },
   {
+   "domain": "cmoney.tw",
+   "n_articles": 3,
+   "sample_title": "獨家》選後又來！共機多點滋擾台海無人機現蹤海峽中線- 股市爆料同學會"
+  },
+  {
+   "domain": "wisevoter.com",
+   "n_articles": 3,
+   "sample_title": "Taiwan Tracks PLA Aircraft, Ships Near Island"
+  },
+  {
    "domain": "n.yam.com",
    "n_articles": 3,
    "sample_title": "【湯紹成專欄】用AI為台海把脈"
+  },
+  {
+   "domain": "worldjournal.com",
+   "n_articles": 2,
+   "sample_title": "雙城論壇年底登場 學者：順利舉行可讓台海緊張降溫"
   },
   {
    "domain": "gvm.com.tw",
@@ -275,11 +290,6 @@
    "sample_title": "解放軍機艦船 台海周邊戰備警巡"
   },
   {
-   "domain": "news.az",
-   "n_articles": 2,
-   "sample_title": "China tests new amphibious landing tactics in military drills near Taiwan"
-  },
-  {
    "domain": "moneycontrol.com",
    "n_articles": 2,
    "sample_title": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure"
@@ -290,19 +300,14 @@
    "sample_title": "Taiwan Votes Under Chinese Military Pressure as Beijing Escalates Political Thre"
   },
   {
-   "domain": "wisevoter.com",
+   "domain": "hk.on.cc",
    "n_articles": 2,
-   "sample_title": "China Drills Floating Bridge Landings Near Taiwan"
+   "sample_title": "九合一選舉前夕 解放軍30架次軍機現台海"
   },
   {
    "domain": "businessinsider.tw",
    "n_articles": 2,
    "sample_title": "臺灣東部連 3 天偵獲共軍直升機 最新通報僅這 1 架次共機"
-  },
-  {
-   "domain": "cmoney.tw",
-   "n_articles": 2,
-   "sample_title": "2377 微星 - 五星连珠王者劫点：习近平可能发动台海战争(组图) - 股市爆料同學會"
   },
   {
    "domain": "reader.turnnewsapp.com",
@@ -320,29 +325,24 @@
    "sample_title": "輝達晶片恐成台海作戰研究工具？《紐時》追查阿里巴巴與中國軍方連結"
   },
   {
-   "domain": "chinadailyasia.com",
+   "domain": "marineinsight.com",
    "n_articles": 1,
-   "sample_title": "Mainland: People across Taiwan Strait share aspiration for exchanges, cooperatio"
+   "sample_title": "Chinese Military Links 8 Civilian Ships Into 800-Metre Floating Bridge In Taiwan"
+  },
+  {
+   "domain": "gcaptain.com",
+   "n_articles": 1,
+   "sample_title": "Taiwan Condemns Post-election Chinese Coast Guard Patrol"
+  },
+  {
+   "domain": "cw.com.tw",
+   "n_articles": 1,
+   "sample_title": "2027十大預測：台海危機、AI債務誰先爆？超級聖嬰影響多大？經濟學人獨家2027全球大趨勢"
   },
   {
    "domain": "news.rthk.hk",
    "n_articles": 1,
    "sample_title": "國台辦︰兩岸同胞對加強交流合作及維護台海和平穩定有共同期盼"
-  },
-  {
-   "domain": "metrohk.com.hk",
-   "n_articles": 1,
-   "sample_title": "國台辦：兩岸同胞盼交流合作 維護台海和平"
-  },
-  {
-   "domain": "open.kg",
-   "n_articles": 1,
-   "sample_title": "China tests new tactics for amphibious landings near Taiwan"
-  },
-  {
-   "domain": "von.gov.ng",
-   "n_articles": 1,
-   "sample_title": "Taiwan Votes Amid Rising Chinese Military, Political Pressure"
   }
  ]
 }
