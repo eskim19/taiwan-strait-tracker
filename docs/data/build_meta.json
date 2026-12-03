@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-02T02:41:01Z",
- "checked": "2026-12-02",
- "duration_sec": 35.1,
+ "updated": "2026-12-03T02:24:56Z",
+ "checked": "2026-12-03",
+ "duration_sec": 33.4,
  "rolling_days": 14,
- "n_events": 292,
- "n_articles": 326,
+ "n_events": 293,
+ "n_articles": 325,
  "grades": {
-  "C": 127,
-  "D": 153,
-  "B": 12
+  "C": 124,
+  "D": 158,
+  "B": 11
  },
- "cross_language_events": 2,
+ "cross_language_events": 1,
  "tension_error": null,
  "archive_months": [
   "2026-11",
@@ -18,18 +18,17 @@
  ],
  "all_feeds_failed": false,
  "tier_articles": {
-  "T1": 8,
-  "T2": 126,
-  "T3": 62,
-  "T4": 4,
-  "T5": 107,
+  "T1": 7,
+  "T2": 122,
+  "T3": 66,
+  "T4": 6,
+  "T5": 106,
   "TA": 5
  },
  "t1_domains": [
   "aljazeera.com",
   "reuters.com",
-  "rfi.fr",
-  "yna.co.kr"
+  "rfi.fr"
  ],
  "feeds": [
   {
@@ -39,9 +38,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 59,
-   "n_adopted": 5,
-   "newest": "2026-11-29T03:58:29+00:00",
+   "n_entries": 63,
+   "n_adopted": 8,
+   "newest": "2026-12-02T10:35:34+00:00",
    "stale": false,
    "error": null
   },
@@ -52,9 +51,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 25,
-   "n_adopted": 18,
-   "newest": "2026-12-01T16:40:32+00:00",
+   "n_entries": 29,
+   "n_adopted": 21,
+   "newest": "2026-12-02T21:19:21+00:00",
    "stale": false,
    "error": null
   },
@@ -65,9 +64,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 100,
-   "n_adopted": 9,
-   "newest": "2026-12-01T06:43:03+00:00",
+   "n_entries": 61,
+   "n_adopted": 1,
+   "newest": "2026-12-03T00:00:01+00:00",
    "stale": false,
    "error": null
   },
@@ -79,8 +78,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 50,
-   "newest": "2026-12-02T02:37:00+00:00",
+   "n_adopted": 54,
+   "newest": "2026-12-03T01:48:08+00:00",
    "stale": false,
    "error": null
   },
@@ -92,8 +91,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 7,
-   "newest": "2026-12-01T11:05:00+00:00",
+   "n_adopted": 9,
+   "newest": "2026-12-02T15:35:00+00:00",
    "stale": false,
    "error": null
   },
@@ -105,8 +104,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 8,
-   "newest": "2026-12-02T02:37:44+00:00",
+   "n_adopted": 13,
+   "newest": "2026-12-03T01:57:35+00:00",
    "stale": false,
    "error": null
   },
@@ -117,9 +116,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 47,
+   "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-01T13:01:52+00:00",
+   "newest": "2026-12-03T01:11:25+00:00",
    "stale": false,
    "error": null
   },
@@ -130,9 +129,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 50,
+   "n_entries": 49,
    "n_adopted": 0,
-   "newest": "2026-12-02T00:00:00+00:00",
+   "newest": "2026-12-03T00:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -145,7 +144,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-02T01:00:15+00:00",
+   "newest": "2026-12-03T01:00:16+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +157,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-02T02:24:00+00:00",
+   "newest": "2026-12-03T02:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -170,8 +169,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 10,
-   "n_adopted": 5,
-   "newest": "2026-11-30T19:56:52+00:00",
+   "n_adopted": 4,
+   "newest": "2026-12-02T20:36:53+00:00",
    "stale": false,
    "error": null
   },
@@ -195,9 +194,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 103,
+   "n_entries": 99,
    "n_adopted": 0,
-   "newest": "2026-12-02T02:37:16+00:00",
+   "newest": "2026-12-03T02:15:28+00:00",
    "stale": false,
    "error": null
   },
@@ -208,9 +207,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 16,
+   "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-01T14:11:21+00:00",
+   "newest": "2026-12-03T02:03:12+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +222,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-02T01:53:44+00:00",
+   "newest": "2026-12-03T01:45:39+00:00",
    "stale": false,
    "error": null
   },
@@ -232,19 +231,19 @@
    "name": "Global Taiwan Institute",
    "critical": false,
    "status": "ok",
-   "health": "ok",
+   "health": "stale",
    "http": 200,
    "n_entries": 10,
    "n_adopted": 2,
    "newest": "2026-11-24T19:54:56+00:00",
-   "stale": false,
+   "stale": true,
    "error": null
   }
  ],
  "unrated_domains": [
   {
    "domain": "today.line.me",
-   "n_articles": 7,
+   "n_articles": 6,
    "sample_title": "國軍嚴密掌握臺海周邊動態 未發現共軍演訓異常徵候 | 青年日報"
   },
   {
@@ -253,9 +252,9 @@
    "sample_title": "Mainland Chinese military flies 33 sorties around Taiwan ahead of local polls"
   },
   {
-   "domain": "thenewslens.com",
+   "domain": "cmoney.tw",
    "n_articles": 4,
-   "sample_title": "共軍百艘艦艇的無聲部署：從本島防衛走向區域預警，台灣必須擴大情報視野"
+   "sample_title": "2330 台積電 - 專家推演台海危機4大情境日本經濟恐遭連鎖衝擊「半導體供應鏈失靈」 - 股市爆料同學會"
   },
   {
    "domain": "moneycontrol.com",
@@ -268,14 +267,19 @@
    "sample_title": "老美會協防台灣？矽谷精英談台海危機，揭美國真正盤算"
   },
   {
-   "domain": "cmoney.tw",
-   "n_articles": 3,
-   "sample_title": "獨家》選後又來！共機多點滋擾台海無人機現蹤海峽中線- 股市爆料同學會"
-  },
-  {
    "domain": "wisevoter.com",
    "n_articles": 3,
    "sample_title": "Taiwan Tracks PLA Aircraft, Ships Near Island"
+  },
+  {
+   "domain": "thenewslens.com",
+   "n_articles": 3,
+   "sample_title": "共軍百艘艦艇的無聲部署：從本島防衛走向區域預警，台灣必須擴大情報視野"
+  },
+  {
+   "domain": "upmedia.mg",
+   "n_articles": 2,
+   "sample_title": "彭博：美國能否有效介入台海衝突 菲律賓下任總統將是關鍵"
   },
   {
    "domain": "ctee.com.tw",
@@ -293,6 +297,11 @@
    "sample_title": "解放軍機艦船 台海周邊戰備警巡"
   },
   {
+   "domain": "moderndiplomacy.eu",
+   "n_articles": 2,
+   "sample_title": "Taiwan Votes Under Chinese Military Pressure as Beijing Escalates Political Thre"
+  },
+  {
    "domain": "n.yam.com",
    "n_articles": 2,
    "sample_title": "【湯紹成專欄】用AI為台海把脈"
@@ -301,11 +310,6 @@
    "domain": "reader.turnnewsapp.com",
    "n_articles": 2,
    "sample_title": "氣球+共機齊飛 台海壓力升高"
-  },
-  {
-   "domain": "news.cnyes.com",
-   "n_articles": 2,
-   "sample_title": "輝達晶片恐成台海作戰研究工具？《紐時》追查阿里巴巴與中國軍方連結"
   },
   {
    "domain": "thesun.co.uk",
@@ -328,19 +332,14 @@
    "sample_title": "獨家／美加學者兵推揭台海攻防真相：共軍難破正面灘頭 恐改奪「麥寮港」破局"
   },
   {
-   "domain": "babushahi.com",
+   "domain": "news.wearn.com",
    "n_articles": 1,
-   "sample_title": "China’s military pressure continues as Taiwan’s DPP scores election gains"
+   "sample_title": "專家推演台海危機4大情境 日本經濟恐遭連鎖衝擊"
   },
   {
-   "domain": "wtvbam.com",
+   "domain": "mnews.tw",
    "n_articles": 1,
-   "sample_title": "China hosts Taiwan opposition after election setback, repeats call for ‘reunific"
-  },
-  {
-   "domain": "businessupturn.com",
-   "n_articles": 1,
-   "sample_title": "China’s New Taiwan Invasion Drill Tests Civilian Shipping Strategy, Raising Fres"
+   "sample_title": "專家推演台海危機4大情境 恐連鎖衝擊日本經濟"
   }
  ]
 }
