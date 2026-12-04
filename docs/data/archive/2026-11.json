@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "n_events": 694,
+ "n_events": 697,
  "events": [
   {
    "id": "evt_20261130_0284a7",
@@ -1353,6 +1353,63 @@
    ]
   },
   {
+   "id": "evt_20261130_a14c45",
+   "headline": "Taiwan tracks 10 Chinese ships, 3 military aircraft",
+   "headline_source": "Taiwan News",
+   "headline_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1udDdPTEFHeVVuSVdqbVF0RTdRY2VZbGhHMVI2SmVqOTR2THpxenFnb3AzNlR3NVRBTU1fT3g3eGwtaVVlbE9QeFNlX2NHZ05LTWUwaw?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-11-30T01:54:00Z",
+   "last_seen": "2026-11-30T01:54:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "0aa8d1723aeb6cd2"
+    ]
+   },
+   "articles": [
+    {
+     "id": "0aa8d1723aeb6cd2",
+     "title": "Taiwan tracks 10 Chinese ships, 3 military aircraft",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1udDdPTEFHeVVuSVdqbVF0RTdRY2VZbGhHMVI2SmVqOTR2THpxenFnb3AzNlR3NVRBTU1fT3g3eGwtaVVlbE9QeFNlX2NHZ05LTWUwaw?oc=5",
+     "published": "2026-11-30T01:54:00Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Taiwan News",
+     "source_domain": "taiwannews.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261129_34ab3d",
    "headline": "Tu-95老熊不死現蹤台海 冷戰傳奇轟炸機藏何戰略玄機？",
    "headline_source": "聯合報",
@@ -1869,8 +1926,7 @@
    "perspectives": {
     "prc": [
      "392b2b1aad00736f",
-     "0cdc176191e0768b",
-     "1e47b22994b68ea2"
+     "0cdc176191e0768b"
     ],
     "tw_west": [
      "e106cc1168e49e6d",
@@ -1933,24 +1989,6 @@
      "hedged": false
     },
     {
-     "id": "1e47b22994b68ea2",
-     "title": "People across Taiwan Strait share aspiration for exchanges and cooperation, says mainland spokesperson",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORDhvLVZVYnc3SzFua0ZEaVRRZENKUDRia2FaMndRdi1LMFpfZng4R1NJdUN3MTRHX0t6TW9MRU5Hc2ZVYnVrMklwQnJhUGpQaXpkZDFxQWVZQWhPTjhpVVk5VFFUa0RjTWVxUkttOVQ1NVVhdnV5WnNyWUFVb29GOWxHSjRXV2tFbFkzTjZteEh0VVhXb1lkMVJIZnpPd0R0bjNCNFBCeW9FdkpPTFZMSHp2TzVfLV9LeWRwNThqTzhZUQ?oc=5",
-     "published": "2026-11-29T02:59:52Z",
-     "lang": "en",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "CGTN",
-     "source_domain": "cgtn.com",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "중국 국영 방송",
-     "hedged": false
-    },
-    {
      "id": "eaf9248dee8d327b",
      "title": "Mainland: People across Taiwan Strait share aspiration for exchanges, cooperation",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VTnh1UEc3R3haU3h3RFdTdWRIRFJsZFI0NUxqOVl5V1FmSmZpcEUtUTU4MWpzRUFBMFNtdVM1cFU5ZlpPejJYU1piS25ZLXVrdmQwZUhFaEE?oc=5",
@@ -1965,6 +2003,63 @@
      "tier_label": "미분류",
      "bloc": "unknown",
      "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261129_80eb3e",
+   "headline": "Taiwan tracks 13 Chinese ships, no military aircraft",
+   "headline_source": "Taiwan News",
+   "headline_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NDc1bFl4LUw0d3VDcGNtMmJqRnpIaVF0Z3d6ZGlJcUt2bGE2bU15bHlDX2EyTnJZOWN4cUgyZFVkM3BZa1VrN2ZZTnVoODFaT01vSw?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-11-29T03:37:00Z",
+   "last_seen": "2026-11-29T03:37:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "a31fedbc4af0fcf7"
+    ]
+   },
+   "articles": [
+    {
+     "id": "a31fedbc4af0fcf7",
+     "title": "Taiwan tracks 13 Chinese ships, no military aircraft",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NDc1bFl4LUw0d3VDcGNtMmJqRnpIaVF0Z3d6ZGlJcUt2bGE2bU15bHlDX2EyTnJZOWN4cUgyZFVkM3BZa1VrN2ZZTnVoODFaT01vSw?oc=5",
+     "published": "2026-11-29T03:37:00Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Taiwan News",
+     "source_domain": "taiwannews.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
      "bias": null,
      "hedged": false
     }
@@ -2575,7 +2670,7 @@
    "id": "evt_20261128_2b7caf",
    "headline": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure are shaping the stakes",
    "headline_source": "Moneycontrol.com",
-   "headline_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZkNYMWlXNnF3WGlvdUcyVngzV01HVmJFb3FqTDJHeUZQMjNlb3V5TGU0ZG5xVFlKYm9CQ3RWb1Fsd2RjQXdWZF9kRERLSEVjRmVab3hLR2pQQ0IteW1GZ1RDX3I4RzNjNldDT1ZRVnVPWkFyc1R4bUs4QWJyQ0JXSEI1aE1MWGhxRzVUcUNVVTltZXl5MnZBNWtEUXZVcHFzSmpsaG9WQmQwc3UtVDFJOU5INHpCWVhFbDUzNm92U1RFQWlzODdUSkExOFpwbXhTTTIwU0hoV2tqQUhoUlhxVnlWdC13ajVzXzlidTN0bHE?oc=5",
+   "headline_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZkNYMWlXNnF3WGlvdUcyVngzV01HVmJFb3FqTDJHeUZQMjNlb3V5TGU0ZG5xVFlKYm9CQ3RWb1Fsd2RjQXdWZF9kRERLSEVjRmVab3hLR2pQQ0IteW1GZ1RDX3I4RzNjNldDT1ZRVnVPWkFyc1R4bUs4QWJyQ0JXSEI1aE1MWGhxRzVUcUNVVTltZXl5MnZBNWtEUXZVcHFzSmpsaG9WQmQwc3UtVDFJOU5INHpCWVhFbDUzNm92U1RFQWlzODdUSkExOFpwbXhTTTIwU0hoV2tqQUhoUlhxVnlWdC13ajVzXzlidTN0bHHSAfYBQVVfeXFMTUZxVDJTSzZ2QThVWWRfTkpmWjY4ckt3OGtkLVdJeWhWcVRJa2p2QzNLbGRIQ3p4TnBGNzFJX3RmeG1tOU5IdmVrMXhpYkt3bjBMQVh1OUJUZ1k2OWhjOHVJNkloT2VxNUdXZ3RpWTFFUXlDcVBsNkpGTUxmRTZLZFYxcjNqV1J2ZWlBbzNhNG9SYjMwNmFRbWVPUklUREsxTzduSGNZTFhYeFI1TFdUNXZXR1JRdGE0Z1JLNk5LcUdWVExTbTBrdUVIM0huRHk2TG8xeDE4dS1Dck9pT3RkYU9aQVlxcmtZYTJQeG9ZRVdidjhmX01B?oc=5",
    "headline_lang": "en",
    "first_seen": "2026-11-28T13:26:06Z",
    "last_seen": "2026-11-28T13:26:06Z",
@@ -2614,7 +2709,7 @@
     {
      "id": "4a92af18e629e5bf",
      "title": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure are shaping the stakes",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZkNYMWlXNnF3WGlvdUcyVngzV01HVmJFb3FqTDJHeUZQMjNlb3V5TGU0ZG5xVFlKYm9CQ3RWb1Fsd2RjQXdWZF9kRERLSEVjRmVab3hLR2pQQ0IteW1GZ1RDX3I4RzNjNldDT1ZRVnVPWkFyc1R4bUs4QWJyQ0JXSEI1aE1MWGhxRzVUcUNVVTltZXl5MnZBNWtEUXZVcHFzSmpsaG9WQmQwc3UtVDFJOU5INHpCWVhFbDUzNm92U1RFQWlzODdUSkExOFpwbXhTTTIwU0hoV2tqQUhoUlhxVnlWdC13ajVzXzlidTN0bHE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZkNYMWlXNnF3WGlvdUcyVngzV01HVmJFb3FqTDJHeUZQMjNlb3V5TGU0ZG5xVFlKYm9CQ3RWb1Fsd2RjQXdWZF9kRERLSEVjRmVab3hLR2pQQ0IteW1GZ1RDX3I4RzNjNldDT1ZRVnVPWkFyc1R4bUs4QWJyQ0JXSEI1aE1MWGhxRzVUcUNVVTltZXl5MnZBNWtEUXZVcHFzSmpsaG9WQmQwc3UtVDFJOU5INHpCWVhFbDUzNm92U1RFQWlzODdUSkExOFpwbXhTTTIwU0hoV2tqQUhoUlhxVnlWdC13ajVzXzlidTN0bHHSAfYBQVVfeXFMTUZxVDJTSzZ2QThVWWRfTkpmWjY4ckt3OGtkLVdJeWhWcVRJa2p2QzNLbGRIQ3p4TnBGNzFJX3RmeG1tOU5IdmVrMXhpYkt3bjBMQVh1OUJUZ1k2OWhjOHVJNkloT2VxNUdXZ3RpWTFFUXlDcVBsNkpGTUxmRTZLZFYxcjNqV1J2ZWlBbzNhNG9SYjMwNmFRbWVPUklUREsxTzduSGNZTFhYeFI1TFdUNXZXR1JRdGE0Z1JLNk5LcUdWVExTbTBrdUVIM0huRHk2TG8xeDE4dS1Dck9pT3RkYU9aQVlxcmtZYTJQeG9ZRVdidjhmX01B?oc=5",
      "published": "2026-11-28T13:26:06Z",
      "lang": "en",
      "entities": [],
@@ -4200,6 +4295,128 @@
    ]
   },
   {
+   "id": "evt_20261127_2e5482",
+   "headline": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
+   "headline_source": "연합뉴스",
+   "headline_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbklzOG96OGhFbFR2LUxBZ29EZUlfRzdiZjJzRkxKOWpDVkNZbloydmtWTmI2U3NpY2JicWxUUlhqbENfeUt6emhiekZGOUY0elAzTUliVG9UVm_SAWBBVV95cUxPNnhQcUdpMUljaExRcDB2bktYZDFrNFBmbmVoRVFpTGxrLWF5U0ZNc1h5anVwOEthUjZ1SVRYLTN2N2NmZUpyQmZFM2ZQaFNrb2U2MmdsVTJNQkczVjNyWkM?oc=5",
+   "headline_lang": "ko",
+   "first_seen": "2026-11-27T07:32:43Z",
+   "last_seen": "2026-11-27T09:05:48Z",
+   "langs": [
+    "en",
+    "ko"
+   ],
+   "cross_language": true,
+   "credibility": {
+    "grade": "B",
+    "d_reason": null,
+    "grade_label": "개연적",
+    "n_originals": 4,
+    "n_unrated": 2,
+    "score": 60.6,
+    "n_independent": 2,
+    "n_articles": 4,
+    "n_domains": 4,
+    "blocs": [
+     "independent",
+     "unknown"
+    ],
+    "top_tier": "T1",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 2곳",
+     "최고 등급 통신사·공영",
+     "2개 언어권에서 확인",
+     "미분류 매체 2곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "3ec9c5e6ab304b7e",
+     "2cf057ac4c1df168",
+     "7da8455ce205d44f",
+     "20f646087538cbbd"
+    ]
+   },
+   "articles": [
+    {
+     "id": "3ec9c5e6ab304b7e",
+     "title": "30 mainland Chinese military aircraft sorties reported on eve of Taiwan’s local elections",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWpZcUpjNmpuMVZacV9FMm1CNkV3SXl6WGJLakRGaVFXWHNaNnpLQXdQUHU0aVdqRzE1aTBNYUlrU2VaM2dSY203cjZORGtnZ1BhemxLcXlOVzZWbk1GMVJqaWFfdHJ2Zm80Z2NWdTc5SXRhc3JNMWx5M1lEbzFrQ3pTenJwTEhfVk80bEU4dGxUUFdia3lqYlhMQ3VnZXZQN241WDFHbS1HSWZ1azBTb2RCNHk2b2xlQ1VfZlk0QQ?oc=5",
+     "published": "2026-11-27T07:32:43Z",
+     "lang": "en",
+     "entities": [
+      "aircraft_sortie"
+     ],
+     "source_name": "联合早报",
+     "source_domain": "zaobao.com.sg",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "2cf057ac4c1df168",
+     "title": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbklzOG96OGhFbFR2LUxBZ29EZUlfRzdiZjJzRkxKOWpDVkNZbloydmtWTmI2U3NpY2JicWxUUlhqbENfeUt6emhiekZGOUY0elAzTUliVG9UVm_SAWBBVV95cUxPNnhQcUdpMUljaExRcDB2bktYZDFrNFBmbmVoRVFpTGxrLWF5U0ZNc1h5anVwOEthUjZ1SVRYLTN2N2NmZUpyQmZFM2ZQaFNrb2U2MmdsVTJNQkczVjNyWkM?oc=5",
+     "published": "2026-11-27T08:15:57Z",
+     "lang": "ko",
+     "entities": [
+      "aircraft_sortie"
+     ],
+     "source_name": "연합뉴스",
+     "source_domain": "yna.co.kr",
+     "tier": "T1",
+     "tier_label": "통신사·공영",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "7da8455ce205d44f",
+     "title": "대만 지방선거 D-1, 中 군용기 30대 무력시위…26대 중간선 넘어",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRlRHNENhcWNKaUJDVGZYY1BsLU5iNkhITTk3RFpGekZHTFBoeTFBeVZmQ2JoUjFiM1psZmFYYWVDYjVNZnFkNlZGRC1NV3ZDMVBKMy1ZbzhBZ3VXNXhlbkE1SFhtNzhjY3c?oc=5",
+     "published": "2026-11-27T08:34:18Z",
+     "lang": "ko",
+     "entities": [
+      "aircraft_sortie",
+      "median_line"
+     ],
+     "source_name": "https://www.sisaworld.kr/",
+     "source_domain": "sisaworld.kr",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "20f646087538cbbd",
+     "title": "대만 지방선거 앞두고 중국군 무력 과시‥군용기 30대 동원",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2YzhaMFlMZlIzM1VDd0kzQjNxY1hlRVh1SU5ab0J1LXRXWDE0cW13RC1YT1B1NkNxS1o5Skx3TTJCWWNhU0FrRFc0WlhVeW4wRS1uOWRSR3ZMUDFOYTVTclZyRjBIUVRaeDRoRHJSWlVZTTNq0gF0QVVfeXFMUFVvYXRLOVI0djR3NVZ0OU9HQVJYLTczdHZrYXBTSE11UlVya2xJX3l6S1A2MWRQVUxyVURONG1Nc21kWXNoazZjVXRKNEJ6T1ZucURic2hielZNS0xOd1VoOEg0TF90dXotVWhKSVRDQzB5aUk?oc=5",
+     "published": "2026-11-27T09:05:48Z",
+     "lang": "ko",
+     "entities": [
+      "aircraft_sortie",
+      "pla"
+     ],
+     "source_name": "MBC",
+     "source_domain": "imbc.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261127_ffca26",
    "headline": "대만 투표 하루 앞두고 중국군 전투기·폭격기 출격 : 국제",
    "headline_source": "재경일보",
@@ -4500,85 +4717,6 @@
    ]
   },
   {
-   "id": "evt_20261127_9e70b6",
-   "headline": "Taiwan Elections Draw Beijing’s Attention as China Sends 30 Military Aircraft Near Island",
-   "headline_source": "Modern Diplomacy",
-   "headline_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTkpXT25fQXdYMGIwTkRuOTJoejI1WlVqNWZOY1ZlTXFDNVl1MzdQNUUwUUJyci1pM18yeVN6MkJKRURONVNTRjJ6eGRVYld2WTdmMFVEaXpLNjVmS1BaWVVsMWk0UktDYUNSRUgzTzJVQXdrN3paa0x5WE4wYzc5YmREMkJ0eDlsSmpMZzUwY0dzUUtSNVBoQ0x4X0piYllOS1BMZFNsWWVJckxDMWVHa0NkcV8zMHpoZV95R0tFWk5sSzVtNkE?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2026-11-27T07:28:20Z",
-   "last_seen": "2026-11-27T07:32:43Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "unrated",
-    "grade_label": "출처 미확인",
-    "n_originals": 2,
-    "n_unrated": 2,
-    "score": 2.2,
-    "n_independent": 0,
-    "n_articles": 2,
-    "n_domains": 2,
-    "blocs": [
-     "unknown"
-    ],
-    "top_tier": "T5",
-    "primary_cited": false,
-    "reasons": [
-     "등급표에 없는 매체만 보도",
-     "최고 등급 미분류",
-     "미분류 매체 2곳 추가 보도(교차검증 미산입)"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "d3a3589fd7515b21",
-     "3ec9c5e6ab304b7e"
-    ]
-   },
-   "articles": [
-    {
-     "id": "d3a3589fd7515b21",
-     "title": "Taiwan Elections Draw Beijing’s Attention as China Sends 30 Military Aircraft Near Island",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTkpXT25fQXdYMGIwTkRuOTJoejI1WlVqNWZOY1ZlTXFDNVl1MzdQNUUwUUJyci1pM18yeVN6MkJKRURONVNTRjJ6eGRVYld2WTdmMFVEaXpLNjVmS1BaWVVsMWk0UktDYUNSRUgzTzJVQXdrN3paa0x5WE4wYzc5YmREMkJ0eDlsSmpMZzUwY0dzUUtSNVBoQ0x4X0piYllOS1BMZFNsWWVJckxDMWVHa0NkcV8zMHpoZV95R0tFWk5sSzVtNkE?oc=5",
-     "published": "2026-11-27T07:28:20Z",
-     "lang": "en",
-     "entities": [
-      "beijing"
-     ],
-     "source_name": "Modern Diplomacy",
-     "source_domain": "moderndiplomacy.eu",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "3ec9c5e6ab304b7e",
-     "title": "30 mainland Chinese military aircraft sorties reported on eve of Taiwan’s local elections",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWpZcUpjNmpuMVZacV9FMm1CNkV3SXl6WGJLakRGaVFXWHNaNnpLQXdQUHU0aVdqRzE1aTBNYUlrU2VaM2dSY203cjZORGtnZ1BhemxLcXlOVzZWbk1GMVJqaWFfdHJ2Zm80Z2NWdTc5SXRhc3JNMWx5M1lEbzFrQ3pTenJwTEhfVk80bEU4dGxUUFdia3lqYlhMQ3VnZXZQN241WDFHbS1HSWZ1azBTb2RCNHk2b2xlQ1VfZlk0QQ?oc=5",
-     "published": "2026-11-27T07:32:43Z",
-     "lang": "en",
-     "entities": [
-      "aircraft_sortie"
-     ],
-     "source_name": "联合早报",
-     "source_domain": "zaobao.com.sg",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261127_2423e4",
    "headline": "China blames US for ‘trouble’ in Taiwan Strait after warship encounter",
    "headline_source": "Yeni Safak English",
@@ -4694,6 +4832,65 @@
      "tier_label": "미분류",
      "bloc": "unknown",
      "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261127_b09712",
+   "headline": "Taiwan Court Sentences Retired Military Officer to 6 Years in Prison for 'Chinese Spy' Activities",
+   "headline_source": "SBS",
+   "headline_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpcG51b3B5Z0Q0R01rV3JTQWZ2T3FMVmw2a3p4eTFFUmtxSUpOUGtSbnU0bzhzaC1PZjZMaUMtTlNNMjlXbmV5QzlPS3d0LTNBNEFiU00zV3gwb2RRWFIyQl9GZTRoUnlqMVNtQTJ3?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-11-27T05:26:48Z",
+   "last_seen": "2026-11-27T05:26:48Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "c43b513368fa5262"
+    ]
+   },
+   "articles": [
+    {
+     "id": "c43b513368fa5262",
+     "title": "Taiwan Court Sentences Retired Military Officer to 6 Years in Prison for 'Chinese Spy' Activities",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpcG51b3B5Z0Q0R01rV3JTQWZ2T3FMVmw2a3p4eTFFUmtxSUpOUGtSbnU0bzhzaC1PZjZMaUMtTlNNMjlXbmV5QzlPS3d0LTNBNEFiU00zV3gwb2RRWFIyQl9GZTRoUnlqMVNtQTJ3?oc=5",
+     "published": "2026-11-27T05:26:48Z",
+     "lang": "en",
+     "entities": [
+      "espionage"
+     ],
+     "source_name": "SBS",
+     "source_domain": "sbs.co.kr",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
      "bias": null,
      "hedged": false
     }
@@ -8934,8 +9131,8 @@
    "headline_source": "風傳媒",
    "headline_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81X21ENzNLSWlQN1lfYWlhVzdXYlI0UThuOXh2b2s1djNTTXlMR0tlejdZU2lsYkQxUm9tN1VhZ1hXYnowRWRkVmhIQmN6dw?oc=5",
    "headline_lang": "zh",
-   "first_seen": "2026-11-23T07:04:00Z",
-   "last_seen": "2026-11-23T07:04:00Z",
+   "first_seen": "2026-11-23T08:00:00Z",
+   "last_seen": "2026-11-23T08:00:00Z",
    "langs": [
     "zh"
    ],
@@ -8971,7 +9168,7 @@
      "id": "c220755e2d22ef09",
      "title": "圖解》川習3次會面，北京對台壓力為何逐步放輕？張五岳給出答案：2027當心「4件事」讓台海陷入波折| 楊騰凱 | 新聞",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81X21ENzNLSWlQN1lfYWlhVzdXYlI0UThuOXh2b2s1djNTTXlMR0tlejdZU2lsYkQxUm9tN1VhZ1hXYnowRWRkVmhIQmN6dw?oc=5",
-     "published": "2026-11-23T07:04:00Z",
+     "published": "2026-11-23T08:00:00Z",
      "lang": "zh",
      "entities": [
       "beijing",
