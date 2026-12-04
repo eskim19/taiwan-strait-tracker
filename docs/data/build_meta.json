@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T04:22:52Z",
+ "updated": "2026-12-04T14:55:40Z",
  "checked": "2026-12-04",
- "duration_sec": 34.4,
+ "duration_sec": 30.0,
  "rolling_days": 14,
- "n_events": 267,
- "n_articles": 302,
+ "n_events": 272,
+ "n_articles": 307,
  "grades": {
-  "C": 115,
-  "D": 140,
+  "D": 141,
+  "C": 119,
   "B": 12
  },
- "cross_language_events": 2,
+ "cross_language_events": 1,
  "tension_error": null,
  "archive_months": [
   "2026-11",
@@ -18,11 +18,11 @@
  ],
  "all_feeds_failed": false,
  "tier_articles": {
-  "T1": 7,
-  "T2": 119,
-  "T3": 58,
-  "T4": 4,
-  "T5": 99,
+  "T1": 6,
+  "T2": 126,
+  "T3": 63,
+  "T4": 5,
+  "T5": 92,
   "TA": 3
  },
  "t1_domains": [
@@ -39,9 +39,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 63,
-   "n_adopted": 6,
-   "newest": "2026-12-03T04:09:45+00:00",
+   "n_entries": 100,
+   "n_adopted": 10,
+   "newest": "2026-12-02T10:35:34+00:00",
    "stale": false,
    "error": null
   },
@@ -52,9 +52,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 39,
+   "n_entries": 40,
    "n_adopted": 26,
-   "newest": "2026-12-04T00:00:00+00:00",
+   "newest": "2026-12-04T13:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -66,7 +66,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 8,
+   "n_adopted": 4,
    "newest": "2026-12-03T00:00:01+00:00",
    "stale": false,
    "error": null
@@ -79,8 +79,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 50,
-   "newest": "2026-12-04T03:23:36+00:00",
+   "n_adopted": 58,
+   "newest": "2026-12-04T14:33:42+00:00",
    "stale": false,
    "error": null
   },
@@ -92,8 +92,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 9,
-   "newest": "2026-12-03T23:30:33+00:00",
+   "n_adopted": 10,
+   "newest": "2026-12-04T09:42:59+00:00",
    "stale": false,
    "error": null
   },
@@ -105,8 +105,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 3,
-   "newest": "2026-12-04T01:38:00+00:00",
+   "n_adopted": 2,
+   "newest": "2026-12-04T11:28:00+00:00",
    "stale": false,
    "error": null
   },
@@ -117,9 +117,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 48,
-   "n_adopted": 0,
-   "newest": "2026-12-04T02:23:50+00:00",
+   "n_entries": 67,
+   "n_adopted": 1,
+   "newest": "2026-12-04T12:55:44+00:00",
    "stale": false,
    "error": null
   },
@@ -145,7 +145,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-04T04:20:54+00:00",
+   "newest": "2026-12-04T14:00:12+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +158,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-04T04:06:00+00:00",
+   "newest": "2026-12-04T12:25:00+00:00",
    "stale": false,
    "error": null
   },
@@ -195,9 +195,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 100,
+   "n_entries": 93,
    "n_adopted": 0,
-   "newest": "2026-12-04T03:27:33+00:00",
+   "newest": "2026-12-04T14:33:56+00:00",
    "stale": false,
    "error": null
   },
@@ -210,7 +210,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-04T01:26:25+00:00",
+   "newest": "2026-12-04T12:41:08+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +223,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-04T03:50:26+00:00",
+   "newest": "2026-12-04T14:06:02+00:00",
    "stale": false,
    "error": null
   },
@@ -244,13 +244,8 @@
  "unrated_domains": [
   {
    "domain": "today.line.me",
-   "n_articles": 6,
-   "sample_title": "國軍嚴密掌握臺海周邊動態 未發現共軍演訓異常徵候 | 青年日報"
-  },
-  {
-   "domain": "zaobao.com.sg",
    "n_articles": 5,
-   "sample_title": "Mainland Chinese military flies 33 sorties around Taiwan ahead of local polls"
+   "sample_title": "國軍嚴密掌握臺海周邊動態 未發現共軍演訓異常徵候 | 青年日報"
   },
   {
    "domain": "wisevoter.com",
@@ -258,14 +253,9 @@
    "sample_title": "Actors Connect With Fans Across Taiwan Strait"
   },
   {
-   "domain": "moneycontrol.com",
-   "n_articles": 3,
-   "sample_title": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and"
-  },
-  {
-   "domain": "cmoney.tw",
-   "n_articles": 3,
-   "sample_title": "2330 台積電 - 專家推演台海危機4大情境日本經濟恐遭連鎖衝擊「半導體供應鏈失靈」 - 股市爆料同學會"
+   "domain": "zaobao.com.sg",
+   "n_articles": 4,
+   "sample_title": "Su Jia-chyuan reappointed SEF chairman, urges both sides of Taiwan Strait to kee"
   },
   {
    "domain": "gvm.com.tw",
@@ -273,14 +263,24 @@
    "sample_title": "老美會協防台灣？矽谷精英談台海危機，揭美國真正盤算"
   },
   {
-   "domain": "reader.turnnewsapp.com",
+   "domain": "facebook.com",
    "n_articles": 2,
-   "sample_title": "評台選舉 陸學者稱 不再以藍綠消長判兩岸"
+   "sample_title": "【若爆台海衝突「恐迅速燒到外太空」 美前軍控官員示警】 他說，一旦爆發台海衝突，戰火極可能從地球迅速延燒至太空。 （#豬頭皮）"
+  },
+  {
+   "domain": "moneycontrol.com",
+   "n_articles": 2,
+   "sample_title": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and"
   },
   {
    "domain": "mnews.tw",
    "n_articles": 2,
    "sample_title": "美強化台海周邊軍事布局 菲律賓2028大選是關鍵考驗"
+  },
+  {
+   "domain": "cmoney.tw",
+   "n_articles": 2,
+   "sample_title": "2330 台積電 - 專家推演台海危機4大情境日本經濟恐遭連鎖衝擊「半導體供應鏈失靈」 - 股市爆料同學會"
   },
   {
    "domain": "upmedia.mg",
@@ -301,6 +301,11 @@
    "domain": "n.yam.com",
    "n_articles": 2,
    "sample_title": "【湯紹成專欄】用AI為台海把脈"
+  },
+  {
+   "domain": "turnnewsapp.com",
+   "n_articles": 1,
+   "sample_title": "評台選舉 陸學者稱 不再以藍綠消長判兩岸"
   },
   {
    "domain": "kinliu.hk",
@@ -328,7 +333,7 @@
    "sample_title": "獨家／美加學者兵推揭台海攻防真相：共軍難破正面灘頭 恐改奪「麥寮港」破局"
   },
   {
-   "domain": "irishsun.com",
+   "domain": "devdiscourse.com",
    "n_articles": 1,
    "sample_title": "US urges China to end military, diplomatic and economic pressure on Taiwan after"
   },
@@ -336,11 +341,6 @@
    "domain": "sjtv.com.tw",
    "n_articles": 1,
    "sample_title": "專家推演台海危機4大情境 日本經濟恐遭連鎖衝擊"
-  },
-  {
-   "domain": "africa.businessinsider.com",
-   "n_articles": 1,
-   "sample_title": "US-backed island nation accuses world's third-strongest military of naval intimi"
   }
  ]
 }
