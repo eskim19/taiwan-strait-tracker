@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T18:03:36Z",
- "checked": "2026-12-05",
- "duration_sec": 34.0,
+ "updated": "2026-12-06T00:09:18Z",
+ "checked": "2026-12-06",
+ "duration_sec": 33.9,
  "rolling_days": 14,
- "n_events": 266,
- "n_articles": 291,
+ "n_events": 268,
+ "n_articles": 294,
  "grades": {
   "C": 110,
-  "D": 144,
+  "D": 146,
   "B": 12
  },
- "cross_language_events": 1,
+ "cross_language_events": 2,
  "tension_error": null,
  "archive_months": [
   "2026-11",
@@ -19,10 +19,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 7,
-  "T2": 116,
-  "T3": 65,
-  "T4": 7,
-  "T5": 85,
+  "T2": 118,
+  "T3": 66,
+  "T4": 8,
+  "T5": 86,
   "TA": 3
  },
  "t1_domains": [
@@ -40,7 +40,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 10,
+   "n_adopted": 9,
    "newest": "2026-12-02T09:06:00+00:00",
    "stale": false,
    "error": null
@@ -52,8 +52,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 44,
-   "n_adopted": 24,
+   "n_entries": 45,
+   "n_adopted": 25,
    "newest": "2026-12-05T11:24:00+00:00",
    "stale": false,
    "error": null
@@ -79,8 +79,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 56,
-   "newest": "2026-12-05T16:38:37+00:00",
+   "n_adopted": 59,
+   "newest": "2026-12-05T23:07:04+00:00",
    "stale": false,
    "error": null
   },
@@ -92,7 +92,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 13,
+   "n_adopted": 14,
    "newest": "2026-12-05T13:18:59+00:00",
    "stale": false,
    "error": null
@@ -106,7 +106,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 1,
-   "newest": "2026-12-05T14:40:00+00:00",
+   "newest": "2026-12-05T23:40:04+00:00",
    "stale": false,
    "error": null
   },
@@ -145,7 +145,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-05T14:00:09+00:00",
+   "newest": "2026-12-05T22:00:16+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +158,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-05T12:33:00+00:00",
+   "newest": "2026-12-05T23:15:00+00:00",
    "stale": false,
    "error": null
   },
@@ -195,7 +195,7 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 98,
+   "n_entries": 97,
    "n_adopted": 0,
    "newest": "2026-12-05T12:38:31+00:00",
    "stale": false,
@@ -210,7 +210,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-05T17:18:22+00:00",
+   "newest": "2026-12-05T23:09:51+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +223,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-05T17:15:37+00:00",
+   "newest": "2026-12-05T23:47:47+00:00",
    "stale": false,
    "error": null
   },
@@ -243,14 +243,14 @@
  ],
  "unrated_domains": [
   {
+   "domain": "wisevoter.com",
+   "n_articles": 5,
+   "sample_title": "PLA Sends 23 Aircraft, 9 Ships Around Taiwan"
+  },
+  {
    "domain": "today.line.me",
    "n_articles": 5,
    "sample_title": "國軍嚴密掌握臺海周邊動態 未發現共軍演訓異常徵候 | 青年日報"
-  },
-  {
-   "domain": "wisevoter.com",
-   "n_articles": 4,
-   "sample_title": "PLA Sends 23 Aircraft, 9 Ships Around Taiwan"
   },
   {
    "domain": "zaobao.com.sg",
@@ -278,19 +278,9 @@
    "sample_title": "중국 해경선, 진먼 제한수역 반복 진입…대만 “괴롭힘” : 국제"
   },
   {
-   "domain": "thenewslens.com",
-   "n_articles": 2,
-   "sample_title": "共軍百艘艦艇的無聲部署：從本島防衛走向區域預警，台灣必須擴大情報視野"
-  },
-  {
    "domain": "n.yam.com",
    "n_articles": 2,
    "sample_title": "【湯紹成專欄】用AI為台海把脈"
-  },
-  {
-   "domain": "politicstoday.org",
-   "n_articles": 1,
-   "sample_title": "U.S. Diplomat: AUKUS Submarine Pact Could Deter China Over Taiwan"
   },
   {
    "domain": "macaodaily.com",
@@ -311,6 +301,11 @@
    "domain": "turnnewsapp.com",
    "n_articles": 1,
    "sample_title": "評台選舉 陸學者稱 不再以藍綠消長判兩岸"
+  },
+  {
+   "domain": "politicstoday.org",
+   "n_articles": 1,
+   "sample_title": "U.S. Diplomat: AUKUS Submarine Pact Could Deter China Over Taiwan"
   },
   {
    "domain": "sldinfo.com",
@@ -336,6 +331,11 @@
    "domain": "ndtv.com",
    "n_articles": 1,
    "sample_title": "Chinese AI Maps Out 48-Hour Attack On Taiwan In A Military Simulation: Report"
+  },
+  {
+   "domain": "ndtvprofit.com",
+   "n_articles": 1,
+   "sample_title": "48 Hours To Capture Taiwan? China's AI Maps Out A Nine-Phase Attack In Military "
   },
   {
    "domain": "bigmedia.com.tw",
