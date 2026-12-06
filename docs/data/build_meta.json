@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T07:39:40Z",
+ "updated": "2026-12-06T17:55:53Z",
  "checked": "2026-12-06",
- "duration_sec": 30.7,
+ "duration_sec": 32.3,
  "rolling_days": 14,
- "n_events": 273,
- "n_articles": 297,
+ "n_events": 275,
+ "n_articles": 304,
  "grades": {
-  "C": 114,
-  "D": 147,
+  "C": 118,
+  "D": 145,
   "B": 12
  },
- "cross_language_events": 1,
+ "cross_language_events": 3,
  "tension_error": null,
  "archive_months": [
   "2026-11",
@@ -19,10 +19,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 7,
-  "T2": 121,
-  "T3": 66,
+  "T2": 127,
+  "T3": 63,
   "T4": 8,
-  "T5": 85,
+  "T5": 88,
   "TA": 3
  },
  "t1_domains": [
@@ -40,8 +40,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 8,
-   "newest": "2026-12-05T12:54:30+00:00",
+   "n_adopted": 9,
+   "newest": "2026-12-06T16:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -52,9 +52,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 43,
-   "n_adopted": 26,
-   "newest": "2026-12-06T06:04:41+00:00",
+   "n_entries": 39,
+   "n_adopted": 27,
+   "newest": "2026-12-06T15:37:43+00:00",
    "stale": false,
    "error": null
   },
@@ -79,8 +79,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 57,
-   "newest": "2026-12-06T07:08:00+00:00",
+   "n_adopted": 60,
+   "newest": "2026-12-06T14:36:32+00:00",
    "stale": false,
    "error": null
   },
@@ -93,7 +93,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 14,
-   "newest": "2026-12-05T14:01:45+00:00",
+   "newest": "2026-12-06T04:03:00+00:00",
    "stale": false,
    "error": null
   },
@@ -106,7 +106,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 1,
-   "newest": "2026-12-06T05:28:00+00:00",
+   "newest": "2026-12-06T14:34:00+00:00",
    "stale": false,
    "error": null
   },
@@ -117,9 +117,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 37,
-   "n_adopted": 3,
-   "newest": "2026-12-06T03:52:03+00:00",
+   "n_entries": 26,
+   "n_adopted": 2,
+   "newest": "2026-12-06T12:13:35+00:00",
    "stale": false,
    "error": null
   },
@@ -130,9 +130,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 45,
+   "n_entries": 49,
    "n_adopted": 0,
-   "newest": "2026-12-06T00:00:00+00:00",
+   "newest": "2026-12-07T00:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -145,7 +145,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-06T05:44:29+00:00",
+   "newest": "2026-12-06T14:00:10+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +158,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-06T05:58:00+00:00",
+   "newest": "2026-12-06T12:26:00+00:00",
    "stale": false,
    "error": null
   },
@@ -195,9 +195,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 97,
+   "n_entries": 96,
    "n_adopted": 0,
-   "newest": "2026-12-06T07:03:25+00:00",
+   "newest": "2026-12-06T12:35:02+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +223,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-06T07:15:07+00:00",
+   "newest": "2026-12-06T16:49:47+00:00",
    "stale": false,
    "error": null
   },
@@ -258,11 +258,6 @@
    "sample_title": "政大研討會談2027臺海風險，共軍高層換將後看哪3項訊號？"
   },
   {
-   "domain": "zaobao.com.sg",
-   "n_articles": 3,
-   "sample_title": "Su Jia-chyuan reappointed SEF chairman, urges both sides of Taiwan Strait to kee"
-  },
-  {
    "domain": "gvm.com.tw",
    "n_articles": 3,
    "sample_title": "老美會協防台灣？矽谷精英談台海危機，揭美國真正盤算"
@@ -288,9 +283,29 @@
    "sample_title": "彭博：美國能否有效介入台海衝突 菲律賓下任總統將是關鍵"
   },
   {
+   "domain": "zaobao.com.sg",
+   "n_articles": 2,
+   "sample_title": "Su Jia-chyuan reappointed SEF chairman, urges both sides of Taiwan Strait to kee"
+  },
+  {
    "domain": "news.jkn.co.kr",
    "n_articles": 2,
    "sample_title": "중국 해경선, 진먼 제한수역 반복 진입…대만 “괴롭힘” : 국제"
+  },
+  {
+   "domain": "dailypioneer.com",
+   "n_articles": 1,
+   "sample_title": "China-Taiwan tensions persist as Taipei detects military aircraft and vessels ne"
+  },
+  {
+   "domain": "nenews.in",
+   "n_articles": 1,
+   "sample_title": "Taiwan detects Chinese military aircraft, 8 vessels around island"
+  },
+  {
+   "domain": "dailyexcelsior.com",
+   "n_articles": 1,
+   "sample_title": "Taiwan detects 2 Chinese military aircraft, 8 ships around island over 24 hours"
   },
   {
    "domain": "english.varthabharati.in",
@@ -326,21 +341,6 @@
    "domain": "politicstoday.org",
    "n_articles": 1,
    "sample_title": "U.S. Diplomat: AUKUS Submarine Pact Could Deter China Over Taiwan"
-  },
-  {
-   "domain": "sldinfo.com",
-   "n_articles": 1,
-   "sample_title": "The South China Sea as a Springboard for a Taiwan Conflict"
-  },
-  {
-   "domain": "kinliu.hk",
-   "n_articles": 1,
-   "sample_title": "彭博：美國台海戰略取決於菲律賓能否維持親美政治格局"
-  },
-  {
-   "domain": "bignewsnetwork.com",
-   "n_articles": 1,
-   "sample_title": "US urges China to end military, diplomatic and economic pressure on Taiwan after"
   }
  ]
 }

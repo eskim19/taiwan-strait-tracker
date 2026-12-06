@@ -3813,13 +3813,13 @@
    ]
   },
   {
-   "id": "evt_20261128_07d4ce",
+   "id": "evt_20261128_452f24",
    "headline": "中共45機艦船台海周邊活動國軍嚴密監控應處| 政治",
    "headline_source": "中央社 CNA",
    "headline_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcnJlYWMwRVVaaXNWbm5GV0FlbFpQTkxLbUVmOU9ZZE9jZ3RPZnVhMUJjRWxXZjdWdDRrMm5vYi1abDJFN0xBZldlU3VSSDh0T1RJWVpIRGh6a0hsSnJJ?oc=5",
    "headline_lang": "zh",
    "first_seen": "2026-11-28T01:57:00Z",
-   "last_seen": "2026-11-28T02:07:07Z",
+   "last_seen": "2026-11-28T01:57:00Z",
    "langs": [
     "zh"
    ],
@@ -3828,12 +3828,12 @@
     "grade": "D",
     "d_reason": "state_only",
     "grade_label": "발표 단독",
-    "n_originals": 2,
+    "n_originals": 1,
     "n_unrated": 0,
-    "score": 20.2,
+    "score": 20.0,
     "n_independent": 1,
-    "n_articles": 2,
-    "n_domains": 2,
+    "n_articles": 1,
+    "n_domains": 1,
     "blocs": [
      "tw_state"
     ],
@@ -3848,8 +3848,7 @@
    "perspectives": {
     "prc": [],
     "tw_west": [
-     "d79d17a732e6efff",
-     "8d08fa60f42b11df"
+     "d79d17a732e6efff"
     ]
    },
    "articles": [
@@ -3871,27 +3870,6 @@
      "bloc": "tw_state",
      "bloc_label": "대만 국영·정부",
      "bias": "대만 국영 통신사",
-     "hedged": false
-    },
-    {
-     "id": "8d08fa60f42b11df",
-     "title": "選舉前夕中共45機艦船擾台海 國軍嚴密監控",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tTWRJYTN2TmFHYnFCU18zWk1ST25tZTUxNGh5NWIxOHN5QlotaE5sWUEzVlVIc1RRanRVLW9PaEhUYlRadU9GZU0yVGRTdmZ4VjZaY3hJZWo?oc=5",
-     "published": "2026-11-28T02:07:07Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "incursion",
-      "roc_military",
-      "taiwan_strait"
-     ],
-     "source_name": "中央廣播電臺",
-     "source_domain": "rti.org.tw",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "tw_state",
-     "bloc_label": "대만 국영·정부",
-     "bias": "대만 국영 방송",
      "hedged": false
     }
    ]
@@ -4490,45 +4468,74 @@
    ]
   },
   {
-   "id": "evt_20261127_2e5482",
+   "id": "evt_20261127_6db75f",
    "headline": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
    "headline_source": "연합뉴스",
    "headline_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbklzOG96OGhFbFR2LUxBZ29EZUlfRzdiZjJzRkxKOWpDVkNZbloydmtWTmI2U3NpY2JicWxUUlhqbENfeUt6emhiekZGOUY0elAzTUliVG9UVm_SAWBBVV95cUxPNnhQcUdpMUljaExRcDB2bktYZDFrNFBmbmVoRVFpTGxrLWF5U0ZNc1h5anVwOEthUjZ1SVRYLTN2N2NmZUpyQmZFM2ZQaFNrb2U2MmdsVTJNQkczVjNyWkM?oc=5",
    "headline_lang": "ko",
-   "first_seen": "2026-11-27T08:15:57Z",
+   "first_seen": "2026-11-27T06:44:00Z",
    "last_seen": "2026-11-27T09:05:48Z",
    "langs": [
-    "ko"
+    "ko",
+    "zh"
    ],
-   "cross_language": false,
+   "cross_language": true,
    "credibility": {
     "grade": "B",
     "d_reason": null,
     "grade_label": "개연적",
-    "n_originals": 2,
-    "n_unrated": 0,
-    "score": 48.2,
+    "n_originals": 3,
+    "n_unrated": 1,
+    "score": 68.1,
     "n_independent": 2,
-    "n_articles": 2,
-    "n_domains": 2,
+    "n_articles": 3,
+    "n_domains": 3,
     "blocs": [
-     "independent"
+     "independent",
+     "unknown"
     ],
     "top_tier": "T1",
-    "primary_cited": false,
+    "primary_cited": true,
     "reasons": [
      "독립 출처 2곳",
-     "최고 등급 통신사·공영"
+     "최고 등급 통신사·공영",
+     "2개 언어권에서 확인",
+     "정부·군 공식 발표 인용",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
     ]
    },
    "perspectives": {
     "prc": [],
     "tw_west": [
+     "0ac8358ac6b86278",
      "2cf057ac4c1df168",
      "20f646087538cbbd"
     ]
    },
    "articles": [
+    {
+     "id": "0ac8358ac6b86278",
+     "title": "投票日前夕共軍擾台！國防部偵獲30架共機出海 26架逾越中線",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5Q0FjSEJKX0o2UTB3SWJURzZZUUw1a3NGclRlb0ZQLU0tcjE4U0JwZkxfYjdBRHViN1BlOXFiRnFnQXQybm1aMVJIaUhTNExQSWJINUxhQQ?oc=5",
+     "published": "2026-11-27T06:44:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "line_crossing",
+      "median_line",
+      "pla",
+      "tw_mnd"
+     ],
+     "source_name": "台視新聞網",
+     "source_domain": "news.ttv.com.tw",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
     {
      "id": "2cf057ac4c1df168",
      "title": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
@@ -4684,6 +4691,67 @@
      "bloc": "unknown",
      "bloc_label": "미분류",
      "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261127_da1e55",
+   "headline": "中共8機艦台海周邊活動 國軍嚴密監控應處",
+   "headline_source": "聯合報",
+   "headline_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkY3FaYVFDUDBPMVAxODhaOXpRVUtmMjlZU001c1NCZWphM2ZERUxRXzhjVDdUaVpscGd3bFlMZEZEOVV6UHBqV0FLbFdkMHpfTUEtaWJZSUwtcEnSAWBBVV95cUxPSXVWUnZ0Q2FqMUVqVTlWVllYRVhOVk55aDJTLTNXVjhWeEpYcHFSTDVIeVQ4LTNrcmp0RlMwOEhUSG5pUEZqTWhNWWVjWUxXU2VZRkdRbWZQNUpCck1lYnA?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-11-27T08:00:00Z",
+   "last_seen": "2026-11-27T08:00:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "d54a58443c0f97a8"
+    ]
+   },
+   "articles": [
+    {
+     "id": "d54a58443c0f97a8",
+     "title": "中共8機艦台海周邊活動 國軍嚴密監控應處",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkY3FaYVFDUDBPMVAxODhaOXpRVUtmMjlZU001c1NCZWphM2ZERUxRXzhjVDdUaVpscGd3bFlMZEZEOVV6UHBqV0FLbFdkMHpfTUEtaWJZSUwtcEnSAWBBVV95cUxPSXVWUnZ0Q2FqMUVqVTlWVllYRVhOVk55aDJTLTNXVjhWeEpYcHFSTDVIeVQ4LTNrcmp0RlMwOEhUSG5pUEZqTWhNWWVjWUxXU2VZRkdRbWZQNUpCck1lYnA?oc=5",
+     "published": "2026-11-27T08:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "roc_military",
+      "taiwan_strait"
+     ],
+     "source_name": "聯合報",
+     "source_domain": "udn.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범파란(친국민당) 성향",
      "hedged": false
     }
    ]
@@ -5409,68 +5477,6 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261127_da1e55",
-   "headline": "中共8機艦台海周邊活動 國軍嚴密監控應處",
-   "headline_source": "中央廣播電臺",
-   "headline_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keEZoeXRfWXRQRXg1aWhSSjZHQVlBd1J1anY3eVdIWUFZMVR4N0pSODFVdnV0Rk1HV2wtR0pPdFJ0RGtBX08yR1BHTjROeUpQaUtiYzVtcHI?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-11-27T02:02:21Z",
-   "last_seen": "2026-11-27T02:02:21Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "state_only",
-    "grade_label": "발표 단독",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 20.0,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "tw_state"
-    ],
-    "top_tier": "T3",
-    "primary_cited": false,
-    "reasons": [
-     "대만 국영·정부 진영 단독 보도",
-     "최고 등급 관영·정부",
-     "대만 국영·정부 발표만 존재"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "d54a58443c0f97a8"
-    ]
-   },
-   "articles": [
-    {
-     "id": "d54a58443c0f97a8",
-     "title": "中共8機艦台海周邊活動 國軍嚴密監控應處",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keEZoeXRfWXRQRXg1aWhSSjZHQVlBd1J1anY3eVdIWUFZMVR4N0pSODFVdnV0Rk1HV2wtR0pPdFJ0RGtBX08yR1BHTjROeUpQaUtiYzVtcHI?oc=5",
-     "published": "2026-11-27T02:02:21Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "roc_military",
-      "taiwan_strait"
-     ],
-     "source_name": "中央廣播電臺",
-     "source_domain": "rti.org.tw",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "tw_state",
-     "bloc_label": "대만 국영·정부",
-     "bias": "대만 국영 방송",
      "hedged": false
     }
    ]
