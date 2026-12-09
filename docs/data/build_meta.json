@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08T18:34:27Z",
- "checked": "2026-12-08",
- "duration_sec": 34.4,
+ "updated": "2026-12-09T05:51:11Z",
+ "checked": "2026-12-09",
+ "duration_sec": 33.8,
  "rolling_days": 14,
- "n_events": 303,
- "n_articles": 341,
+ "n_events": 310,
+ "n_articles": 344,
  "grades": {
-  "C": 118,
-  "D": 175,
-  "B": 10
+  "C": 123,
+  "D": 179,
+  "B": 8
  },
- "cross_language_events": 2,
+ "cross_language_events": 1,
  "tension_error": null,
  "archive_months": [
   "2026-11",
@@ -18,18 +18,17 @@
  ],
  "all_feeds_failed": false,
  "tier_articles": {
-  "T1": 6,
-  "T2": 128,
-  "T3": 81,
+  "T1": 5,
+  "T2": 130,
+  "T3": 83,
   "T4": 9,
-  "T5": 105,
-  "TA": 3
+  "T5": 106,
+  "TA": 1
  },
  "t1_domains": [
   "aljazeera.com",
   "reuters.com",
-  "rfi.fr",
-  "yna.co.kr"
+  "rfi.fr"
  ],
  "feeds": [
   {
@@ -40,8 +39,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 12,
-   "newest": "2026-12-08T06:24:53+00:00",
+   "n_adopted": 10,
+   "newest": "2026-12-09T03:59:02+00:00",
    "stale": false,
    "error": null
   },
@@ -52,9 +51,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 48,
-   "n_adopted": 24,
-   "newest": "2026-12-08T08:27:37+00:00",
+   "n_entries": 44,
+   "n_adopted": 22,
+   "newest": "2026-12-09T02:52:15+00:00",
    "stale": false,
    "error": null
   },
@@ -66,8 +65,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 4,
-   "newest": "2026-12-06T16:21:06+00:00",
+   "n_adopted": 7,
+   "newest": "2026-12-09T02:46:03+00:00",
    "stale": false,
    "error": null
   },
@@ -79,8 +78,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 60,
-   "newest": "2026-12-08T15:30:00+00:00",
+   "n_adopted": 57,
+   "newest": "2026-12-09T05:40:28+00:00",
    "stale": false,
    "error": null
   },
@@ -92,8 +91,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 17,
-   "newest": "2026-12-08T10:15:00+00:00",
+   "n_adopted": 19,
+   "newest": "2026-12-09T01:03:33+00:00",
    "stale": false,
    "error": null
   },
@@ -105,8 +104,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 13,
-   "newest": "2026-12-08T13:58:00+00:00",
+   "n_adopted": 11,
+   "newest": "2026-12-09T05:24:35+00:00",
    "stale": false,
    "error": null
   },
@@ -117,9 +116,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 54,
-   "n_adopted": 4,
-   "newest": "2026-12-08T10:36:03+00:00",
+   "n_entries": 53,
+   "n_adopted": 5,
+   "newest": "2026-12-09T04:35:46+00:00",
    "stale": false,
    "error": null
   },
@@ -145,7 +144,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 2,
-   "newest": "2026-12-08T18:16:22+00:00",
+   "newest": "2026-12-09T04:00:10+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +157,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-08T14:56:00+00:00",
+   "newest": "2026-12-09T05:35:00+00:00",
    "stale": false,
    "error": null
   },
@@ -197,7 +196,7 @@
    "http": 200,
    "n_entries": 101,
    "n_adopted": 0,
-   "newest": "2026-12-08T17:01:57+00:00",
+   "newest": "2026-12-09T05:41:58+00:00",
    "stale": false,
    "error": null
   },
@@ -210,7 +209,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-08T11:35:44+00:00",
+   "newest": "2026-12-08T23:14:35+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +222,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-08T18:09:05+00:00",
+   "newest": "2026-12-09T05:07:49+00:00",
    "stale": false,
    "error": null
   },
@@ -232,12 +231,12 @@
    "name": "Global Taiwan Institute",
    "critical": false,
    "status": "ok",
-   "health": "stale",
+   "health": "ok",
    "http": 200,
    "n_entries": 10,
    "n_adopted": 2,
-   "newest": "2026-11-24T19:54:56+00:00",
-   "stale": true,
+   "newest": "2026-12-08T19:40:42+00:00",
+   "stale": false,
    "error": null
   }
  ],
@@ -246,11 +245,6 @@
    "domain": "today.line.me",
    "n_articles": 5,
    "sample_title": "國軍嚴密掌握臺海周邊動態 未發現共軍演訓異常徵候 | 青年日報"
-  },
-  {
-   "domain": "wisevoter.com",
-   "n_articles": 4,
-   "sample_title": "PLA Sends 23 Aircraft, 9 Ships Around Taiwan"
   },
   {
    "domain": "n.yam.com",
@@ -268,9 +262,19 @@
    "sample_title": "示警台海局勢！美太平洋司令：解放軍正為「必要戰爭」備戰"
   },
   {
+   "domain": "wisevoter.com",
+   "n_articles": 3,
+   "sample_title": "Actors Connect With Fans Across Taiwan Strait"
+  },
+  {
    "domain": "gvm.com.tw",
    "n_articles": 3,
    "sample_title": "老美會協防台灣？矽谷精英談台海危機，揭美國真正盤算"
+  },
+  {
+   "domain": "koreancenter.or.kr",
+   "n_articles": 2,
+   "sample_title": "[영상] 중국군 꼼짝마!…대만공군, 美 첨단 무인기 대만해협에 띄운다"
   },
   {
    "domain": "kinliu.hk",
@@ -313,6 +317,11 @@
    "sample_title": "2027十大預測：台海危機、AI債務誰先爆？超級聖嬰影響多大？經濟學人獨家2027全球大趨勢"
   },
   {
+   "domain": "yonhapnewstv.co.kr",
+   "n_articles": 1,
+   "sample_title": "미 태평양사령관 \"중국, 대만 무력점령 자신감 커져\""
+  },
+  {
    "domain": "nexttv.com.tw",
    "n_articles": 1,
    "sample_title": "策略性降溫衝突？ 雙城論壇將登場 中共解放軍擾台動作收斂"
@@ -331,16 +340,6 @@
    "domain": "azernews.az",
    "n_articles": 1,
    "sample_title": "US public split over military support for Taiwan in potential conflict with Chin"
-  },
-  {
-   "domain": "aa.com.tr",
-   "n_articles": 1,
-   "sample_title": "Only 1 in 10 US voters back sending troops to defend Taiwan if it means war with"
-  },
-  {
-   "domain": "brecorder.com",
-   "n_articles": 1,
-   "sample_title": "Pakistan's diplomatic legacy and quest for peace across Taiwan Strait"
   }
  ]
 }
