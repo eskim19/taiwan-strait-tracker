@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "n_events": 705,
+ "n_events": 704,
  "events": [
   {
    "id": "evt_20261130_2f0a5d",
@@ -848,6 +848,66 @@
    ]
   },
   {
+   "id": "evt_20261130_14768f",
+   "headline": "China Coast Guard patrols waters east of Taiwan Island",
+   "headline_source": "CGTN",
+   "headline_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmFoa0hESTJ5Slk3Nnl4cUUtY1lkRXp3MkpucXBkb0NwYmZUMU9GZGc5cl9id2lBNGZsZnY2X3ZNZkpSSVh1ZExQMF9rbmN2VFI5Vnc1bk1lUE0yc3o1aUJKd05MV1hMNUY1a000N3A3RFY2bFpuUm1HbkZqeTlWNjZqbVNWOFczRkxTR0hYTm5DZUFRVUdfUEtqWFc4WmFYUTZkdnlrWWxVbEcxdmhZVA?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-11-30T09:17:07Z",
+   "last_seen": "2026-11-30T09:17:07Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "5e0d1fbf3690965e"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "5e0d1fbf3690965e",
+     "title": "China Coast Guard patrols waters east of Taiwan Island",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmFoa0hESTJ5Slk3Nnl4cUUtY1lkRXp3MkpucXBkb0NwYmZUMU9GZGc5cl9id2lBNGZsZnY2X3ZNZkpSSVh1ZExQMF9rbmN2VFI5Vnc1bk1lUE0yc3o1aUJKd05MV1hMNUY1a000N3A3RFY2bFpuUm1HbkZqeTlWNjZqbVNWOFczRkxTR0hYTm5DZUFRVUdfUEtqWFc4WmFYUTZkdnlrWWxVbEcxdmhZVA?oc=5",
+     "published": "2026-11-30T09:17:07Z",
+     "lang": "en",
+     "entities": [
+      "coast_guard"
+     ],
+     "source_name": "CGTN",
+     "source_domain": "cgtn.com",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 방송",
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261130_4dabb9",
    "headline": "两岸农渔合作再结硕果：“给台湾同胞带来更多实实在在的好处”",
    "headline_source": "中國新聞網",
@@ -903,66 +963,6 @@
      "bloc": "prc_state",
      "bloc_label": "중국 관영",
      "bias": "중국 국영 통신사",
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261130_14768f",
-   "headline": "China Coast Guard patrols waters east of Taiwan Island",
-   "headline_source": "CGTN",
-   "headline_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmFoa0hESTJ5Slk3Nnl4cUUtY1lkRXp3MkpucXBkb0NwYmZUMU9GZGc5cl9id2lBNGZsZnY2X3ZNZkpSSVh1ZExQMF9rbmN2VFI5Vnc1bk1lUE0yc3o1aUJKd05MV1hMNUY1a000N3A3RFY2bFpuUm1HbkZqeTlWNjZqbVNWOFczRkxTR0hYTm5DZUFRVUdfUEtqWFc4WmFYUTZkdnlrWWxVbEcxdmhZVA?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2026-11-30T08:00:00Z",
-   "last_seen": "2026-11-30T08:00:00Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "state_only",
-    "grade_label": "발표 단독",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 20.0,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "prc_state"
-    ],
-    "top_tier": "T3",
-    "primary_cited": false,
-    "reasons": [
-     "중국 관영 진영 단독 보도",
-     "최고 등급 관영·정부",
-     "중국 관영 발표만 존재"
-    ]
-   },
-   "perspectives": {
-    "prc": [
-     "5e0d1fbf3690965e"
-    ],
-    "tw_west": []
-   },
-   "articles": [
-    {
-     "id": "5e0d1fbf3690965e",
-     "title": "China Coast Guard patrols waters east of Taiwan Island",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmFoa0hESTJ5Slk3Nnl4cUUtY1lkRXp3MkpucXBkb0NwYmZUMU9GZGc5cl9id2lBNGZsZnY2X3ZNZkpSSVh1ZExQMF9rbmN2VFI5Vnc1bk1lUE0yc3o1aUJKd05MV1hMNUY1a000N3A3RFY2bFpuUm1HbkZqeTlWNjZqbVNWOFczRkxTR0hYTm5DZUFRVUdfUEtqWFc4WmFYUTZkdnlrWWxVbEcxdmhZVA?oc=5",
-     "published": "2026-11-30T08:00:00Z",
-     "lang": "en",
-     "entities": [
-      "coast_guard"
-     ],
-     "source_name": "CGTN",
-     "source_domain": "cgtn.com",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "중국 국영 방송",
      "hedged": false
     }
    ]
@@ -2100,12 +2100,12 @@
    ]
   },
   {
-   "id": "evt_20261129_83eacc",
-   "headline": "People across Taiwan Strait share aspiration for exchanges, cooperation: mainland spokeswoman",
-   "headline_source": "China Daily",
-   "headline_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjBaVFZyNHN0Y1pMYVBCZ2hIczJHTXdabWVPTzBpcW1abTN0bFZIamMyVFpqSmxTRnlKb2kwVk9BVkZHV19WQ2ZJcDAzeDlLYmtrc2NLQlZFYzhUMTZVVm9QRVgwSUNtSTJuNDkxcGR1akhRdll2Zl9RWGdIVVFMZVE4NEdKdVEzYzU0Y0NPdUhUUmk0Q1JldTVBdnF2YUc1ODFlUkFwVWZCaE05RmRfZXNZcU9FRFBBY0dRSg?oc=5",
+   "id": "evt_20261129_f2b7bf",
+   "headline": "People across Taiwan Strait share aspiration for exchanges, cooperation: mainland spokesperson",
+   "headline_source": "新華社 Xinhua",
+   "headline_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NYkdOUUxldFMtcl8xdk8zZkNqSTNxbjV2eS1KM2E1STl6d3Z5SGhyeDZzOVJOc2lfYWlTUnJ1dHhhQndDU09nd2N3aEYySjN4VW42bnIzYzBjekl3bHYzMXF4V1p2ajA5ZGhlQlV5NEN2cUFkZTd5OUVjcXY?oc=5",
    "headline_lang": "en",
-   "first_seen": "2026-11-29T01:35:06Z",
+   "first_seen": "2026-11-29T03:21:15Z",
    "last_seen": "2026-11-29T03:21:15Z",
    "langs": [
     "en"
@@ -2117,49 +2117,28 @@
     "grade_label": "발표 단독",
     "n_originals": 1,
     "n_unrated": 0,
-    "score": 22.6,
+    "score": 20.0,
     "n_independent": 1,
-    "n_articles": 4,
-    "n_domains": 4,
+    "n_articles": 1,
+    "n_domains": 1,
     "blocs": [
-     "prc_state",
-     "unknown"
+     "prc_state"
     ],
     "top_tier": "T3",
     "primary_cited": false,
     "reasons": [
      "중국 관영 진영 단독 보도",
      "최고 등급 관영·정부",
-     "環球時報 Global Times 원고를 China Daily·CGTN·chinadailyhk 가 전재 — 1곳으로 계산",
      "중국 관영 발표만 존재"
     ]
    },
    "perspectives": {
     "prc": [
-     "0cdc176191e0768b",
      "392b2b1aad00736f"
     ],
     "tw_west": []
    },
    "articles": [
-    {
-     "id": "0cdc176191e0768b",
-     "title": "People across Taiwan Strait share aspiration for exchanges, cooperation: mainland spokeswoman",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjBaVFZyNHN0Y1pMYVBCZ2hIczJHTXdabWVPTzBpcW1abTN0bFZIamMyVFpqSmxTRnlKb2kwVk9BVkZHV19WQ2ZJcDAzeDlLYmtrc2NLQlZFYzhUMTZVVm9QRVgwSUNtSTJuNDkxcGR1akhRdll2Zl9RWGdIVVFMZVE4NEdKdVEzYzU0Y0NPdUhUUmk0Q1JldTVBdnF2YUc1ODFlUkFwVWZCaE05RmRfZXNZcU9FRFBBY0dRSg?oc=5",
-     "published": "2026-11-29T01:35:06Z",
-     "lang": "en",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "China Daily",
-     "source_domain": "chinadaily.com.cn",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "중국 국영 영문지",
-     "hedged": false
-    },
     {
      "id": "392b2b1aad00736f",
      "title": "People across Taiwan Strait share aspiration for exchanges, cooperation: mainland spokesperson",
@@ -3201,90 +3180,6 @@
    ]
   },
   {
-   "id": "evt_20261128_07d4ce",
-   "headline": "選舉前夕中共45機艦船擾台海 國軍嚴密監控",
-   "headline_source": "中央廣播電臺",
-   "headline_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tTWRJYTN2TmFHYnFCU18zWk1ST25tZTUxNGh5NWIxOHN5QlotaE5sWUEzVlVIc1RRanRVLW9PaEhUYlRadU9GZU0yVGRTdmZ4VjZaY3hJZWo?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-11-28T02:07:07Z",
-   "last_seen": "2026-11-28T08:00:00Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "state_only",
-    "grade_label": "발표 단독",
-    "n_originals": 2,
-    "n_unrated": 0,
-    "score": 23.5,
-    "n_independent": 1,
-    "n_articles": 2,
-    "n_domains": 2,
-    "blocs": [
-     "tw_state"
-    ],
-    "top_tier": "T3",
-    "primary_cited": false,
-    "reasons": [
-     "대만 국영·정부 진영 단독 보도",
-     "최고 등급 관영·정부",
-     "대만 국영·정부 발표만 존재"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "8d08fa60f42b11df",
-     "d79d17a732e6efff"
-    ]
-   },
-   "articles": [
-    {
-     "id": "8d08fa60f42b11df",
-     "title": "選舉前夕中共45機艦船擾台海 國軍嚴密監控",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tTWRJYTN2TmFHYnFCU18zWk1ST25tZTUxNGh5NWIxOHN5QlotaE5sWUEzVlVIc1RRanRVLW9PaEhUYlRadU9GZU0yVGRTdmZ4VjZaY3hJZWo?oc=5",
-     "published": "2026-11-28T02:07:07Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "incursion",
-      "roc_military",
-      "taiwan_strait"
-     ],
-     "source_name": "中央廣播電臺",
-     "source_domain": "rti.org.tw",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "tw_state",
-     "bloc_label": "대만 국영·정부",
-     "bias": "대만 국영 방송",
-     "hedged": false
-    },
-    {
-     "id": "d79d17a732e6efff",
-     "title": "中共45機艦船台海周邊活動國軍嚴密監控應處| 政治",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcnJlYWMwRVVaaXNWbm5GV0FlbFpQTkxLbUVmOU9ZZE9jZ3RPZnVhMUJjRWxXZjdWdDRrMm5vYi1abDJFN0xBZldlU3VSSDh0T1RJWVpIRGh6a0hsSnJJ?oc=5",
-     "published": "2026-11-28T08:00:00Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "roc_military",
-      "taiwan_strait"
-     ],
-     "source_name": "中央社 CNA",
-     "source_domain": "cna.com.tw",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "tw_state",
-     "bloc_label": "대만 국영·정부",
-     "bias": "대만 국영 통신사",
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261128_74fd26",
    "headline": "Taiwan holds mayoral and district elections, China increases military aircraft around island",
    "headline_source": "vijesti.me",
@@ -4000,6 +3895,69 @@
    ]
   },
   {
+   "id": "evt_20261128_07d4ce",
+   "headline": "選舉前夕中共45機艦船擾台海 國軍嚴密監控",
+   "headline_source": "中央廣播電臺",
+   "headline_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tTWRJYTN2TmFHYnFCU18zWk1ST25tZTUxNGh5NWIxOHN5QlotaE5sWUEzVlVIc1RRanRVLW9PaEhUYlRadU9GZU0yVGRTdmZ4VjZaY3hJZWo?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-11-28T02:07:07Z",
+   "last_seen": "2026-11-28T02:07:07Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 2,
+    "n_unrated": 0,
+    "score": 23.5,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "tw_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "대만 국영·정부 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "대만 국영·정부 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "8d08fa60f42b11df"
+    ]
+   },
+   "articles": [
+    {
+     "id": "8d08fa60f42b11df",
+     "title": "選舉前夕中共45機艦船擾台海 國軍嚴密監控",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tTWRJYTN2TmFHYnFCU18zWk1ST25tZTUxNGh5NWIxOHN5QlotaE5sWUEzVlVIc1RRanRVLW9PaEhUYlRadU9GZU0yVGRTdmZ4VjZaY3hJZWo?oc=5",
+     "published": "2026-11-28T02:07:07Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "roc_military",
+      "taiwan_strait"
+     ],
+     "source_name": "中央廣播電臺",
+     "source_domain": "rti.org.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 방송",
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261128_405745",
    "headline": "台海解碼》陳吉寧落馬震驚海內外，紅色朝堂重演「康熙廢太子」、「九子奪嫡」？學界曝光習近平「立儲」時間表| 楊騰凱 | VIP",
    "headline_source": "風傳媒",
@@ -4593,138 +4551,6 @@
    ]
   },
   {
-   "id": "evt_20261126_6db75f",
-   "headline": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
-   "headline_source": "연합뉴스",
-   "headline_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbklzOG96OGhFbFR2LUxBZ29EZUlfRzdiZjJzRkxKOWpDVkNZbloydmtWTmI2U3NpY2JicWxUUlhqbENfeUt6emhiekZGOUY0elAzTUliVG9UVm_SAWBBVV95cUxPNnhQcUdpMUljaExRcDB2bktYZDFrNFBmbmVoRVFpTGxrLWF5U0ZNc1h5anVwOEthUjZ1SVRYLTN2N2NmZUpyQmZFM2ZQaFNrb2U2MmdsVTJNQkczVjNyWkM?oc=5",
-   "headline_lang": "ko",
-   "first_seen": "2026-11-26T08:00:00Z",
-   "last_seen": "2026-11-27T09:05:48Z",
-   "langs": [
-    "ko",
-    "zh"
-   ],
-   "cross_language": true,
-   "credibility": {
-    "grade": "A",
-    "d_reason": null,
-    "grade_label": "검증됨",
-    "n_originals": 3,
-    "n_unrated": 0,
-    "score": 84.1,
-    "n_independent": 3,
-    "n_articles": 4,
-    "n_domains": 4,
-    "blocs": [
-     "independent",
-     "unknown"
-    ],
-    "top_tier": "T1",
-    "primary_cited": true,
-    "reasons": [
-     "독립 출처 3곳",
-     "최고 등급 통신사·공영",
-     "2개 언어권에서 확인",
-     "정부·군 공식 발표 인용",
-     "鏡週刊 등이 같은 발표 수치를 인용 — 1곳으로 계산"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "9ddbdfd655b1e00e",
-     "0ac8358ac6b86278",
-     "2cf057ac4c1df168",
-     "20f646087538cbbd"
-    ]
-   },
-   "articles": [
-    {
-     "id": "9ddbdfd655b1e00e",
-     "title": "投票前夕不平靜！共軍30架次軍機出海擾台「26架越中線」 國軍嚴密監控",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13RU0yR3dzd1E5N1RKa29HS1d1Z2pKNkc5aGxPcVpldDBRNWtpV1dKRlh1RFBqUWJDYll5aXVmQlpwYko2dnQ0SThCTDQ0MDZmRWlOTEwxMUhDSzQ?oc=5",
-     "published": "2026-11-26T08:00:00Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "incursion",
-      "line_crossing",
-      "median_line",
-      "pla",
-      "roc_military"
-     ],
-     "source_name": "鏡週刊",
-     "source_domain": "mirrormedia.mg",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "0ac8358ac6b86278",
-     "title": "投票日前夕共軍擾台！國防部偵獲30架共機出海 26架逾越中線",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5Q0FjSEJKX0o2UTB3SWJURzZZUUw1a3NGclRlb0ZQLU0tcjE4U0JwZkxfYjdBRHViN1BlOXFiRnFnQXQybm1aMVJIaUhTNExQSWJINUxhQQ?oc=5",
-     "published": "2026-11-27T06:44:00Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "incursion",
-      "line_crossing",
-      "median_line",
-      "pla",
-      "tw_mnd"
-     ],
-     "source_name": "台視新聞網",
-     "source_domain": "news.ttv.com.tw",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "2cf057ac4c1df168",
-     "title": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbklzOG96OGhFbFR2LUxBZ29EZUlfRzdiZjJzRkxKOWpDVkNZbloydmtWTmI2U3NpY2JicWxUUlhqbENfeUt6emhiekZGOUY0elAzTUliVG9UVm_SAWBBVV95cUxPNnhQcUdpMUljaExRcDB2bktYZDFrNFBmbmVoRVFpTGxrLWF5U0ZNc1h5anVwOEthUjZ1SVRYLTN2N2NmZUpyQmZFM2ZQaFNrb2U2MmdsVTJNQkczVjNyWkM?oc=5",
-     "published": "2026-11-27T08:00:00Z",
-     "lang": "ko",
-     "entities": [
-      "aircraft_sortie"
-     ],
-     "source_name": "연합뉴스",
-     "source_domain": "yna.co.kr",
-     "tier": "T1",
-     "tier_label": "통신사·공영",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "20f646087538cbbd",
-     "title": "대만 지방선거 앞두고 중국군 무력 과시‥군용기 30대 동원",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2YzhaMFlMZlIzM1VDd0kzQjNxY1hlRVh1SU5ab0J1LXRXWDE0cW13RC1YT1B1NkNxS1o5Skx3TTJCWWNhU0FrRFc0WlhVeW4wRS1uOWRSR3ZMUDFOYTVTclZyRjBIUVRaeDRoRHJSWlVZTTNq0gF0QVVfeXFMUFVvYXRLOVI0djR3NVZ0OU9HQVJYLTczdHZrYXBTSE11UlVya2xJX3l6S1A2MWRQVUxyVURONG1Nc21kWXNoazZjVXRKNEJ6T1ZucURic2hielZNS0xOd1VoOEg0TF90dXotVWhKSVRDQzB5aUk?oc=5",
-     "published": "2026-11-27T09:05:48Z",
-     "lang": "ko",
-     "entities": [
-      "aircraft_sortie",
-      "pla"
-     ],
-     "source_name": "MBC",
-     "source_domain": "imbc.com",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261127_ffca26",
    "headline": "대만 투표 하루 앞두고 중국군 전투기·폭격기 출격 : 국제",
    "headline_source": "재경일보",
@@ -4901,6 +4727,160 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261124_6db75f",
+   "headline": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
+   "headline_source": "연합뉴스",
+   "headline_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbklzOG96OGhFbFR2LUxBZ29EZUlfRzdiZjJzRkxKOWpDVkNZbloydmtWTmI2U3NpY2JicWxUUlhqbENfeUt6emhiekZGOUY0elAzTUliVG9UVm_SAWBBVV95cUxPNnhQcUdpMUljaExRcDB2bktYZDFrNFBmbmVoRVFpTGxrLWF5U0ZNc1h5anVwOEthUjZ1SVRYLTN2N2NmZUpyQmZFM2ZQaFNrb2U2MmdsVTJNQkczVjNyWkM?oc=5",
+   "headline_lang": "ko",
+   "first_seen": "2026-11-24T08:00:00Z",
+   "last_seen": "2026-11-27T08:00:00Z",
+   "langs": [
+    "ko",
+    "zh"
+   ],
+   "cross_language": true,
+   "credibility": {
+    "grade": "A",
+    "d_reason": null,
+    "grade_label": "검증됨",
+    "n_originals": 4,
+    "n_unrated": 0,
+    "score": 96.0,
+    "n_independent": 4,
+    "n_articles": 5,
+    "n_domains": 5,
+    "blocs": [
+     "independent",
+     "unknown"
+    ],
+    "top_tier": "T1",
+    "primary_cited": true,
+    "reasons": [
+     "독립 출처 4곳",
+     "최고 등급 통신사·공영",
+     "2개 언어권에서 확인",
+     "정부·군 공식 발표 인용",
+     "鏡週刊 등이 같은 발표 수치를 인용 — 1곳으로 계산"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "334bfeccdba162cc",
+     "9ddbdfd655b1e00e",
+     "0ac8358ac6b86278",
+     "20f646087538cbbd",
+     "2cf057ac4c1df168"
+    ]
+   },
+   "articles": [
+    {
+     "id": "334bfeccdba162cc",
+     "title": "共軍11機艦擾台 26日將發射運載火箭經我ADIZ",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QQVkxdHJuMlcyQmczOEpGNE1aM05vSWxmbWplRGNmdE8yVXFjbHlUekxRYkI2Uy1Lb3lVaDktYXQtc1pVSmFyNDBydWpYOG1zVWVmbTlMRi1EUlk1ZlJfdNIBZkFVX3lxTFBmZjNZbDRpd2kzSWJxNXhVdUk1NUdqX1duVURaZUNuZ1Rhb3E0ajZhUzdQQzJ5ZDBWWWNhdWFqbTgtR3E0Vjh6R21YOUdlVDNaUkUyRWVaSjJ3UUFOSkNCa3VuQkROUQ?oc=5",
+     "published": "2026-11-24T08:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "adiz",
+      "aircraft_sortie",
+      "incursion",
+      "pla"
+     ],
+     "source_name": "自由時報",
+     "source_domain": "ltn.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    },
+    {
+     "id": "9ddbdfd655b1e00e",
+     "title": "投票前夕不平靜！共軍30架次軍機出海擾台「26架越中線」 國軍嚴密監控",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13RU0yR3dzd1E5N1RKa29HS1d1Z2pKNkc5aGxPcVpldDBRNWtpV1dKRlh1RFBqUWJDYll5aXVmQlpwYko2dnQ0SThCTDQ0MDZmRWlOTEwxMUhDSzQ?oc=5",
+     "published": "2026-11-26T08:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "line_crossing",
+      "median_line",
+      "pla",
+      "roc_military"
+     ],
+     "source_name": "鏡週刊",
+     "source_domain": "mirrormedia.mg",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "0ac8358ac6b86278",
+     "title": "投票日前夕共軍擾台！國防部偵獲30架共機出海 26架逾越中線",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5Q0FjSEJKX0o2UTB3SWJURzZZUUw1a3NGclRlb0ZQLU0tcjE4U0JwZkxfYjdBRHViN1BlOXFiRnFnQXQybm1aMVJIaUhTNExQSWJINUxhQQ?oc=5",
+     "published": "2026-11-27T08:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "line_crossing",
+      "median_line",
+      "pla",
+      "tw_mnd"
+     ],
+     "source_name": "台視新聞網",
+     "source_domain": "news.ttv.com.tw",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "20f646087538cbbd",
+     "title": "대만 지방선거 앞두고 중국군 무력 과시‥군용기 30대 동원",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2YzhaMFlMZlIzM1VDd0kzQjNxY1hlRVh1SU5ab0J1LXRXWDE0cW13RC1YT1B1NkNxS1o5Skx3TTJCWWNhU0FrRFc0WlhVeW4wRS1uOWRSR3ZMUDFOYTVTclZyRjBIUVRaeDRoRHJSWlVZTTNq0gF0QVVfeXFMUFVvYXRLOVI0djR3NVZ0OU9HQVJYLTczdHZrYXBTSE11UlVya2xJX3l6S1A2MWRQVUxyVURONG1Nc21kWXNoazZjVXRKNEJ6T1ZucURic2hielZNS0xOd1VoOEg0TF90dXotVWhKSVRDQzB5aUk?oc=5",
+     "published": "2026-11-27T08:00:00Z",
+     "lang": "ko",
+     "entities": [
+      "aircraft_sortie",
+      "pla"
+     ],
+     "source_name": "MBC",
+     "source_domain": "imbc.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "2cf057ac4c1df168",
+     "title": "中, 대만 지방선거 하루 앞두고 군용기 30대 동원 '무력 과시'",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbklzOG96OGhFbFR2LUxBZ29EZUlfRzdiZjJzRkxKOWpDVkNZbloydmtWTmI2U3NpY2JicWxUUlhqbENfeUt6emhiekZGOUY0elAzTUliVG9UVm_SAWBBVV95cUxPNnhQcUdpMUljaExRcDB2bktYZDFrNFBmbmVoRVFpTGxrLWF5U0ZNc1h5anVwOEthUjZ1SVRYLTN2N2NmZUpyQmZFM2ZQaFNrb2U2MmdsVTJNQkczVjNyWkM?oc=5",
+     "published": "2026-11-27T08:00:00Z",
+     "lang": "ko",
+     "entities": [
+      "aircraft_sortie"
+     ],
+     "source_name": "연합뉴스",
+     "source_domain": "yna.co.kr",
+     "tier": "T1",
+     "tier_label": "통신사·공영",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
      "hedged": false
     }
    ]
@@ -8716,68 +8696,6 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261124_002ace",
-   "headline": "共軍11機艦擾台 26日將發射運載火箭經我ADIZ",
-   "headline_source": "自由時報",
-   "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QQVkxdHJuMlcyQmczOEpGNE1aM05vSWxmbWplRGNmdE8yVXFjbHlUekxRYkI2Uy1Lb3lVaDktYXQtc1pVSmFyNDBydWpYOG1zVWVmbTlMRi1EUlk1ZlJfdNIBZkFVX3lxTFBmZjNZbDRpd2kzSWJxNXhVdUk1NUdqX1duVURaZUNuZ1Rhb3E0ajZhUzdQQzJ5ZDBWWWNhdWFqbTgtR3E0Vjh6R21YOUdlVDNaUkUyRWVaSjJ3UUFOSkNCa3VuQkROUQ?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-11-24T01:38:00Z",
-   "last_seen": "2026-11-24T01:38:00Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "C",
-    "d_reason": null,
-    "grade_label": "단일 출처",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 25.8,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "independent"
-    ],
-    "top_tier": "T2",
-    "primary_cited": false,
-    "reasons": [
-     "독립 출처 1곳",
-     "최고 등급 주요 일간"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "334bfeccdba162cc"
-    ]
-   },
-   "articles": [
-    {
-     "id": "334bfeccdba162cc",
-     "title": "共軍11機艦擾台 26日將發射運載火箭經我ADIZ",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QQVkxdHJuMlcyQmczOEpGNE1aM05vSWxmbWplRGNmdE8yVXFjbHlUekxRYkI2Uy1Lb3lVaDktYXQtc1pVSmFyNDBydWpYOG1zVWVmbTlMRi1EUlk1ZlJfdNIBZkFVX3lxTFBmZjNZbDRpd2kzSWJxNXhVdUk1NUdqX1duVURaZUNuZ1Rhb3E0ajZhUzdQQzJ5ZDBWWWNhdWFqbTgtR3E0Vjh6R21YOUdlVDNaUkUyRWVaSjJ3UUFOSkNCa3VuQkROUQ?oc=5",
-     "published": "2026-11-24T01:38:00Z",
-     "lang": "zh",
-     "entities": [
-      "adiz",
-      "aircraft_sortie",
-      "incursion",
-      "pla"
-     ],
-     "source_name": "自由時報",
-     "source_domain": "ltn.com.tw",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": "대만 범녹색(친민진당) 성향",
      "hedged": false
     }
    ]
