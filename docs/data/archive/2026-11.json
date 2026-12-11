@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "n_events": 704,
+ "n_events": 705,
  "events": [
   {
    "id": "evt_20261130_2f0a5d",
@@ -1925,12 +1925,74 @@
    ]
   },
   {
-   "id": "evt_20261129_83eacc",
+   "id": "evt_20261129_5824fb",
+   "headline": "選舉日共機休息！昨9艘共艦在台海周邊活動 未偵獲共機擾台",
+   "headline_source": "自由時報",
+   "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WMURIa0todkUzT28wRGtWNzNwUEl0TGNNbXVVN0ZjWWg5TnhvYnJqV0M0ZDVTTnZCckRCbzRoa09tT2NDVVVPeEcta3lNMXZ4dV9aS21XRnFfMnEwV0J0U9IBZkFVX3lxTE5oQU9mbmFOOVl3aS1zdEZYaUJNR1BPbFZYM29MRnRHNUdiVDdWUXgzUjA0SF9SaFMxamFKd3FqRVU2ZVJvNWUxcW11SW9fdDh1RnFnZFkydHMxaG1tY2lzUmYwWVBHZw?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-11-29T08:00:00Z",
+   "last_seen": "2026-11-29T08:00:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "5ea5d45cae127f82"
+    ]
+   },
+   "articles": [
+    {
+     "id": "5ea5d45cae127f82",
+     "title": "選舉日共機休息！昨9艘共艦在台海周邊活動 未偵獲共機擾台",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WMURIa0todkUzT28wRGtWNzNwUEl0TGNNbXVVN0ZjWWg5TnhvYnJqV0M0ZDVTTnZCckRCbzRoa09tT2NDVVVPeEcta3lNMXZ4dV9aS21XRnFfMnEwV0J0U9IBZkFVX3lxTE5oQU9mbmFOOVl3aS1zdEZYaUJNR1BPbFZYM29MRnRHNUdiVDdWUXgzUjA0SF9SaFMxamFKd3FqRVU2ZVJvNWUxcW11SW9fdDh1RnFnZFkydHMxaG1tY2lzUmYwWVBHZw?oc=5",
+     "published": "2026-11-29T08:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "taiwan_strait",
+      "warship"
+     ],
+     "source_name": "自由時報",
+     "source_domain": "ltn.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261128_83eacc",
    "headline": "People across Taiwan Strait share aspiration for exchanges, cooperation: mainland spokeswoman",
    "headline_source": "China Daily",
    "headline_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXliWEFfRjMtSm01MHJZNkVidDhVOS1Camhfc1N6d0lJR0txUDY3ODVrYllPM2F1YTd3WnkzTnNDcl9uMldjeVl6SEhSaWV4MVV3R25pMGxDbEFRWlRNVGxmN1hhTUpNMGhQczlsZEFOalFXTXE5UWpOVUhEZ0VIT25R?oc=5",
    "headline_lang": "en",
-   "first_seen": "2026-11-29T01:35:06Z",
+   "first_seen": "2026-11-28T08:00:00Z",
    "last_seen": "2026-11-29T08:00:00Z",
    "langs": [
     "en"
@@ -1942,10 +2004,10 @@
     "grade_label": "발표 단독",
     "n_originals": 1,
     "n_unrated": 0,
-    "score": 23.7,
+    "score": 26.0,
     "n_independent": 1,
-    "n_articles": 3,
-    "n_domains": 3,
+    "n_articles": 4,
+    "n_domains": 4,
     "blocs": [
      "prc_state",
      "unknown"
@@ -1955,7 +2017,7 @@
     "reasons": [
      "중국 관영 진영 단독 보도",
      "최고 등급 관영·정부",
-     "China Daily 원고를 People's Daily Online·CGTN 가 전재 — 1곳으로 계산",
+     "China Daily 원고를 chinadailyhk·People's Daily Online·CGTN 가 전재 — 1곳으로 계산",
      "중국 관영 발표만 존재"
     ]
    },
@@ -1965,10 +2027,29 @@
      "e106cc1168e49e6d"
     ],
     "tw_west": [
+     "eaf9248dee8d327b",
      "392b2b1aad00736f"
     ]
    },
    "articles": [
+    {
+     "id": "eaf9248dee8d327b",
+     "title": "Mainland: People across Taiwan Strait share aspiration for exchanges, cooperation",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VTnh1UEc3R3haU3h3RFdTdWRIRFJsZFI0NUxqOVl5V1FmSmZpcEUtUTU4MWpzRUFBMFNtdVM1cFU5ZlpPejJYU1piS25ZLXVrdmQwZUhFaEE?oc=5",
+     "published": "2026-11-28T08:00:00Z",
+     "lang": "en",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "chinadailyhk",
+     "source_domain": "chinadailyasia.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
     {
      "id": "0cdc176191e0768b",
      "title": "People across Taiwan Strait share aspiration for exchanges, cooperation: mainland spokeswoman",
@@ -2021,6 +2102,65 @@
      "bloc": "prc_state",
      "bloc_label": "중국 관영",
      "bias": "중국 국영 방송",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261129_36724e",
+   "headline": "대만 지방선거서 국민당 가까스로 승리····‘반중’ 민진당 약진에 중국 “통일 대세 막을 수 없다”",
+   "headline_source": "경향신문",
+   "headline_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZVpuMWdnS3JIZlNsRWlmZ1pKVFBxbC1YTi1PUm1VdmlMVmFoTWRhQ2lJbnA3cjBVRi1uR2dGVzJaWWc5Qzc1WV92NWl2UVU5MjdYYWpLNV96QQ?oc=5",
+   "headline_lang": "ko",
+   "first_seen": "2026-11-29T08:00:00Z",
+   "last_seen": "2026-11-29T08:00:00Z",
+   "langs": [
+    "ko"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "11d0b6180b3029a1"
+    ]
+   },
+   "articles": [
+    {
+     "id": "11d0b6180b3029a1",
+     "title": "대만 지방선거서 국민당 가까스로 승리····‘반중’ 민진당 약진에 중국 “통일 대세 막을 수 없다”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZVpuMWdnS3JIZlNsRWlmZ1pKVFBxbC1YTi1PUm1VdmlMVmFoTWRhQ2lJbnA3cjBVRi1uR2dGVzJaWWc5Qzc1WV92NWl2UVU5MjdYYWpLNV96QQ?oc=5",
+     "published": "2026-11-29T08:00:00Z",
+     "lang": "ko",
+     "entities": [
+      "reunification"
+     ],
+     "source_name": "경향신문",
+     "source_domain": "khan.co.kr",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
      "hedged": false
     }
    ]
@@ -2376,68 +2516,6 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "홍콩 소재·알리바바 그룹 소유",
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261129_5824fb",
-   "headline": "選舉日共機休息！昨9艘共艦在台海周邊活動 未偵獲共機擾台",
-   "headline_source": "自由時報",
-   "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WMURIa0todkUzT28wRGtWNzNwUEl0TGNNbXVVN0ZjWWg5TnhvYnJqV0M0ZDVTTnZCckRCbzRoa09tT2NDVVVPeEcta3lNMXZ4dV9aS21XRnFfMnEwV0J0U9IBZkFVX3lxTE5oQU9mbmFOOVl3aS1zdEZYaUJNR1BPbFZYM29MRnRHNUdiVDdWUXgzUjA0SF9SaFMxamFKd3FqRVU2ZVJvNWUxcW11SW9fdDh1RnFnZFkydHMxaG1tY2lzUmYwWVBHZw?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-11-29T02:37:00Z",
-   "last_seen": "2026-11-29T02:37:00Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "C",
-    "d_reason": null,
-    "grade_label": "단일 출처",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 25.8,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "independent"
-    ],
-    "top_tier": "T2",
-    "primary_cited": false,
-    "reasons": [
-     "독립 출처 1곳",
-     "최고 등급 주요 일간"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "5ea5d45cae127f82"
-    ]
-   },
-   "articles": [
-    {
-     "id": "5ea5d45cae127f82",
-     "title": "選舉日共機休息！昨9艘共艦在台海周邊活動 未偵獲共機擾台",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WMURIa0todkUzT28wRGtWNzNwUEl0TGNNbXVVN0ZjWWg5TnhvYnJqV0M0ZDVTTnZCckRCbzRoa09tT2NDVVVPeEcta3lNMXZ4dV9aS21XRnFfMnEwV0J0U9IBZkFVX3lxTE5oQU9mbmFOOVl3aS1zdEZYaUJNR1BPbFZYM29MRnRHNUdiVDdWUXgzUjA0SF9SaFMxamFKd3FqRVU2ZVJvNWUxcW11SW9fdDh1RnFnZFkydHMxaG1tY2lzUmYwWVBHZw?oc=5",
-     "published": "2026-11-29T02:37:00Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "incursion",
-      "taiwan_strait",
-      "warship"
-     ],
-     "source_name": "自由時報",
-     "source_domain": "ltn.com.tw",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": "대만 범녹색(친민진당) 성향",
      "hedged": false
     }
    ]
