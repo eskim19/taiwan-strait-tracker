@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T05:58:52Z",
+ "updated": "2026-12-13T21:43:47Z",
  "checked": "2026-12-13",
- "duration_sec": 34.5,
+ "duration_sec": 31.7,
  "rolling_days": 14,
- "n_events": 295,
- "n_articles": 322,
+ "n_events": 291,
+ "n_articles": 315,
  "grades": {
+  "C": 117,
   "D": 169,
-  "C": 120,
-  "B": 6
+  "B": 5
  },
  "cross_language_events": 1,
  "tension_error": null,
@@ -18,11 +18,11 @@
  ],
  "all_feeds_failed": false,
  "tier_articles": {
-  "T1": 4,
-  "T2": 123,
-  "T3": 72,
+  "T1": 3,
+  "T2": 120,
+  "T3": 68,
   "T4": 9,
-  "T5": 103,
+  "T5": 105,
   "TA": 2
  },
  "t1_domains": [
@@ -39,7 +39,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 13,
+   "n_adopted": 12,
    "newest": "2026-12-12T12:13:14+00:00",
    "stale": false,
    "error": null
@@ -51,9 +51,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 57,
-   "n_adopted": 30,
-   "newest": "2026-12-12T03:31:00+00:00",
+   "n_entries": 60,
+   "n_adopted": 27,
+   "newest": "2026-12-13T16:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -78,8 +78,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 59,
-   "newest": "2026-12-13T02:21:00+00:00",
+   "n_adopted": 60,
+   "newest": "2026-12-13T20:10:00+00:00",
    "stale": false,
    "error": null
   },
@@ -91,8 +91,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 9,
-   "newest": "2026-12-13T04:18:08+00:00",
+   "n_adopted": 12,
+   "newest": "2026-12-12T23:07:43+00:00",
    "stale": false,
    "error": null
   },
@@ -104,8 +104,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 11,
-   "newest": "2026-12-13T05:32:00+00:00",
+   "n_adopted": 9,
+   "newest": "2026-12-13T12:28:00+00:00",
    "stale": false,
    "error": null
   },
@@ -116,9 +116,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 29,
+   "n_entries": 24,
    "n_adopted": 0,
-   "newest": "2026-12-12T12:28:23+00:00",
+   "newest": "2026-12-13T11:58:16+00:00",
    "stale": false,
    "error": null
   },
@@ -129,9 +129,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 46,
-   "n_adopted": 1,
-   "newest": "2026-12-13T00:00:00+00:00",
+   "n_entries": 47,
+   "n_adopted": 0,
+   "newest": "2026-12-14T00:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -144,7 +144,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-13T04:49:09+00:00",
+   "newest": "2026-12-13T16:22:06+00:00",
    "stale": false,
    "error": null
   },
@@ -157,7 +157,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-13T03:38:00+00:00",
+   "newest": "2026-12-13T11:34:00+00:00",
    "stale": false,
    "error": null
   },
@@ -194,9 +194,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 98,
+   "n_entries": 97,
    "n_adopted": 1,
-   "newest": "2026-12-13T05:25:49+00:00",
+   "newest": "2026-12-13T13:46:27+00:00",
    "stale": false,
    "error": null
   },
@@ -209,7 +209,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-13T00:27:57+00:00",
+   "newest": "2026-12-13T19:22:18+00:00",
    "stale": false,
    "error": null
   },
@@ -222,7 +222,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-13T05:32:43+00:00",
+   "newest": "2026-12-13T20:43:26+00:00",
    "stale": false,
    "error": null
   },
@@ -245,6 +245,11 @@
    "domain": "n.yam.com",
    "n_articles": 5,
    "sample_title": "國民黨副主席蕭旭岑會見捷克跨黨派議員團 談台海和平與能源合作"
+  },
+  {
+   "domain": "mnews.tw",
+   "n_articles": 3,
+   "sample_title": "川習四會談台海？ F-16新機再抵台2／F-16V第三批6架月底前抵台 將迎來首架雙座機"
   },
   {
    "domain": "economy.ac",
@@ -327,19 +332,14 @@
    "sample_title": "谷力哲拜會海委會 提及台海安全已非遙遠議題|戰略臺灣"
   },
   {
+   "domain": "thedefensewatch.com",
+   "n_articles": 1,
+   "sample_title": "Taiwan Air Force Formally Receives First Two MQ-9B Surveillance Drones"
+  },
+  {
    "domain": "ek21.com",
    "n_articles": 1,
    "sample_title": "華府論壇傳捷報！國民黨提「中華民國」入台海決議無異議過關- 尋夢新聞"
-  },
-  {
-   "domain": "i-meihua.com",
-   "n_articles": 1,
-   "sample_title": "記者編輯部| 【李其澤專欄】蓋耶哥的台海警告：美國協防的條件與代價"
-  },
-  {
-   "domain": "zona-militar.com",
-   "n_articles": 1,
-   "sample_title": "From J-16 fighters to H-6K bombers: Taiwan recorded 78 Chinese military aircraft"
   }
  ]
 }
