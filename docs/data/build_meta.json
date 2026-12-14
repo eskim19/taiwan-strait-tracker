@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T21:43:47Z",
- "checked": "2026-12-13",
- "duration_sec": 31.7,
+ "updated": "2026-12-14T14:14:28Z",
+ "checked": "2026-12-14",
+ "duration_sec": 33.0,
  "rolling_days": 14,
- "n_events": 291,
- "n_articles": 315,
+ "n_events": 287,
+ "n_articles": 313,
  "grades": {
-  "C": 117,
-  "D": 169,
-  "B": 5
+  "D": 170,
+  "C": 113,
+  "B": 4
  },
  "cross_language_events": 1,
  "tension_error": null,
@@ -19,10 +19,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 3,
-  "T2": 120,
-  "T3": 68,
-  "T4": 9,
-  "T5": 105,
+  "T2": 115,
+  "T3": 66,
+  "T4": 8,
+  "T5": 114,
   "TA": 2
  },
  "t1_domains": [
@@ -39,7 +39,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 12,
+   "n_adopted": 11,
    "newest": "2026-12-12T12:13:14+00:00",
    "stale": false,
    "error": null
@@ -51,9 +51,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 60,
-   "n_adopted": 27,
-   "newest": "2026-12-13T16:00:00+00:00",
+   "n_entries": 57,
+   "n_adopted": 22,
+   "newest": "2026-12-14T09:43:54+00:00",
    "stale": false,
    "error": null
   },
@@ -65,7 +65,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 10,
+   "n_adopted": 11,
    "newest": "2026-12-11T18:18:08+00:00",
    "stale": false,
    "error": null
@@ -78,8 +78,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 60,
-   "newest": "2026-12-13T20:10:00+00:00",
+   "n_adopted": 55,
+   "newest": "2026-12-14T13:57:00+00:00",
    "stale": false,
    "error": null
   },
@@ -91,8 +91,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 12,
-   "newest": "2026-12-12T23:07:43+00:00",
+   "n_adopted": 10,
+   "newest": "2026-12-14T01:07:14+00:00",
    "stale": false,
    "error": null
   },
@@ -104,8 +104,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 9,
-   "newest": "2026-12-13T12:28:00+00:00",
+   "n_adopted": 7,
+   "newest": "2026-12-14T12:58:23+00:00",
    "stale": false,
    "error": null
   },
@@ -116,9 +116,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 24,
+   "n_entries": 46,
    "n_adopted": 0,
-   "newest": "2026-12-13T11:58:16+00:00",
+   "newest": "2026-12-14T12:51:45+00:00",
    "stale": false,
    "error": null
   },
@@ -144,7 +144,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-13T16:22:06+00:00",
+   "newest": "2026-12-14T13:41:32+00:00",
    "stale": false,
    "error": null
   },
@@ -157,7 +157,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-13T11:34:00+00:00",
+   "newest": "2026-12-14T12:11:00+00:00",
    "stale": false,
    "error": null
   },
@@ -194,9 +194,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 97,
+   "n_entries": 98,
    "n_adopted": 1,
-   "newest": "2026-12-13T13:46:27+00:00",
+   "newest": "2026-12-14T13:22:07+00:00",
    "stale": false,
    "error": null
   },
@@ -209,7 +209,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-13T19:22:18+00:00",
+   "newest": "2026-12-14T09:43:56+00:00",
    "stale": false,
    "error": null
   },
@@ -222,7 +222,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-13T20:43:26+00:00",
+   "newest": "2026-12-14T12:23:52+00:00",
    "stale": false,
    "error": null
   },
@@ -243,13 +243,18 @@
  "unrated_domains": [
   {
    "domain": "n.yam.com",
-   "n_articles": 5,
-   "sample_title": "國民黨副主席蕭旭岑會見捷克跨黨派議員團 談台海和平與能源合作"
+   "n_articles": 6,
+   "sample_title": "彭博列2027全球經濟8大風險 台海若開戰恐損失5兆美元 AI泡沫、債務危機列警訊"
   },
   {
    "domain": "mnews.tw",
+   "n_articles": 4,
+   "sample_title": "美專家揭共軍犯台罩門 「人命犧牲」攸關政權存亡"
+  },
+  {
+   "domain": "today.line.me",
    "n_articles": 3,
-   "sample_title": "川習四會談台海？ F-16新機再抵台2／F-16V第三批6架月底前抵台 將迎來首架雙座機"
+   "sample_title": "川習今年第4度會晤 盧秀燕籲政府緊盯半導體與台海議題：對台灣影響重大 | CTWANT"
   },
   {
    "domain": "economy.ac",
@@ -257,19 +262,29 @@
    "sample_title": "Share of Goods Imports and Exports Passi Through the Taiwan Strait, 2024"
   },
   {
-   "domain": "today.line.me",
-   "n_articles": 3,
-   "sample_title": "邁阿密G20「川習會」下週登場 盧比歐定調「戰略穩定」、華府專家促硬起來談台海 | TVBS"
-  },
-  {
-   "domain": "wisevoter.com",
-   "n_articles": 3,
-   "sample_title": "Mainland Says Taiwan Will Not Become \"Cannon Fodder\" in a War, Rejecting Drone-S"
-  },
-  {
    "domain": "zaobao.com.sg",
    "n_articles": 3,
    "sample_title": "Value of Taiwan-US military cooperation contract rises nearly fourfold"
+  },
+  {
+   "domain": "cmoney.tw",
+   "n_articles": 2,
+   "sample_title": "美專家：人口結構影響中國作戰意願，若發生台海戰爭恐損失重大- 股市爆料同學會"
+  },
+  {
+   "domain": "international.astroawani.com",
+   "n_articles": 2,
+   "sample_title": "Taiwan says US military exchanges form 'cornerstone' of regional peace"
+  },
+  {
+   "domain": "facebook.com",
+   "n_articles": 2,
+   "sample_title": "【2027全球3大經濟風險！彭博點名「台海戰爭」 AI泡沫與網攻也入列】 《彭博》點名中國對台動武！ （#01J）"
+  },
+  {
+   "domain": "shotnews.tw",
+   "n_articles": 2,
+   "sample_title": "台海週報：共機少7成 逾越中線僅2架次"
   },
   {
    "domain": "ntd.com",
@@ -280,6 +295,16 @@
    "domain": "botasot.info",
    "n_articles": 2,
    "sample_title": "Taiwan's military on alert"
+  },
+  {
+   "domain": "wikitree.co.kr",
+   "n_articles": 2,
+   "sample_title": "“중국의 대만침공 시기 임박”… 섬뜩한 경고가 터져 나왔다"
+  },
+  {
+   "domain": "wisevoter.com",
+   "n_articles": 2,
+   "sample_title": "Mainland Says Taiwan Will Not Become \"Cannon Fodder\" in a War, Rejecting Drone-S"
   },
   {
    "domain": "kinliu.hk",
@@ -312,34 +337,9 @@
    "sample_title": "睽違15年！共軍大幅修訂新版《軍語》 這個詞貫穿全書逾五分之一- 兩岸"
   },
   {
-   "domain": "ww2.money-link.com.tw",
+   "domain": "pinnews.com.tw",
    "n_articles": 1,
-   "sample_title": "《國際政治》台海若開戰 南韓恐難置身事外"
-  },
-  {
-   "domain": "defence-industry.eu",
-   "n_articles": 1,
-   "sample_title": "Taiwan takes delivery of first MQ-9B drones for surveillance of Taiwan Strait an"
-  },
-  {
-   "domain": "g-enews.com",
-   "n_articles": 1,
-   "sample_title": "대만 국방부, 중국 대규모 군용기 중간선 돌파·함대 배치 주장"
-  },
-  {
-   "domain": "ocacnews.net",
-   "n_articles": 1,
-   "sample_title": "谷力哲拜會海委會 提及台海安全已非遙遠議題|戰略臺灣"
-  },
-  {
-   "domain": "thedefensewatch.com",
-   "n_articles": 1,
-   "sample_title": "Taiwan Air Force Formally Receives First Two MQ-9B Surveillance Drones"
-  },
-  {
-   "domain": "ek21.com",
-   "n_articles": 1,
-   "sample_title": "華府論壇傳捷報！國民黨提「中華民國」入台海決議無異議過關- 尋夢新聞"
+   "sample_title": "台海局勢與文明進化系列(一) 當美中尋求戰略再平衡之際，台灣政黨間的兩岸路線何去何從？"
   }
  ]
 }
