@@ -1,15 +1,215 @@
 {
  "month": "2026-12",
- "n_events": 329,
+ "n_events": 355,
  "events": [
   {
-   "id": "evt_20261216_9d80df",
-   "headline": "共機擾台竟成兩岸「對峙」 民進黨：蔣萬安敢不敢當面要求中共停止擾台？",
-   "headline_source": "FTNN 新聞網",
-   "headline_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xMW5aeUEwY21kU3U4QlRNWFM2Vk9sdFZIZ0FpNkk5N1Fnb1hYdUtvUHgwYkNyNkp0VENJeWY0WDNMXzhPa0RuRDdyOA?oc=5",
+   "id": "evt_20261217_f909c4",
+   "headline": "Taipei mayor urges fewer cross-strait standoffs, MAC responds",
+   "headline_source": "Taipei Times",
+   "headline_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869629",
+   "headline_lang": "en",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "last_seen": "2026-12-17T00:00:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "cd06936bcb1bca1c"
+    ]
+   },
+   "articles": [
+    {
+     "id": "cd06936bcb1bca1c",
+     "title": "Taipei mayor urges fewer cross-strait standoffs, MAC responds",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869629",
+     "published": "2026-12-17T00:00:00Z",
+     "lang": "en",
+     "entities": [
+      "taipei",
+      "taiwan_strait"
+     ],
+     "source_name": "Taipei Times",
+     "source_domain": "taipeitimes.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_4101ae",
+   "headline": "專家解讀：美方此次表態是對台海緊張局勢的降溫舉措",
+   "headline_source": "大公文匯網",
+   "headline_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkTksybUljbmVJTi16ZFZDUUZuYUQwdDRhd2N4a1JLWkhCb3VSSXBLZTN2ak1JLXM2Zl9IZDhZM24tUnVtSl83TG5mMHZrUlMxNmhsYjA1NV8xRUtmZ2lqSktoczJzU1dnT0ZkZWxLd0I?oc=5",
    "headline_lang": "zh",
-   "first_seen": "2026-12-16T05:21:00Z",
-   "last_seen": "2026-12-16T05:21:00Z",
+   "first_seen": "2026-12-16T14:07:33Z",
+   "last_seen": "2026-12-16T14:07:33Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "318dcca700cfba5d"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "318dcca700cfba5d",
+     "title": "專家解讀：美方此次表態是對台海緊張局勢的降溫舉措",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkTksybUljbmVJTi16ZFZDUUZuYUQwdDRhd2N4a1JLWkhCb3VSSXBLZTN2ak1JLXM2Zl9IZDhZM24tUnVtSl83TG5mMHZrUlMxNmhsYjA1NV8xRUtmZ2lqSktoczJzU1dnT0ZkZWxLd0I?oc=5",
+     "published": "2026-12-16T14:07:33Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "大公文匯網",
+     "source_domain": "tkww.hk",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "홍콩 친중공 매체",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_55ddf1",
+   "headline": "黑熊學院》中國科研船頻現台海背後的軍事圖謀",
+   "headline_source": "自由時報",
+   "headline_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kSEQtRE96NTNJTzRXLUdGXzZsNnZMN0FydGJfQnVtX2dIc1EybFB6eWdiSHhtZVl3UE9naGJua0MwVUtlaWhmN2FaOVFxNEZ5cm5nVGpDSU9JbWRjWnp5N3p30gFnQVVfeXFMTzRsaU5WaUd4MTNZTVdmdkxHeWFaNGQ1WDZaYUM4Wjc3NDBRZnpmYUI4bFpqUnRpY1dOTkZNM3J0Q1NzV082UzkyX3R5VGNBZWYwN0VkNWdwSC1yZ1cwY3l0bC1XX1RhMA?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T13:00:00Z",
+   "last_seen": "2026-12-16T13:07:03Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 26.0,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "independent",
+     "unknown"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간",
+     "自由時報 원고를 CMoney 가 전재 — 1곳으로 계산"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "911c52002f99020d",
+     "cd4b91a608f13ba9"
+    ]
+   },
+   "articles": [
+    {
+     "id": "911c52002f99020d",
+     "title": "黑熊學院》中國科研船頻現台海背後的軍事圖謀",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kSEQtRE96NTNJTzRXLUdGXzZsNnZMN0FydGJfQnVtX2dIc1EybFB6eWdiSHhtZVl3UE9naGJua0MwVUtlaWhmN2FaOVFxNEZ5cm5nVGpDSU9JbWRjWnp5N3p30gFnQVVfeXFMTzRsaU5WaUd4MTNZTVdmdkxHeWFaNGQ1WDZaYUM4Wjc3NDBRZnpmYUI4bFpqUnRpY1dOTkZNM3J0Q1NzV082UzkyX3R5VGNBZWYwN0VkNWdwSC1yZ1cwY3l0bC1XX1RhMA?oc=5",
+     "published": "2026-12-16T13:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "自由時報",
+     "source_domain": "ltn.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    },
+    {
+     "id": "cd4b91a608f13ba9",
+     "title": "黑熊學院》中國科研船頻現台海背後的軍事圖謀- 股市爆料同學會",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10OU9KS2pFRUNuOURJUWt3R3lWN3BNTmh1OWNlXzVweEJGUDNJcl83cXBybEdOTWd3SXREc1RzbXcwaXR2N2g5Vkd3T0o5dnl5d3JJeWF1MUc?oc=5",
+     "published": "2026-12-16T13:07:03Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "CMoney",
+     "source_domain": "cmoney.tw",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_9dc2b2",
+   "headline": "論壇上稱「兩岸少對峙、雙城多共好」 民進黨：蔣萬安為何不敢當面要求中共停止擾台？",
+   "headline_source": "台灣好新聞",
+   "headline_url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOX2ZSR2dXTExvQTZiV2hHWTlYVWpVZmRkcUo5dE9pell5RkZfVEJzdmRjaEN6T1RHRmlPSVZhZWpncjJzZEk1RlJlV3Q2VExsZ1NnZnlJUUVuQ1R3bkhrWTBLVWVjcFN4ZkxEN1NNQnB2WVBNb3RYNTNkTGRQRE02QmxRYnBESmtTcWJJUHNvZUdfS2EzR1YzVU8xbU1JNWRkcEpUM2lKZzBaM04wUHNRRVBmSjVwejJwNUhLNFdEWmg2VWh3R3RycXBFVmxlUnNjQmZILUo5X2F3TkR6SEFIbF9OdTVZU2hiUXdPeWZodnVWZVFuSXNjUUZuTV9pd1JTdVRva1E1MlN1S2xSTEY3SkFPNEpLdThkRmh3T2NReWV3ckwtamZ6cEJKNmpKd3YwTmxHR3ZzYzY5QmlhSjg0SUx1TkNqR1JsMlZQVFAxdmtITUhLZmd6ejNNSjFGRHFJZlRBbFhyVlFpME41aFZnZExxLXZ1NnJ2cHY1MnBZZG1tRUROalJJOTR2R0RZYy1GZmU4blJCXzRvM2VfZDg0WXdtdXI1eHJDTWN2bmVOaUFZZ2NseWtvLXlIb0Z1VXpfNU5kLW03Qk1RejFubWlONG4yTWxEa05DbkJjRXE1ajkzQV9XU2VyXzJOWG5WS2ZmeklWbjU0OUN5bGs5UHpqVzNsT2xHcjZoSDJTaTB1cGpXdlRxVkVQeVNtMEdJSGE1cFFhR2dn?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T13:00:00Z",
+   "last_seen": "2026-12-16T13:00:00Z",
    "langs": [
     "zh"
    ],
@@ -38,7 +238,574 @@
    "perspectives": {
     "prc": [],
     "tw_west": [
-     "066aa64324009ed1"
+     "c490ae6a01d20f07"
+    ]
+   },
+   "articles": [
+    {
+     "id": "c490ae6a01d20f07",
+     "title": "論壇上稱「兩岸少對峙、雙城多共好」 民進黨：蔣萬安為何不敢當面要求中共停止擾台？",
+     "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOX2ZSR2dXTExvQTZiV2hHWTlYVWpVZmRkcUo5dE9pell5RkZfVEJzdmRjaEN6T1RHRmlPSVZhZWpncjJzZEk1RlJlV3Q2VExsZ1NnZnlJUUVuQ1R3bkhrWTBLVWVjcFN4ZkxEN1NNQnB2WVBNb3RYNTNkTGRQRE02QmxRYnBESmtTcWJJUHNvZUdfS2EzR1YzVU8xbU1JNWRkcEpUM2lKZzBaM04wUHNRRVBmSjVwejJwNUhLNFdEWmg2VWh3R3RycXBFVmxlUnNjQmZILUo5X2F3TkR6SEFIbF9OdTVZU2hiUXdPeWZodnVWZVFuSXNjUUZuTV9pd1JTdVRva1E1MlN1S2xSTEY3SkFPNEpLdThkRmh3T2NReWV3ckwtamZ6cEJKNmpKd3YwTmxHR3ZzYzY5QmlhSjg0SUx1TkNqR1JsMlZQVFAxdmtITUhLZmd6ejNNSjFGRHFJZlRBbFhyVlFpME41aFZnZExxLXZ1NnJ2cHY1MnBZZG1tRUROalJJOTR2R0RZYy1GZmU4blJCXzRvM2VfZDg0WXdtdXI1eHJDTWN2bmVOaUFZZ2NseWtvLXlIb0Z1VXpfNU5kLW03Qk1RejFubWlONG4yTWxEa05DbkJjRXE1ajkzQV9XU2VyXzJOWG5WS2ZmeklWbjU0OUN5bGs5UHpqVzNsT2xHcjZoSDJTaTB1cGpXdlRxVkVQeVNtMEdJSGE1cFFhR2dn?oc=5",
+     "published": "2026-12-16T13:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "incursion",
+      "taiwan_strait"
+     ],
+     "source_name": "台灣好新聞",
+     "source_domain": "taiwanhot.net",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_6099fb",
+   "headline": "Mainland to deepen cross-Strait economic ties, support Taiwan businesses",
+   "headline_source": "China Daily",
+   "headline_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sNmZFR3FVSDlmRW9uekwycFRnUVp2b2czOFRReUtRczJrb2RmdGhReHl1RjhIWDhQTF9wdWE5UmFwNVdDTFA5cGM1bldFdXZrcXNuU3ptNmh1U3dzdlVfMm5scmN1NFk2Y0pjd1otb3EtakdBZE9wQUdxWXFhUQ?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T12:30:52Z",
+   "last_seen": "2026-12-16T12:30:52Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "0fddf5d79f62855b"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "0fddf5d79f62855b",
+     "title": "Mainland to deepen cross-Strait economic ties, support Taiwan businesses",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sNmZFR3FVSDlmRW9uekwycFRnUVp2b2czOFRReUtRczJrb2RmdGhReHl1RjhIWDhQTF9wdWE5UmFwNVdDTFA5cGM1bldFdXZrcXNuU3ptNmh1U3dzdlVfMm5scmN1NFk2Y0pjd1otb3EtakdBZE9wQUdxWXFhUQ?oc=5",
+     "published": "2026-12-16T12:30:52Z",
+     "lang": "en",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "China Daily",
+     "source_domain": "chinadaily.com.cn",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 영문지",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_b7a9e7",
+   "headline": "Mainland: 'Taiwan independence' and cross-Strait peace are incompatible",
+   "headline_source": "CGTN",
+   "headline_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGdLX2dXRXJRb0RNOHJmVjNzWllWMEJTS2ZzbTFRMjFjT2NCNjNvS1VlSW5HNFhYT2p4UnkzbVVLNjJ5UzhRZTR1amNLWTJpLWNaNlRrWl91UlVuNWthdUpLenlXc0hnTWZnOVd2Zi1xdFVxcGxaMVMyWjdGcGM4bFU4Rm9Pb3h5UHV2V3JkX0hya1JfVVE2aTlPNXpyYk0wRjd3RElRcS0xTEotZHVISEtwUTBkOHJMb01mRENn?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T11:46:15Z",
+   "last_seen": "2026-12-16T11:46:15Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "4131a5665d6aa70e"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "4131a5665d6aa70e",
+     "title": "Mainland: 'Taiwan independence' and cross-Strait peace are incompatible",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGdLX2dXRXJRb0RNOHJmVjNzWllWMEJTS2ZzbTFRMjFjT2NCNjNvS1VlSW5HNFhYT2p4UnkzbVVLNjJ5UzhRZTR1amNLWTJpLWNaNlRrWl91UlVuNWthdUpLenlXc0hnTWZnOVd2Zi1xdFVxcGxaMVMyWjdGcGM4bFU4Rm9Pb3h5UHV2V3JkX0hya1JfVVE2aTlPNXpyYk0wRjd3RElRcS0xTEotZHVISEtwUTBkOHJMb01mRENn?oc=5",
+     "published": "2026-12-16T11:46:15Z",
+     "lang": "en",
+     "entities": [
+      "independence",
+      "taiwan_strait"
+     ],
+     "source_name": "CGTN",
+     "source_domain": "cgtn.com",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 방송",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_a33917",
+   "headline": "蔣萬安稱兩岸機艦對峙 被追問才譴責共機擾台",
+   "headline_source": "新唐人 NTD",
+   "headline_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55VHRMT0tjdWx1ZmItMGU0YVBPeWVjSUl6a3pqeG9ITEdlN0duTC1CUzFGR05EYXlvUk82bUdqNkdIN0tUb0JETG1UVXBMV3FyWHNUVzZ5ckRaUFFxaDJpRkVOOWI?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T11:45:55Z",
+   "last_seen": "2026-12-16T11:45:55Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "partisan",
+    "grade_label": "성향 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 16.5,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T4",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 성향 매체"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "9c77fe4843117c02"
+    ]
+   },
+   "articles": [
+    {
+     "id": "9c77fe4843117c02",
+     "title": "蔣萬安稱兩岸機艦對峙 被追問才譴責共機擾台",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55VHRMT0tjdWx1ZmItMGU0YVBPeWVjSUl6a3pqeG9ITEdlN0duTC1CUzFGR05EYXlvUk82bUdqNkdIN0tUb0JETG1UVXBMV3FyWHNUVzZ5ckRaUFFxaDJpRkVOOWI?oc=5",
+     "published": "2026-12-16T11:45:55Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "condemn",
+      "incursion",
+      "taiwan_strait"
+     ],
+     "source_name": "新唐人 NTD",
+     "source_domain": "ntdtv.com.tw",
+     "tier": "T4",
+     "tier_label": "성향 매체",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "파룬궁 계열·강한 반중공 논조",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_f050c4",
+   "headline": "川習4會 陸委會：台海現狀不因中共錯假敘事改變",
+   "headline_source": "聯合報",
+   "headline_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWUh2b1MwLXlQd1pwdldrbE5uNmZwOXN5VmR1bzdadTliblQ4OWhsVTNvQ214MHhpZjNoTUU3alFrOTJlQThHbmdNOG1nR3BnNnNtV3E3U0ZJcUtWTDJqV3dET3J3dFc2YVl0MDhmRVNzM3lXdHdPMExtbEF3aV9GTtIBX0FVX3lxTE5qR0xFaDRJTWlKNE15dEU1MENrZ2p3eGloay13cFdKU1R0RC13UzQwZmpSWGVJMUg2RUgtcEdrTmxocDg5SG9tV0Rhd2c1WEE5VnRXazBZVFFwTnVJZ2Mw?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T11:22:45Z",
+   "last_seen": "2026-12-16T11:22:45Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "1ddb83a596ba73c2"
+    ]
+   },
+   "articles": [
+    {
+     "id": "1ddb83a596ba73c2",
+     "title": "川習4會 陸委會：台海現狀不因中共錯假敘事改變",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWUh2b1MwLXlQd1pwdldrbE5uNmZwOXN5VmR1bzdadTliblQ4OWhsVTNvQ214MHhpZjNoTUU3alFrOTJlQThHbmdNOG1nR3BnNnNtV3E3U0ZJcUtWTDJqV3dET3J3dFc2YVl0MDhmRVNzM3lXdHdPMExtbEF3aV9GTtIBX0FVX3lxTE5qR0xFaDRJTWlKNE15dEU1MENrZ2p3eGloay13cFdKU1R0RC13UzQwZmpSWGVJMUg2RUgtcEdrTmxocDg5SG9tV0Rhd2c1WEE5VnRXazBZVFFwTnVJZ2Mw?oc=5",
+     "published": "2026-12-16T11:22:45Z",
+     "lang": "zh",
+     "entities": [
+      "mac",
+      "status_quo",
+      "taiwan_strait"
+     ],
+     "source_name": "聯合報",
+     "source_domain": "udn.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범파란(친국민당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_68e4f2",
+   "headline": "中共一邊交流一邊武嚇 陸委會：共軍擾台未減少",
+   "headline_source": "大紀元 Epoch Times",
+   "headline_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsUUNEbDgtSS1oSlFUNmhteXJ0WE9NQ3c3ZWxWVnA3OWx0UW5WOFB5ZTZEYjBud0F0UXVuN1A4aDgteDFnSWlnQ2lJS0NjaloyYy1IcGZtWkowQVlBZV9PdkFB0gFnQVVfeXFMTVRPWUtRUXpsY1lYcGYtUEVEQWUxSXQ5Y19IZ0VTQTJyOVlwYV94bkV6U2NVbEdzdTJkbjdtRzNTcEgzaXRJTGFwOG5Ya1NZQ0E5UExsUGJObVl0eVNndlcxV2dTemtfMA?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T10:56:00Z",
+   "last_seen": "2026-12-16T10:56:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "partisan",
+    "grade_label": "성향 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 16.5,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T4",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 성향 매체"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "35e2813f30ea8a15"
+    ]
+   },
+   "articles": [
+    {
+     "id": "35e2813f30ea8a15",
+     "title": "中共一邊交流一邊武嚇 陸委會：共軍擾台未減少",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsUUNEbDgtSS1oSlFUNmhteXJ0WE9NQ3c3ZWxWVnA3OWx0UW5WOFB5ZTZEYjBud0F0UXVuN1A4aDgteDFnSWlnQ2lJS0NjaloyYy1IcGZtWkowQVlBZV9PdkFB0gFnQVVfeXFMTVRPWUtRUXpsY1lYcGYtUEVEQWUxSXQ5Y19IZ0VTQTJyOVlwYV94bkV6U2NVbEdzdTJkbjdtRzNTcEgzaXRJTGFwOG5Ya1NZQ0E5UExsUGJObVl0eVNndlcxV2dTemtfMA?oc=5",
+     "published": "2026-12-16T10:56:00Z",
+     "lang": "zh",
+     "entities": [
+      "incursion",
+      "mac",
+      "pla"
+     ],
+     "source_name": "大紀元 Epoch Times",
+     "source_domain": "epochtimes.com",
+     "tier": "T4",
+     "tier_label": "성향 매체",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "파룬궁 계열·강한 반중공 논조",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_34e097",
+   "headline": "聚焦台海 - 藍委盼春節前確定總統人選 國民黨2028年若要重返執政誰來出戰至關重要",
+   "headline_source": "RFI",
+   "headline_url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxPX05UakhDODZseGFqUEVQaXF2YmduVVJpU1RsWDEzdkdtYlVIS0RWcEFGT1RtVmhFZlBUN19YanUwTEtwZWZuckZ0TlJ2Vk9SWHg1em5MZjdpY0VDVk1lRzNFd0tWRW0wWktKWGttY01YWkhiLXFMLUJfWi04ZzdjQXg3aTVnbnNfeXNCS3FyVzQ4ZnFDaGhoOHVHdm5sbzU0VjhrdnY0aVR1c2tsNWFfRlkwVEZGbTRNUnBGblUza3dRRVVudzdjdTlwNzJzTG4wdTllVkM0Q0NUX3dkMlJacklmbkgzN2JfeVVsVDhKZE5pRDQyVFZ2U2s4SmZ0U29GbEdZS2RqQWhtelBDcFo2eFZpbkZDX09Fa2R6V0trdUxjUDJUTWZ5WUpvN3hDcjEzU3Fyc0Q4RXhLeTZvZ1haQmdHN3VjbS02UVRTSWJMV3V1U3JWRFZXTG45aWpUcVZTVURrb2JaczZqeXVOT2lDNW1jbWNUNmNGYXBMbkpoQkd1aW9HMndmWWdTQ25WUHJ4U0hJX0VvbFEzZWlqTTNFOEJmQUlINkxMbEdDR2hFNzBxTHZzQ0xYdWs5YnpPNTd6QVNpMk9NRG1rYjBBUEZndjBxYXJHYlY2Q3VZRFRjQVMwbGVaQ1pvZTkyMkJTdHJIRE5FVUNZakRwTzBtUnNsMmVYY0RmT2tXWU5NQmgtSlFzSEh3dEY0?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T10:31:41Z",
+   "last_seen": "2026-12-16T10:31:41Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "B",
+    "d_reason": null,
+    "grade_label": "개연적",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 29.3,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T1",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 통신사·공영"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "2e7a49a43adf4549"
+    ]
+   },
+   "articles": [
+    {
+     "id": "2e7a49a43adf4549",
+     "title": "聚焦台海 - 藍委盼春節前確定總統人選 國民黨2028年若要重返執政誰來出戰至關重要",
+     "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxPX05UakhDODZseGFqUEVQaXF2YmduVVJpU1RsWDEzdkdtYlVIS0RWcEFGT1RtVmhFZlBUN19YanUwTEtwZWZuckZ0TlJ2Vk9SWHg1em5MZjdpY0VDVk1lRzNFd0tWRW0wWktKWGttY01YWkhiLXFMLUJfWi04ZzdjQXg3aTVnbnNfeXNCS3FyVzQ4ZnFDaGhoOHVHdm5sbzU0VjhrdnY0aVR1c2tsNWFfRlkwVEZGbTRNUnBGblUza3dRRVVudzdjdTlwNzJzTG4wdTllVkM0Q0NUX3dkMlJacklmbkgzN2JfeVVsVDhKZE5pRDQyVFZ2U2s4SmZ0U29GbEdZS2RqQWhtelBDcFo2eFZpbkZDX09Fa2R6V0trdUxjUDJUTWZ5WUpvN3hDcjEzU3Fyc0Q4RXhLeTZvZ1haQmdHN3VjbS02UVRTSWJMV3V1U3JWRFZXTG45aWpUcVZTVURrb2JaczZqeXVOT2lDNW1jbWNUNmNGYXBMbkpoQkd1aW9HMndmWWdTQ25WUHJ4U0hJX0VvbFEzZWlqTTNFOEJmQUlINkxMbEdDR2hFNzBxTHZzQ0xYdWs5YnpPNTd6QVNpMk9NRG1rYjBBUEZndjBxYXJHYlY2Q3VZRFRjQVMwbGVaQ1pvZTkyMkJTdHJIRE5FVUNZakRwTzBtUnNsMmVYY0RmT2tXWU5NQmgtSlFzSEh3dEY0?oc=5",
+     "published": "2026-12-16T10:31:41Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "RFI",
+     "source_domain": "rfi.fr",
+     "tier": "T1",
+     "tier_label": "통신사·공영",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_2f6192",
+   "headline": "U.S.-made M1A2T tanks make Lien Yung drill debut",
+   "headline_source": "中央社 CNA",
+   "headline_url": "https://focustaiwan.tw/politics/202612160011",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T07:10:44Z",
+   "last_seen": "2026-12-16T10:30:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 2,
+    "n_unrated": 0,
+    "score": 22.7,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 1,
+    "blocs": [
+     "tw_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "대만 국영·정부 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "대만 국영·정부 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "bcdbf7fc888eab49",
+     "4a53a0901af94785"
+    ]
+   },
+   "articles": [
+    {
+     "id": "bcdbf7fc888eab49",
+     "title": "U.S.-made M1A2T tanks make Lien Yung drill debut",
+     "url": "https://focustaiwan.tw/politics/202612160011",
+     "published": "2026-12-16T07:10:44Z",
+     "lang": "en",
+     "entities": [
+      "rehearsal"
+     ],
+     "source_name": "中央社 CNA",
+     "source_domain": "cna.com.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 통신사",
+     "hedged": false
+    },
+    {
+     "id": "4a53a0901af94785",
+     "title": "Taiwan monitors over 630 businesses near military bases amid spy risks",
+     "url": "https://focustaiwan.tw/politics/202612160017",
+     "published": "2026-12-16T10:30:00Z",
+     "lang": "en",
+     "entities": [
+      "espionage"
+     ],
+     "source_name": "中央社 CNA",
+     "source_domain": "cna.com.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 통신사",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_18faca",
+   "headline": "'Tong' named 2026 Cross-Strait Character of the Year, Taiwan Affairs Office responds",
+   "headline_source": "China Daily",
+   "headline_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByUmFPSnNZOE1XTFg4bUM4ZVVJMmpoaktUNmRBMVliSnlYZU1xX3FRVXVIYThHSVZ1UVVlWTdoOEZRd3ZWZ3A2WDFkYm00czVGNWJ6aHc4em9JWGJmVE1PSmpaZkwzVFBqZXIyQXJXOHBLc0Q3VjNtVmhqQ1dEZw?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T09:32:37Z",
+   "last_seen": "2026-12-16T09:32:37Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "acc2062de3941823"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "acc2062de3941823",
+     "title": "'Tong' named 2026 Cross-Strait Character of the Year, Taiwan Affairs Office responds",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByUmFPSnNZOE1XTFg4bUM4ZVVJMmpoaktUNmRBMVliSnlYZU1xX3FRVXVIYThHSVZ1UVVlWTdoOEZRd3ZWZ3A2WDFkYm00czVGNWJ6aHc4em9JWGJmVE1PSmpaZkwzVFBqZXIyQXJXOHBLc0Q3VjNtVmhqQ1dEZw?oc=5",
+     "published": "2026-12-16T09:32:37Z",
+     "lang": "en",
+     "entities": [
+      "taiwan_strait",
+      "tao"
+     ],
+     "source_name": "China Daily",
+     "source_domain": "chinadaily.com.cn",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 영문지",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_9d80df",
+   "headline": "蔣萬安稱兩岸機艦「對峙」 吳崢：敢當面要求中共停止擾台？",
+   "headline_source": "自由時報",
+   "headline_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ2p4U2pQajlueEJQSFhETzlrT3ZDTWkydTdlUVVXTWtheHN2dW0tdkNHQjBCRTNCVk9QZ05XcHdRTUFUdUllTGlFV2wtSHhveDJYLURJbE5NZkREMFQ5eXBvVnl5anZFSnRsQ3JQUHJEeHRTUkNVbDVxeVFiZnEtQ2t2NVBMUQ?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T05:21:00Z",
+   "last_seen": "2026-12-16T09:30:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 2,
+    "n_unrated": 1,
+    "score": 30.1,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "independent",
+     "unknown"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "066aa64324009ed1",
+     "4bffdf15236ddb17"
     ]
    },
    "articles": [
@@ -59,6 +826,684 @@
      "tier_label": "미분류",
      "bloc": "unknown",
      "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "4bffdf15236ddb17",
+     "title": "蔣萬安稱兩岸機艦「對峙」 吳崢：敢當面要求中共停止擾台？",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ2p4U2pQajlueEJQSFhETzlrT3ZDTWkydTdlUVVXTWtheHN2dW0tdkNHQjBCRTNCVk9QZ05XcHdRTUFUdUllTGlFV2wtSHhveDJYLURJbE5NZkREMFQ5eXBvVnl5anZFSnRsQ3JQUHJEeHRTUkNVbDVxeVFiZnEtQ2t2NVBMUQ?oc=5",
+     "published": "2026-12-16T09:30:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "taiwan_strait"
+     ],
+     "source_name": "自由時報",
+     "source_domain": "ltn.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_c01ddd",
+   "headline": "蔣萬安雙城論壇籲減少機艦對峙 陸委會：這幾天共軍擾台未減",
+   "headline_source": "聯合報",
+   "headline_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DUzJnYlNnd2UxY3l1aV9PYmFjakxpR0YtdjlheXBsQzUxWGNCeVNHZlBXMXh2c1ROckNOTldudkl5R05wanBFcHZEWWhWZWZLaldV?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T09:20:45Z",
+   "last_seen": "2026-12-16T09:20:45Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "4557be0befa1b24b"
+    ]
+   },
+   "articles": [
+    {
+     "id": "4557be0befa1b24b",
+     "title": "蔣萬安雙城論壇籲減少機艦對峙 陸委會：這幾天共軍擾台未減",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DUzJnYlNnd2UxY3l1aV9PYmFjakxpR0YtdjlheXBsQzUxWGNCeVNHZlBXMXh2c1ROckNOTldudkl5R05wanBFcHZEWWhWZWZLaldV?oc=5",
+     "published": "2026-12-16T09:20:45Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "mac",
+      "pla"
+     ],
+     "source_name": "聯合報",
+     "source_domain": "udn.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범파란(친국민당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_935740",
+   "headline": "Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill",
+   "headline_source": "SCMP",
+   "headline_url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T09:19:00Z",
+   "last_seen": "2026-12-16T09:19:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "2d67537c334d6dee"
+    ]
+   },
+   "articles": [
+    {
+     "id": "2d67537c334d6dee",
+     "title": "Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill",
+     "url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill",
+     "published": "2026-12-16T09:19:00Z",
+     "lang": "en",
+     "entities": [
+      "taipei",
+      "taiwan_strait"
+     ],
+     "source_name": "SCMP",
+     "source_domain": "scmp.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "홍콩 소재·알리바바 그룹 소유",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_80e7ea",
+   "headline": "蔣萬安雙城論壇談台海和平 國台辦超冷淡：不評論「蔣先生」發言",
+   "headline_source": "上報Up Media",
+   "headline_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HYnJlbkQ2bngtT2tVM3dGOVByRUhGM0VRVklfRWktaDhpOV9TM2h1aWZiVTZaX3pIUjZfZ2VXNWlseVMyeWRwZzVnVW13WXJSaGZGbXB5R1AxTGF2WGg4eFN1aElqbDg?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T08:05:00Z",
+   "last_seen": "2026-12-16T08:05:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "cabd5fc26d9b37ba"
+    ]
+   },
+   "articles": [
+    {
+     "id": "cabd5fc26d9b37ba",
+     "title": "蔣萬安雙城論壇談台海和平 國台辦超冷淡：不評論「蔣先生」發言",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HYnJlbkQ2bngtT2tVM3dGOVByRUhGM0VRVklfRWktaDhpOV9TM2h1aWZiVTZaX3pIUjZfZ2VXNWlseVMyeWRwZzVnVW13WXJSaGZGbXB5R1AxTGF2WGg4eFN1aElqbDg?oc=5",
+     "published": "2026-12-16T08:05:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait",
+      "tao"
+     ],
+     "source_name": "上報Up Media",
+     "source_domain": "upmedia.mg",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_cafa95",
+   "headline": "Mainland urges cross-Strait cooperation to address Taiwan's economic challenges",
+   "headline_source": "China Daily",
+   "headline_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zMjFOMHBsRVE1RW85cWdDRTlkYndibVFyVF9EYkgyVDVsSGNEajVBM0dhNWtpR2U1QWFuNUgtWjlPakZnbkhIOWVSamozTVRpUU9hMDhrVjJOTzBMSE0yVjZia0pUQTZpcXlvWVpjVWlTT1M1b0FhQjJfUDhLdw?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T07:13:17Z",
+   "last_seen": "2026-12-16T07:13:17Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "b2615dd75863b88b"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "b2615dd75863b88b",
+     "title": "Mainland urges cross-Strait cooperation to address Taiwan's economic challenges",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zMjFOMHBsRVE1RW85cWdDRTlkYndibVFyVF9EYkgyVDVsSGNEajVBM0dhNWtpR2U1QWFuNUgtWjlPakZnbkhIOWVSamozTVRpUU9hMDhrVjJOTzBMSE0yVjZia0pUQTZpcXlvWVpjVWlTT1M1b0FhQjJfUDhLdw?oc=5",
+     "published": "2026-12-16T07:13:17Z",
+     "lang": "en",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "China Daily",
+     "source_domain": "chinadaily.com.cn",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 영문지",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_04abc6",
+   "headline": "雙城論壇登場共機艦照擾台 綠轟蔣萬安政見跳票：卻不敢向中共說重話",
+   "headline_source": "鏡週刊",
+   "headline_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IdkNEUURYczB2dmZGTmRwdk5LSjNFVWkyenI4azdyM3ZMRmxndFhfdU5DYVlUTy1oYmcxdzZ6Z3locUVBbUxKZjBhOFZPa3RuMFdlTTU4cnFzVUpQZzlaZXo3NTQ?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T07:09:00Z",
+   "last_seen": "2026-12-16T07:09:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "a8f5eb5c9e66288b"
+    ]
+   },
+   "articles": [
+    {
+     "id": "a8f5eb5c9e66288b",
+     "title": "雙城論壇登場共機艦照擾台 綠轟蔣萬安政見跳票：卻不敢向中共說重話",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IdkNEUURYczB2dmZGTmRwdk5LSjNFVWkyenI4azdyM3ZMRmxndFhfdU5DYVlUTy1oYmcxdzZ6Z3locUVBbUxKZjBhOFZPa3RuMFdlTTU4cnFzVUpQZzlaZXo3NTQ?oc=5",
+     "published": "2026-12-16T07:09:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion"
+     ],
+     "source_name": "鏡週刊",
+     "source_domain": "mirrormedia.mg",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_e943a3",
+   "headline": "DPP questions ‘one family’ rhetoric amid China's military pressure on Taiwan",
+   "headline_source": "Taiwan News",
+   "headline_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMMlJyLW1qRnZXUXVENndtSVdSSldoSmFGN3lfZXNHVFdfSHFGdTFQNE52SG5FcXpOaHpQbHg0ZWR1TGV5SDd1OW1aM1BsaGVwZnF1UGV3Umk?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T06:37:00Z",
+   "last_seen": "2026-12-16T06:37:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "41e92fee7d56e926"
+    ]
+   },
+   "articles": [
+    {
+     "id": "41e92fee7d56e926",
+     "title": "DPP questions ‘one family’ rhetoric amid China's military pressure on Taiwan",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMMlJyLW1qRnZXUXVENndtSVdSSldoSmFGN3lfZXNHVFdfSHFGdTFQNE52SG5FcXpOaHpQbHg0ZWR1TGV5SDd1OW1aM1BsaGVwZnF1UGV3Umk?oc=5",
+     "published": "2026-12-16T06:37:00Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Taiwan News",
+     "source_domain": "taiwannews.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_337b26",
+   "headline": "全球2027年經濟恐趨緩 外媒點名AI泡沫破裂與台海衝突等八大風險",
+   "headline_source": "商傳媒 - SUN MEDIA",
+   "headline_url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOY0dWbUJoMU9Xa3dab0NWa1c2em81MU95Zmg0bGNCTG9SOFp0cXh2S0VZWlM0bkQ5TjJ4b3JfejhvTm9SNG5YZjZ4TjVCalNiZkZUNVdRU3A2RU5GcHQwdG0tQV9aQVpjMlJMd0lmS01IVGNMdTdCenlSMzBLQk1la29IVE56SHJ1anhOaTFId0Fkb2JCR09DbVVCOV9FUEJlQXFUd3oxa2ZibGpoWlRLTFR5WmE0R1FJUlhFeTFlYWVueUJ3RjVQUWlaVTFzUHlPNHdNWExUUDdEbXhTRVQ1TmpnVUxQbnVRcmFsM2Fla19laTVuTVNIbUhyaVZnUU9aRGVBT3ZHU1NmY2NmSkZkZHZMSnVQOFRSUGtMbHBWZUxCaGFVQTBKS0VDcmZ0dENwdE9TRkZRcEJTdS1EV1pjNTd1WFZyODJzWG1aU24wUFFTdHdxRGFMUDJpR1V0ajJvdnFwcGVidTZCTy0wNXhkTDNVSnB0ZFJwTXpKcndmV2xFeWtVTjNPV0VMLTZoVlJ3QnJHRTU3V2xkdlhuOU9WOXRzVQ?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T06:22:45Z",
+   "last_seen": "2026-12-16T06:22:45Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "cd1560e195fe9e3b"
+    ]
+   },
+   "articles": [
+    {
+     "id": "cd1560e195fe9e3b",
+     "title": "全球2027年經濟恐趨緩 外媒點名AI泡沫破裂與台海衝突等八大風險",
+     "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOY0dWbUJoMU9Xa3dab0NWa1c2em81MU95Zmg0bGNCTG9SOFp0cXh2S0VZWlM0bkQ5TjJ4b3JfejhvTm9SNG5YZjZ4TjVCalNiZkZUNVdRU3A2RU5GcHQwdG0tQV9aQVpjMlJMd0lmS01IVGNMdTdCenlSMzBLQk1la29IVE56SHJ1anhOaTFId0Fkb2JCR09DbVVCOV9FUEJlQXFUd3oxa2ZibGpoWlRLTFR5WmE0R1FJUlhFeTFlYWVueUJ3RjVQUWlaVTFzUHlPNHdNWExUUDdEbXhTRVQ1TmpnVUxQbnVRcmFsM2Fla19laTVuTVNIbUhyaVZnUU9aRGVBT3ZHU1NmY2NmSkZkZHZMSnVQOFRSUGtMbHBWZUxCaGFVQTBKS0VDcmZ0dENwdE9TRkZRcEJTdS1EV1pjNTd1WFZyODJzWG1aU24wUFFTdHdxRGFMUDJpR1V0ajJvdnFwcGVidTZCTy0wNXhkTDNVSnB0ZFJwTXpKcndmV2xFeWtVTjNPV0VMLTZoVlJ3QnJHRTU3V2xkdlhuOU9WOXRzVQ?oc=5",
+     "published": "2026-12-16T06:22:45Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "商傳媒 - SUN MEDIA",
+     "source_domain": "sunmedia.tw",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_079083",
+   "headline": "蔣萬安稱兩岸「對峙」模糊侵擾？綠開轟：敢當面要求中共停止軍事擾台嗎 | 民視新聞網",
+   "headline_source": "LINE TODAY",
+   "headline_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQUVLbEJNQ2xMaEpGLUVhQlF1LVJVSVE3UjhjSy1nTWJoNXpWaUQ1Zm5jOFVEWVhxYkk3M0FiVzRRUGl0empMbTk0a1VmVUJDSERZcEdR?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T06:18:55Z",
+   "last_seen": "2026-12-16T06:18:55Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "fe599bd9f072097a"
+    ]
+   },
+   "articles": [
+    {
+     "id": "fe599bd9f072097a",
+     "title": "蔣萬安稱兩岸「對峙」模糊侵擾？綠開轟：敢當面要求中共停止軍事擾台嗎 | 民視新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQUVLbEJNQ2xMaEpGLUVhQlF1LVJVSVE3UjhjSy1nTWJoNXpWaUQ1Zm5jOFVEWVhxYkk3M0FiVzRRUGl0empMbTk0a1VmVUJDSERZcEdR?oc=5",
+     "published": "2026-12-16T06:18:55Z",
+     "lang": "zh",
+     "entities": [
+      "incursion",
+      "taiwan_strait"
+     ],
+     "source_name": "LINE TODAY",
+     "source_domain": "today.line.me",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_dc4b57",
+   "headline": "Taiwan investigates satellite navigation stations over China military concerns",
+   "headline_source": "Taiwan News",
+   "headline_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHQThKRUxPclh0M0N6OW9JR3BubkY5R2ZtY084QUhXamFHdmw5RHNZWG1lbGttenhyanFXckpqWDVhejl5TTB6VGFINUswNWFHUTV0Qy1sREo?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-16T06:18:00Z",
+   "last_seen": "2026-12-16T06:18:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "47a7015f7a64c4c4"
+    ]
+   },
+   "articles": [
+    {
+     "id": "47a7015f7a64c4c4",
+     "title": "Taiwan investigates satellite navigation stations over China military concerns",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHQThKRUxPclh0M0N6OW9JR3BubkY5R2ZtY084QUhXamFHdmw5RHNZWG1lbGttenhyanFXckpqWDVhejl5TTB6VGFINUswNWFHUTV0Qy1sREo?oc=5",
+     "published": "2026-12-16T06:18:00Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Taiwan News",
+     "source_domain": "taiwannews.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_e6cc8b",
+   "headline": "蔣萬安以「對峙」形容兩岸情勢 綠營籲蔣當面要求中共停止擾台 | 中央廣播電臺",
+   "headline_source": "LINE TODAY",
+   "headline_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PWkJTdncwbkxMRlBXRGt1YzJqTlg0UDZ5dzFrYW9sVk1EM2FmT1ZIMDZVVzk0dHlRcDd2WERHSE1mY25yN1FpMDdwS0VMcjZsSS02WXVB?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T06:04:18Z",
+   "last_seen": "2026-12-16T06:04:18Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "5bb07d2c902ffaef"
+    ]
+   },
+   "articles": [
+    {
+     "id": "5bb07d2c902ffaef",
+     "title": "蔣萬安以「對峙」形容兩岸情勢 綠營籲蔣當面要求中共停止擾台 | 中央廣播電臺",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PWkJTdncwbkxMRlBXRGt1YzJqTlg0UDZ5dzFrYW9sVk1EM2FmT1ZIMDZVVzk0dHlRcDd2WERHSE1mY25yN1FpMDdwS0VMcjZsSS02WXVB?oc=5",
+     "published": "2026-12-16T06:04:18Z",
+     "lang": "zh",
+     "entities": [
+      "incursion",
+      "taiwan_strait"
+     ],
+     "source_name": "LINE TODAY",
+     "source_domain": "today.line.me",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_310b31",
+   "headline": "蔣萬安稱兩岸對峙 綠：不敢對中說重話？",
+   "headline_source": "鏡週刊",
+   "headline_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbVRRODA0Z0FtUUE5VFFpSnRYM1pQWEhVU2JQUzZEbS11ZmZUcDJGcFJtTzNkQTdDN1N2ZWpMaldQR3NTM0Q0S0pueVViZ0tudEQ5a21qYTVtMnly?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T05:31:00Z",
+   "last_seen": "2026-12-16T05:31:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "6d58dba5c1660b56"
+    ]
+   },
+   "articles": [
+    {
+     "id": "6d58dba5c1660b56",
+     "title": "蔣萬安稱兩岸對峙 綠：不敢對中說重話？",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbVRRODA0Z0FtUUE5VFFpSnRYM1pQWEhVU2JQUzZEbS11ZmZUcDJGcFJtTzNkQTdDN1N2ZWpMaldQR3NTM0Q0S0pueVViZ0tudEQ5a21qYTVtMnly?oc=5",
+     "published": "2026-12-16T05:31:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "鏡週刊",
+     "source_domain": "mirrormedia.mg",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
      "bias": null,
      "hedged": false
     }
@@ -146,6 +1591,127 @@
    ]
   },
   {
+   "id": "evt_20261216_fdfa49",
+   "headline": "[中国新闻]台海观察：民进党当局制造“绿色恐怖”阻挠两岸文化交流",
+   "headline_source": "CCTV 中央電視台",
+   "headline_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DLUdIYjFGeVRNUVpoTkJMOFZoVE82Zmw3amtEcS1uMnJwakJma3J4Z2dOa2psMUQ5ODVSX01DaTRRYVVRSl90X0x1bFBfeTdIN3BWRTNVWXVqV2MtV256bkd2OWZRZHR0aEI2OUNGaWsxcmZzNkE?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T05:06:00Z",
+   "last_seen": "2026-12-16T05:06:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "3562ca28a019b8f9"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "3562ca28a019b8f9",
+     "title": "[中国新闻]台海观察：民进党当局制造“绿色恐怖”阻挠两岸文化交流",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DLUdIYjFGeVRNUVpoTkJMOFZoVE82Zmw3amtEcS1uMnJwakJma3J4Z2dOa2psMUQ5ODVSX01DaTRRYVVRSl90X0x1bFBfeTdIN3BWRTNVWXVqV2MtV256bkd2OWZRZHR0aEI2OUNGaWsxcmZzNkE?oc=5",
+     "published": "2026-12-16T05:06:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "CCTV 中央電視台",
+     "source_domain": "cctv.com",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 방송",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261216_e44d97",
+   "headline": "[正午国防军事]国防部 强大的祖国和人民军队才是台湾最坚实靠山",
+   "headline_source": "CCTV 中央電視台",
+   "headline_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRk5GcjU1b01yV2h1V0VBb3ZrcF9PN0hUOUlmVVhFNklvZW9vcVU4T0o2TngycE1mUV9xRW1JeDRZNUgxQkxDcWlEX2NFX0EwVGhkV2g2cmtjRThyYzJlS21lZFlDRTRZOGZqbklubTVTNEFlLWc?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-16T04:18:00Z",
+   "last_seen": "2026-12-16T04:18:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 27.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": true,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "정부·군 공식 발표 인용",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "5ff5162bc901e389"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "5ff5162bc901e389",
+     "title": "[正午国防军事]国防部 强大的祖国和人民军队才是台湾最坚实靠山",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRk5GcjU1b01yV2h1V0VBb3ZrcF9PN0hUOUlmVVhFNklvZW9vcVU4T0o2TngycE1mUV9xRW1JeDRZNUgxQkxDcWlEX2NFX0EwVGhkV2g2cmtjRThyYzJlS21lZFlDRTRZOGZqbklubTVTNEFlLWc?oc=5",
+     "published": "2026-12-16T04:18:00Z",
+     "lang": "zh",
+     "entities": [
+      "tw_mnd"
+     ],
+     "source_name": "CCTV 中央電視台",
+     "source_domain": "cctv.com",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 방송",
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261216_3d05df",
    "headline": "「飛機船艦呼嘯對峙越少、雙城共好越多！」蔣萬安雙城論壇不敢點名共軍擾台，還宣稱連任靠政績",
    "headline_source": "放言Fount Media",
@@ -213,8 +1779,8 @@
    "headline_source": "台灣醒報 Awakening News Network",
    "headline_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXMGZuN0wzUlhpTUY2dmRUQ3h2cmtCaVM4QjRwSFZZSWNXcFNQVUxzcWRVd2xDR3dUcWxLeWtrU1pvMlJEczllTEpCZXowUV8zcnRzRkR1TQ?oc=5",
    "headline_lang": "zh",
-   "first_seen": "2026-12-16T03:42:53Z",
-   "last_seen": "2026-12-16T03:42:53Z",
+   "first_seen": "2026-12-16T03:48:04Z",
+   "last_seen": "2026-12-16T03:48:04Z",
    "langs": [
     "zh"
    ],
@@ -251,7 +1817,7 @@
      "id": "c1c370e5e62b585c",
      "title": "川習四會觸及台海？ 國安局：關注貿易戰",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXMGZuN0wzUlhpTUY2dmRUQ3h2cmtCaVM4QjRwSFZZSWNXcFNQVUxzcWRVd2xDR3dUcWxLeWtrU1pvMlJEczllTEpCZXowUV8zcnRzRkR1TQ?oc=5",
-     "published": "2026-12-16T03:42:53Z",
+     "published": "2026-12-16T03:48:04Z",
      "lang": "zh",
      "entities": [
       "taiwan_strait"
@@ -328,12 +1894,12 @@
    ]
   },
   {
-   "id": "evt_20261215_4b1a28",
+   "id": "evt_20261216_e5fc5b",
    "headline": "蔣萬安提「軍機艦」問題！ 國台辦回應：共維台海和平穩定",
    "headline_source": "ETtoday新聞雲",
    "headline_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42NWVOTkxCMGZNb0tMaE9KemtIaV9pM3VKNXZQVk10blRNVFg1UjFaR2ZJS1JxZGx0cUl2TmxqdnhvU1hCTUxMSWFZQXhKalhMY2c1MmQzcXpnMGhzdkHSAUtBVV95cUxPX1JvY0lPUTBJbXVtYTdUZllycE94TUZDUVlZSk5hb1htQ1VmUEFTVmZhOEJEaEFIakRmQ1JlMS01UmtQdHFYNno2UXc?oc=5",
    "headline_lang": "zh",
-   "first_seen": "2026-12-15T05:56:13Z",
+   "first_seen": "2026-12-16T03:35:00Z",
    "last_seen": "2026-12-16T03:35:00Z",
    "langs": [
     "zh"
@@ -345,50 +1911,27 @@
     "grade_label": "단일 출처",
     "n_originals": 1,
     "n_unrated": 0,
-    "score": 31.6,
+    "score": 25.8,
     "n_independent": 1,
-    "n_articles": 2,
-    "n_domains": 2,
+    "n_articles": 1,
+    "n_domains": 1,
     "blocs": [
-     "independent",
-     "unknown"
+     "independent"
     ],
     "top_tier": "T2",
     "primary_cited": false,
     "reasons": [
      "독립 출처 1곳",
-     "최고 등급 주요 일간",
-     "ETtoday新聞雲 원고를 CMoney 가 전재 — 1곳으로 계산"
+     "최고 등급 주요 일간"
     ]
    },
    "perspectives": {
     "prc": [],
     "tw_west": [
-     "d6210a08892edd43",
      "e7e0d88c270460e7"
     ]
    },
    "articles": [
-    {
-     "id": "d6210a08892edd43",
-     "title": "蔣萬安提「軍機艦」問題！ 國台辦回應：共維台海和平穩定- 股市爆料同學會",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RMlVTeUMzYnR1NzBxRkpnSTh4LW0yTFhPc2d2NHIwbDFpRmZtdWFRZHRXMGJ3ZE5sTW5iYldFOHctNkwwWEZtNVlXRWpFU0QxMjlyQUpHcFo?oc=5",
-     "published": "2026-12-15T05:56:13Z",
-     "lang": "zh",
-     "entities": [
-      "aircraft_sortie",
-      "taiwan_strait",
-      "tao"
-     ],
-     "source_name": "CMoney",
-     "source_domain": "cmoney.tw",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
     {
      "id": "e7e0d88c270460e7",
      "title": "蔣萬安提「軍機艦」問題！ 國台辦回應：共維台海和平穩定",
@@ -2217,86 +3760,6 @@
    ]
   },
   {
-   "id": "evt_20261214_1d68d0",
-   "headline": "AI泡沫、台海衝突 台灣恐臨2大風暴",
-   "headline_source": "中國時報",
-   "headline_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQ1hhRkJhZ2R3V3NaMDhNdDh1WU85UGZNZ1pZZlBucUtkSUp2dUFHMnN4RmtzeE0tcnVCM2s1blVMQjdyUnUzR3YyQk41UXQtQzZndGVWWkQ3RE1Odzg3Y3d3ZHB2Q3V1bVQw?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-12-14T20:10:00Z",
-   "last_seen": "2026-12-14T23:45:00Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "C",
-    "d_reason": null,
-    "grade_label": "단일 출처",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 28.6,
-    "n_independent": 1,
-    "n_articles": 2,
-    "n_domains": 2,
-    "blocs": [
-     "independent",
-     "unknown"
-    ],
-    "top_tier": "T2",
-    "primary_cited": false,
-    "reasons": [
-     "독립 출처 1곳",
-     "최고 등급 주요 일간",
-     "中國時報 원고를 富聯網 가 전재 — 1곳으로 계산"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "9c10c5ff267d0851",
-     "afbf1725e2f41034"
-    ]
-   },
-   "articles": [
-    {
-     "id": "9c10c5ff267d0851",
-     "title": "AI泡沫、台海衝突 台灣恐臨2大風暴",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQ1hhRkJhZ2R3V3NaMDhNdDh1WU85UGZNZ1pZZlBucUtkSUp2dUFHMnN4RmtzeE0tcnVCM2s1blVMQjdyUnUzR3YyQk41UXQtQzZndGVWWkQ3RE1Odzg3Y3d3ZHB2Q3V1bVQw?oc=5",
-     "published": "2026-12-14T20:10:00Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "中國時報",
-     "source_domain": "chinatimes.com",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": "대만 범파란(친국민당) 성향",
-     "hedged": false
-    },
-    {
-     "id": "afbf1725e2f41034",
-     "title": "《各報要聞》AI泡沫、台海衝突 台灣恐臨2大風暴",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSjFmZ3U2aGVkQnlKRjJpaWVNXzliSVFuQnhUN0hoQXNnYjhHTnAxZVhTdHpTZUxnM0ZCS2RWVE80ZThXVGhyOHdNVENIRW9yd2EzSTlwX18weGJMbm5YbUhxTWFCQXJsMlVaZHd3amFLb0tFcV9faTBmSTRDaDFfNEVfb3NsTmxf?oc=5",
-     "published": "2026-12-14T23:45:00Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "富聯網",
-     "source_domain": "ww2.money-link.com.tw",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261214_a23223",
    "headline": "Taiwan Is Nearly Quadrupling Funding For US Military Advisers. It Wants Pentagon Expertise Year-Round As Pressure From China Mounts.",
    "headline_source": "International Business Times",
@@ -2419,6 +3882,67 @@
    ]
   },
   {
+   "id": "evt_20261214_1d68d0",
+   "headline": "AI泡沫、台海衝突 台灣恐臨2大風暴",
+   "headline_source": "中國時報",
+   "headline_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQ1hhRkJhZ2R3V3NaMDhNdDh1WU85UGZNZ1pZZlBucUtkSUp2dUFHMnN4RmtzeE0tcnVCM2s1blVMQjdyUnUzR3YyQk41UXQtQzZndGVWWkQ3RE1Odzg3Y3d3ZHB2Q3V1bVQw?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-14T20:10:00Z",
+   "last_seen": "2026-12-14T20:10:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 28.6,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "independent",
+     "unknown"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간",
+     "中國時報 원고를 富聯網 가 전재 — 1곳으로 계산"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "9c10c5ff267d0851"
+    ]
+   },
+   "articles": [
+    {
+     "id": "9c10c5ff267d0851",
+     "title": "AI泡沫、台海衝突 台灣恐臨2大風暴",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQ1hhRkJhZ2R3V3NaMDhNdDh1WU85UGZNZ1pZZlBucUtkSUp2dUFHMnN4RmtzeE0tcnVCM2s1blVMQjdyUnUzR3YyQk41UXQtQzZndGVWWkQ3RE1Odzg3Y3d3ZHB2Q3V1bVQw?oc=5",
+     "published": "2026-12-14T20:10:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "中國時報",
+     "source_domain": "chinatimes.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범파란(친국민당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261214_c05a72",
    "headline": "彭博預測2027年全球經濟 推演八大風險 AI 泡沫破裂、台海衝突等是變數",
    "headline_source": "聯合報",
@@ -2478,7 +4002,7 @@
    ]
   },
   {
-   "id": "evt_20261214_c67e20",
+   "id": "evt_20261214_4ec19f",
    "headline": "彭博2027經濟8大風險台海入列 若開戰全球損失逾165兆",
    "headline_source": "中央社 CNA",
    "headline_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83SG1Tb3N5X1BQTm96VnFqYlRTY0FtT2VzRGpsUVhRVzVlR3BPS0dSTXFXYlJkd1A0T3pGclB1UFMyOUZiVnYwZThFanNTTnBiUlprX2lWSUtSQnMyQ1Z3?oc=5",
@@ -2497,26 +4021,23 @@
     "n_unrated": 0,
     "score": 37.3,
     "n_independent": 2,
-    "n_articles": 3,
-    "n_domains": 3,
+    "n_articles": 2,
+    "n_domains": 2,
     "blocs": [
      "independent",
-     "tw_state",
-     "unknown"
+     "tw_state"
     ],
     "top_tier": "T3",
     "primary_cited": false,
     "reasons": [
      "독립 출처 2곳",
-     "최고 등급 관영·정부",
-     "中央社 CNA 원고를 CMoney 가 전재 — 1곳으로 계산"
+     "최고 등급 관영·정부"
     ]
    },
    "perspectives": {
     "prc": [],
     "tw_west": [
      "6e8a3c3210e36eda",
-     "4bcafc56c3727c1f",
      "8808953f209b02f5"
     ]
    },
@@ -2537,24 +4058,6 @@
      "bloc": "tw_state",
      "bloc_label": "대만 국영·정부",
      "bias": "대만 국영 통신사",
-     "hedged": false
-    },
-    {
-     "id": "4bcafc56c3727c1f",
-     "title": "8119 公信 - 彭博2027 經濟八大風險台海入列，若開戰全球損失逾165 兆 - 股市爆料同學會",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NaV9FRFA3MG5namNQMGFHVWNKNEZabzRoUkpaMEd2WFNMT09jcXRUdlNiS3ZYdHVwdnh2d0lkVy1jeGlCalc4c0dab0x3aktxUDg3Rmp6MlU?oc=5",
-     "published": "2026-12-14T07:30:04Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "CMoney",
-     "source_domain": "cmoney.tw",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
      "hedged": false
     },
     {
@@ -3109,106 +4612,6 @@
      ],
      "source_name": "LINE TODAY",
      "source_domain": "today.line.me",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261214_5a665a",
-   "headline": "美專家：人口結構影響中國作戰意願若發生台海戰爭恐損失重大| 國際",
-   "headline_source": "中央社 CNA",
-   "headline_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UYnNfaS05ejFYYm5zc3ZiTXFLWGk3OHVOQnM1aVFKMDFsbjVFS3Zyazg4RUtrNE9LWllrc3EwQkF0S1NhM1ZMYkt5VEF3UkxhRkVkZlM2Vk12TmNqQjFF?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-12-14T00:35:00Z",
-   "last_seen": "2026-12-14T08:25:49Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "state_only",
-    "grade_label": "발표 단독",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 24.0,
-    "n_independent": 1,
-    "n_articles": 3,
-    "n_domains": 3,
-    "blocs": [
-     "tw_state",
-     "unknown"
-    ],
-    "top_tier": "T3",
-    "primary_cited": false,
-    "reasons": [
-     "대만 국영·정부 진영 단독 보도",
-     "최고 등급 관영·정부",
-     "中央社 CNA 원고를 信吉衛視+·CMoney 가 전재 — 1곳으로 계산",
-     "대만 국영·정부 발표만 존재"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "01f1c3a688695459",
-     "899f90ec3e60f9f7",
-     "a23a5658147932e9"
-    ]
-   },
-   "articles": [
-    {
-     "id": "01f1c3a688695459",
-     "title": "美專家：人口結構影響中國作戰意願若發生台海戰爭恐損失重大| 國際",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UYnNfaS05ejFYYm5zc3ZiTXFLWGk3OHVOQnM1aVFKMDFsbjVFS3Zyazg4RUtrNE9LWllrc3EwQkF0S1NhM1ZMYkt5VEF3UkxhRkVkZlM2Vk12TmNqQjFF?oc=5",
-     "published": "2026-12-14T00:35:00Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "中央社 CNA",
-     "source_domain": "cna.com.tw",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "tw_state",
-     "bloc_label": "대만 국영·정부",
-     "bias": "대만 국영 통신사",
-     "hedged": false
-    },
-    {
-     "id": "899f90ec3e60f9f7",
-     "title": "美專家：人口結構影響中國作戰意願 台海戰爭恐損失重大",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pYXU1OFA5R054c2NmZEswRmdJYmRGMjZXZUthdlFGb1hBekJnUlppa042QVBEaGVMMDVveThGYWkxdVlxbzY1QlVTaE95MnRha25CM25MM290NnM?oc=5",
-     "published": "2026-12-14T00:35:16Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "信吉衛視+",
-     "source_domain": "sjtv.com.tw",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "a23a5658147932e9",
-     "title": "美專家：人口結構影響中國作戰意願，若發生台海戰爭恐損失重大- 股市爆料同學會",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LOGJESVdMMDd0dDlzYmdkOWZNb21xQWpaelpkbS1tMWVHbWF4bFkwaDRiT2NvV3g2TFE2YjVTLTRpamJlWjJKdzhsQm5LZEIxTDE3eWtjUDQ?oc=5",
-     "published": "2026-12-14T08:25:49Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "CMoney",
-     "source_domain": "cmoney.tw",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
@@ -3860,6 +5263,68 @@
    ]
   },
   {
+   "id": "evt_20261214_5a665a",
+   "headline": "美專家：人口結構影響中國作戰意願若發生台海戰爭恐損失重大| 國際",
+   "headline_source": "中央社 CNA",
+   "headline_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UYnNfaS05ejFYYm5zc3ZiTXFLWGk3OHVOQnM1aVFKMDFsbjVFS3Zyazg4RUtrNE9LWllrc3EwQkF0S1NhM1ZMYkt5VEF3UkxhRkVkZlM2Vk12TmNqQjFF?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-14T00:35:00Z",
+   "last_seen": "2026-12-14T00:35:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 24.0,
+    "n_independent": 1,
+    "n_articles": 3,
+    "n_domains": 3,
+    "blocs": [
+     "tw_state",
+     "unknown"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "대만 국영·정부 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "中央社 CNA 원고를 信吉衛視+·CMoney 가 전재 — 1곳으로 계산",
+     "대만 국영·정부 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "01f1c3a688695459"
+    ]
+   },
+   "articles": [
+    {
+     "id": "01f1c3a688695459",
+     "title": "美專家：人口結構影響中國作戰意願若發生台海戰爭恐損失重大| 國際",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UYnNfaS05ejFYYm5zc3ZiTXFLWGk3OHVOQnM1aVFKMDFsbjVFS3Zyazg4RUtrNE9LWllrc3EwQkF0S1NhM1ZMYkt5VEF3UkxhRkVkZlM2Vk12TmNqQjFF?oc=5",
+     "published": "2026-12-14T00:35:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "中央社 CNA",
+     "source_domain": "cna.com.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 통신사",
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261214_8f3662",
    "headline": "台海若開戰 南韓恐難置身事外",
    "headline_source": "中國時報- 翻爆",
@@ -4400,6 +5865,65 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261212_8f8fd8",
+   "headline": "台海、兩韓同時開戰，美國先救誰？智庫曝美民調驚人結果：矽盾恐適得其反 | 蕭宥宸 | 新聞",
+   "headline_source": "風傳媒",
+   "headline_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGdjRjT1FpM0s2MVBvQlN2SnNOM0dfYzVGVmVYemxfRlhEbk1oS2V6akdTYk9scC1iaDRTUk9OVnYzNkM5WDAxcVkzdS1Kdw?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-12T15:55:00Z",
+   "last_seen": "2026-12-12T15:55:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "86f74376511f3a58"
+    ]
+   },
+   "articles": [
+    {
+     "id": "86f74376511f3a58",
+     "title": "台海、兩韓同時開戰，美國先救誰？智庫曝美民調驚人結果：矽盾恐適得其反 | 蕭宥宸 | 新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGdjRjT1FpM0s2MVBvQlN2SnNOM0dfYzVGVmVYemxfRlhEbk1oS2V6akdTYk9scC1iaDRTUk9OVnYzNkM5WDAxcVkzdS1Kdw?oc=5",
+     "published": "2026-12-12T15:55:00Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "風傳媒",
+     "source_domain": "storm.mg",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
      "hedged": false
     }
    ]
@@ -8513,82 +10037,6 @@
    ]
   },
   {
-   "id": "evt_20261208_e73ce0",
-   "headline": "미 태평양사령관 \"중국, 대만 무력점령 자신감 커져\"",
-   "headline_source": "연합뉴스TV",
-   "headline_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zb0ktVmRlUmRGS3R3Z205UDF5Ukl5ejZhMDU4WkxFa3paMXhnc1hSMENtX2hrbGJmd2ZVQURpQUliX2EteFNmMUFqUzhVOVdVQW1aRGlkZEIxUGpPYXNqeUJ0cHY1WXM?oc=5",
-   "headline_lang": "ko",
-   "first_seen": "2026-12-08T21:10:00Z",
-   "last_seen": "2026-12-09T04:31:00Z",
-   "langs": [
-    "ko"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "unrated",
-    "grade_label": "출처 미확인",
-    "n_originals": 1,
-    "n_unrated": 1,
-    "score": 6.1,
-    "n_independent": 0,
-    "n_articles": 2,
-    "n_domains": 2,
-    "blocs": [
-     "unknown"
-    ],
-    "top_tier": "T5",
-    "primary_cited": false,
-    "reasons": [
-     "등급표에 없는 매체만 보도",
-     "최고 등급 미분류",
-     "연합뉴스TV 원고를 위키트리 가 전재 — 1곳으로 계산",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "33dff3634eecb7cb",
-     "7b6e6d807b3785fd"
-    ]
-   },
-   "articles": [
-    {
-     "id": "33dff3634eecb7cb",
-     "title": "미 태평양사령관 \"중국, 대만 무력점령 자신감 커져\"",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zb0ktVmRlUmRGS3R3Z205UDF5Ukl5ejZhMDU4WkxFa3paMXhnc1hSMENtX2hrbGJmd2ZVQURpQUliX2EteFNmMUFqUzhVOVdVQW1aRGlkZEIxUGpPYXNqeUJ0cHY1WXM?oc=5",
-     "published": "2026-12-08T21:10:00Z",
-     "lang": "ko",
-     "entities": [],
-     "source_name": "연합뉴스TV",
-     "source_domain": "yonhapnewstv.co.kr",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "7b6e6d807b3785fd",
-     "title": "미 태평양사령관 “중국, 대만 무력점령 자신감 커졌다”…2027년 시한설엔 신중했다",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zbEpJVC1UcWhBRHg0RXVvT0xBTUQ0Uk1aTlFFOS1CaVc2SlNEUDE4Yk53Um9iRzRBSnRlUFpZa1Y5alU1Mm9QVW9rSWJGNFZpZ2lJXzFR?oc=5",
-     "published": "2026-12-09T04:31:00Z",
-     "lang": "ko",
-     "entities": [],
-     "source_name": "위키트리",
-     "source_domain": "wikitree.co.kr",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261209_71cb2d",
    "headline": "美媒揭台海地獄景象防衛構想 中國國台辦嗆美國：決不允許把台灣變地獄",
    "headline_source": "三立新聞",
@@ -9242,6 +10690,65 @@
      "tier_label": "주요 일간",
      "bloc": "independent",
      "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261208_e73ce0",
+   "headline": "미 태평양사령관 \"중국, 대만 무력점령 자신감 커져\"",
+   "headline_source": "연합뉴스TV",
+   "headline_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zb0ktVmRlUmRGS3R3Z205UDF5Ukl5ejZhMDU4WkxFa3paMXhnc1hSMENtX2hrbGJmd2ZVQURpQUliX2EteFNmMUFqUzhVOVdVQW1aRGlkZEIxUGpPYXNqeUJ0cHY1WXM?oc=5",
+   "headline_lang": "ko",
+   "first_seen": "2026-12-08T21:10:00Z",
+   "last_seen": "2026-12-08T21:10:00Z",
+   "langs": [
+    "ko"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 6.1,
+    "n_independent": 0,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "연합뉴스TV 원고를 위키트리 가 전재 — 1곳으로 계산",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "33dff3634eecb7cb"
+    ]
+   },
+   "articles": [
+    {
+     "id": "33dff3634eecb7cb",
+     "title": "미 태평양사령관 \"중국, 대만 무력점령 자신감 커져\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zb0ktVmRlUmRGS3R3Z205UDF5Ukl5ejZhMDU4WkxFa3paMXhnc1hSMENtX2hrbGJmd2ZVQURpQUliX2EteFNmMUFqUzhVOVdVQW1aRGlkZEIxUGpPYXNqeUJ0cHY1WXM?oc=5",
+     "published": "2026-12-08T21:10:00Z",
+     "lang": "ko",
+     "entities": [],
+     "source_name": "연합뉴스TV",
+     "source_domain": "yonhapnewstv.co.kr",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
      "bias": null,
      "hedged": false
     }
