@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T17:17:56Z",
- "checked": "2026-12-16",
- "duration_sec": 34.1,
+ "updated": "2026-12-17T00:08:54Z",
+ "checked": "2026-12-17",
+ "duration_sec": 30.9,
  "rolling_days": 14,
- "n_events": 309,
- "n_articles": 340,
+ "n_events": 312,
+ "n_articles": 341,
  "grades": {
-  "C": 119,
-  "D": 183,
+  "C": 123,
+  "D": 182,
   "B": 7
  },
  "cross_language_events": 2,
@@ -18,10 +18,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 5,
-  "T2": 119,
-  "T3": 76,
+  "T2": 123,
+  "T3": 75,
   "T4": 8,
-  "T5": 119,
+  "T5": 116,
   "TA": 4
  },
  "t1_domains": [
@@ -39,7 +39,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 12,
+   "n_adopted": 11,
    "newest": "2026-12-15T19:10:13+00:00",
    "stale": false,
    "error": null
@@ -51,8 +51,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 48,
-   "n_adopted": 23,
+   "n_entries": 47,
+   "n_adopted": 20,
    "newest": "2026-12-16T12:30:50+00:00",
    "stale": false,
    "error": null
@@ -78,7 +78,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 60,
+   "n_adopted": 62,
    "newest": "2026-12-16T14:07:33+00:00",
    "stale": false,
    "error": null
@@ -104,8 +104,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 5,
-   "newest": "2026-12-16T15:11:00+00:00",
+   "n_adopted": 8,
+   "newest": "2026-12-16T14:20:00+00:00",
    "stale": false,
    "error": null
   },
@@ -143,8 +143,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 50,
-   "n_adopted": 2,
-   "newest": "2026-12-16T16:07:38+00:00",
+   "n_adopted": 1,
+   "newest": "2026-12-16T23:32:43+00:00",
    "stale": false,
    "error": null
   },
@@ -194,9 +194,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 103,
+   "n_entries": 101,
    "n_adopted": 0,
-   "newest": "2026-12-16T16:56:42+00:00",
+   "newest": "2026-12-17T00:03:01+00:00",
    "stale": false,
    "error": null
   },
@@ -209,7 +209,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-16T11:44:47+00:00",
+   "newest": "2026-12-16T23:02:05+00:00",
    "stale": false,
    "error": null
   },
@@ -222,7 +222,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-16T16:20:50+00:00",
+   "newest": "2026-12-17T00:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -231,12 +231,12 @@
    "name": "Global Taiwan Institute",
    "critical": false,
    "status": "ok",
-   "health": "ok",
+   "health": "stale",
    "http": 200,
    "n_entries": 10,
-   "n_adopted": 2,
+   "n_adopted": 0,
    "newest": "2026-12-08T19:40:42+00:00",
-   "stale": false,
+   "stale": true,
    "error": null
   }
  ],
@@ -257,11 +257,6 @@
    "sample_title": "美專家揭共軍犯台罩門 「人命犧牲」攸關政權存亡"
   },
   {
-   "domain": "fountmedia.io",
-   "n_articles": 3,
-   "sample_title": "「飛機船艦呼嘯對峙越少、雙城共好越多！」蔣萬安雙城論壇不敢點名共軍擾台，還宣稱連任靠政績"
-  },
-  {
    "domain": "shotnews.tw",
    "n_articles": 3,
    "sample_title": "韓智庫：明年8月、10月 台海壓力恐升"
@@ -272,14 +267,9 @@
    "sample_title": "共機擾台竟成兩岸「對峙」 民進黨：蔣萬安敢不敢當面要求中共停止擾台？"
   },
   {
-   "domain": "businessweekly.com.tw",
+   "domain": "fountmedia.io",
    "n_articles": 2,
-   "sample_title": "2027全球經濟8大變數！AI泡沫、台海戰爭⋯彭博示警台灣恐受重創－聯合新聞網"
-  },
-  {
-   "domain": "pinnews.com.tw",
-   "n_articles": 2,
-   "sample_title": "台海局勢與文明進化系列(一) 當美中尋求戰略再平衡之際，台灣政黨間的兩岸路線何去何從？"
+   "sample_title": "「飛機船艦呼嘯對峙越少、雙城共好越多！」蔣萬安雙城論壇不敢點名共軍擾台，還宣稱連任靠政績"
   },
   {
    "domain": "facebook.com",
@@ -340,6 +330,16 @@
    "domain": "taiwanhot.net",
    "n_articles": 1,
    "sample_title": "論壇上稱「兩岸少對峙、雙城多共好」 民進黨：蔣萬安為何不敢當面要求中共停止擾台？"
+  },
+  {
+   "domain": "zmedia.com.tw",
+   "n_articles": 1,
+   "sample_title": "【震傳媒｜新聞！給問嗎？】EP688｜忘了共軍繞台？雙城論壇盧山稱「兩岸一家親」？黃國昌喊「2028總統綁國會」？康仁俊、吳崑玉上線聊新聞！"
+  },
+  {
+   "domain": "upmedia.mg",
+   "n_articles": 1,
+   "sample_title": "蔣萬安雙城論壇談台海和平 國台辦超冷淡：不評論「蔣先生」發言"
   }
  ]
 }
