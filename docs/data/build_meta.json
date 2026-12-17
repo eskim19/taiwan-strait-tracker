@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17T05:57:13Z",
+ "updated": "2026-12-17T13:12:19Z",
  "checked": "2026-12-17",
- "duration_sec": 35.1,
+ "duration_sec": 33.8,
  "rolling_days": 14,
- "n_events": 317,
- "n_articles": 348,
+ "n_events": 322,
+ "n_articles": 351,
  "grades": {
-  "D": 185,
-  "C": 125,
+  "D": 191,
+  "C": 124,
   "B": 7
  },
  "cross_language_events": 2,
@@ -18,10 +18,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 5,
-  "T2": 125,
-  "T3": 76,
-  "T4": 7,
-  "T5": 121,
+  "T2": 124,
+  "T3": 77,
+  "T4": 9,
+  "T5": 123,
   "TA": 4
  },
  "t1_domains": [
@@ -35,14 +35,14 @@
    "id": "gn_en",
    "name": "Google News (영어)",
    "critical": true,
-   "status": "ok",
-   "health": "ok",
-   "http": 200,
-   "n_entries": 100,
-   "n_adopted": 12,
-   "newest": "2026-12-17T03:05:00+00:00",
+   "status": "error",
+   "health": "error",
+   "http": 429,
+   "n_entries": 0,
+   "n_adopted": 0,
+   "newest": null,
    "stale": false,
-   "error": null
+   "error": "HTTP 429"
   },
   {
    "id": "gn_en_mil",
@@ -51,9 +51,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 48,
-   "n_adopted": 21,
-   "newest": "2026-12-16T12:30:50+00:00",
+   "n_entries": 47,
+   "n_adopted": 23,
+   "newest": "2026-12-17T10:45:51+00:00",
    "stale": false,
    "error": null
   },
@@ -66,7 +66,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 10,
-   "newest": "2026-12-17T01:25:09+00:00",
+   "newest": "2026-12-17T06:31:38+00:00",
    "stale": false,
    "error": null
   },
@@ -78,8 +78,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 69,
-   "newest": "2026-12-17T04:41:18+00:00",
+   "n_adopted": 68,
+   "newest": "2026-12-17T12:04:36+00:00",
    "stale": false,
    "error": null
   },
@@ -91,8 +91,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 10,
-   "newest": "2026-12-16T15:20:00+00:00",
+   "n_adopted": 13,
+   "newest": "2026-12-17T12:09:36+00:00",
    "stale": false,
    "error": null
   },
@@ -105,7 +105,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 6,
-   "newest": "2026-12-17T05:08:00+00:00",
+   "newest": "2026-12-17T11:30:00+00:00",
    "stale": false,
    "error": null
   },
@@ -116,9 +116,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 53,
-   "n_adopted": 3,
-   "newest": "2026-12-17T04:38:50+00:00",
+   "n_entries": 70,
+   "n_adopted": 4,
+   "newest": "2026-12-17T11:49:33+00:00",
    "stale": false,
    "error": null
   },
@@ -143,8 +143,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 50,
-   "n_adopted": 1,
-   "newest": "2026-12-17T05:30:07+00:00",
+   "n_adopted": 2,
+   "newest": "2026-12-17T13:00:16+00:00",
    "stale": false,
    "error": null
   },
@@ -157,7 +157,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-17T05:42:00+00:00",
+   "newest": "2026-12-17T12:45:00+00:00",
    "stale": false,
    "error": null
   },
@@ -194,9 +194,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 101,
+   "n_entries": 98,
    "n_adopted": 0,
-   "newest": "2026-12-17T05:38:33+00:00",
+   "newest": "2026-12-17T11:04:13+00:00",
    "stale": false,
    "error": null
   },
@@ -207,9 +207,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 16,
+   "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-17T02:00:49+00:00",
+   "newest": "2026-12-17T11:20:14+00:00",
    "stale": false,
    "error": null
   },
@@ -222,7 +222,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-17T05:40:54+00:00",
+   "newest": "2026-12-17T12:52:44+00:00",
    "stale": false,
    "error": null
   },
@@ -243,8 +243,8 @@
  "unrated_domains": [
   {
    "domain": "n.yam.com",
-   "n_articles": 6,
-   "sample_title": "彭博列2027全球經濟8大風險 台海若開戰恐損失5兆美元 AI泡沫、債務危機列警訊"
+   "n_articles": 5,
+   "sample_title": "國民黨副主席蕭旭岑會見捷克跨黨派議員團 談台海和平與能源合作"
   },
   {
    "domain": "today.line.me",
@@ -257,14 +257,19 @@
    "sample_title": "【蔣萬安雙城論壇喊話減少機艦對峙 陸委會：共軍擾台這幾天沒減少】 （#大表哥）"
   },
   {
-   "domain": "shotnews.tw",
-   "n_articles": 3,
-   "sample_title": "韓智庫：明年8月、10月 台海壓力恐升"
-  },
-  {
    "domain": "mnews.tw",
    "n_articles": 3,
    "sample_title": "美專家揭共軍犯台罩門 「人命犧牲」攸關政權存亡"
+  },
+  {
+   "domain": "thedefensepost.com",
+   "n_articles": 2,
+   "sample_title": "Taiwan Flags 630 Businesses Near Military Sites Over Possible Chinese Spying"
+  },
+  {
+   "domain": "upmedia.mg",
+   "n_articles": 2,
+   "sample_title": "菲副總統遭15票贊成定罪！永久不得擔任公職 恐牽動菲國台海安全布局"
   },
   {
    "domain": "taiwanhot.net",
@@ -275,11 +280,6 @@
    "domain": "pinnews.com.tw",
    "n_articles": 2,
    "sample_title": "民進黨質疑蔣萬安以對峙形容台海情勢 蔣稱對擾台一向嚴厲譴責"
-  },
-  {
-   "domain": "cmoney.tw",
-   "n_articles": 2,
-   "sample_title": "黑熊學院》中國科研船頻現台海背後的軍事圖謀- 股市爆料同學會"
   },
   {
    "domain": "ftnn.com.tw",
@@ -295,6 +295,11 @@
    "domain": "reader.turnnewsapp.com",
    "n_articles": 2,
    "sample_title": "AI泡沫、台海衝突 台灣恐臨2大風暴"
+  },
+  {
+   "domain": "shotnews.tw",
+   "n_articles": 2,
+   "sample_title": "台海週報：共機少7成 逾越中線僅2架次"
   },
   {
    "domain": "ntd.com",
@@ -332,14 +337,9 @@
    "sample_title": "How did China's Joint Sword 2024B exercise weaken Taiwan's defenses?"
   },
   {
-   "domain": "ctinews.com",
+   "domain": "ctee.com.tw",
    "n_articles": 2,
-   "sample_title": "示警台海局勢！美太平洋司令：解放軍正為「必要戰爭」備戰"
-  },
-  {
-   "domain": "thenewslens.com",
-   "n_articles": 1,
-   "sample_title": "G20川習會：台海攻防退居次要，AI算力風暴與台灣供應鏈成美中關鍵變數"
+   "sample_title": "陸何時宣布犯台？美太平洋司令：共軍正為「必要戰爭」做準備- 國際"
   }
  ]
 }
