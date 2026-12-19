@@ -1,7 +1,164 @@
 {
  "month": "2026-12",
- "n_events": 420,
+ "n_events": 422,
  "events": [
+  {
+   "id": "evt_20261219_2803eb",
+   "headline": "Lai orders thorough investigation into naval warship fire that killed 1",
+   "headline_source": "中央社 CNA",
+   "headline_url": "https://focustaiwan.tw/politics/202612190004",
+   "headline_lang": "en",
+   "first_seen": "2026-12-19T04:33:06Z",
+   "last_seen": "2026-12-19T10:00:24Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 2,
+    "n_unrated": 0,
+    "score": 30.4,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 1,
+    "blocs": [
+     "tw_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": true,
+    "reasons": [
+     "대만 국영·정부 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "정부·군 공식 발표 인용",
+     "대만 국영·정부 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "424e5d9515615065",
+     "9f387bfcf3d8fc79"
+    ]
+   },
+   "articles": [
+    {
+     "id": "424e5d9515615065",
+     "title": "Lai orders thorough investigation into naval warship fire that killed 1",
+     "url": "https://focustaiwan.tw/politics/202612190004",
+     "published": "2026-12-19T04:33:06Z",
+     "lang": "en",
+     "entities": [
+      "warship"
+     ],
+     "source_name": "中央社 CNA",
+     "source_domain": "cna.com.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 통신사",
+     "hedged": false
+    },
+    {
+     "id": "9f387bfcf3d8fc79",
+     "title": "Coast Guard hands confiscated Chinese dredging vessel to auction buyer",
+     "url": "https://focustaiwan.tw/society/202612190010",
+     "published": "2026-12-19T10:00:24Z",
+     "lang": "en",
+     "entities": [
+      "coast_guard"
+     ],
+     "source_name": "中央社 CNA",
+     "source_domain": "cna.com.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 통신사",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261218_97698c",
+   "headline": "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees",
+   "headline_source": "中央社 CNA",
+   "headline_url": "https://focustaiwan.tw/politics/202612180006",
+   "headline_lang": "en",
+   "first_seen": "2026-12-18T04:01:08Z",
+   "last_seen": "2026-12-19T04:35:08Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 2,
+    "n_unrated": 0,
+    "score": 26.0,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 1,
+    "blocs": [
+     "tw_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "대만 국영·정부 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "대만 국영·정부 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "ca3e07caa59cecef",
+     "10b41769b42f9230"
+    ]
+   },
+   "articles": [
+    {
+     "id": "ca3e07caa59cecef",
+     "title": "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees",
+     "url": "https://focustaiwan.tw/politics/202612180006",
+     "published": "2026-12-18T04:01:08Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "中央社 CNA",
+     "source_domain": "cna.com.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 통신사",
+     "hedged": false
+    },
+    {
+     "id": "10b41769b42f9230",
+     "title": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace",
+     "url": "https://focustaiwan.tw/politics/202612190005",
+     "published": "2026-12-19T04:35:08Z",
+     "lang": "en",
+     "entities": [
+      "trump"
+     ],
+     "source_name": "中央社 CNA",
+     "source_domain": "cna.com.tw",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "tw_state",
+     "bloc_label": "대만 국영·정부",
+     "bias": "대만 국영 통신사",
+     "hedged": false
+    }
+   ]
+  },
   {
    "id": "evt_20261219_536e84",
    "headline": "2年過去了 台海「地獄景象」為何仍是願景？專家揭2原因",
@@ -400,7 +557,7 @@
    "id": "evt_20261219_e2a05f",
    "headline": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
    "headline_source": "SCMP",
-   "headline_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXl6NWVna01KU2xBVWVfdGt2SE5MRWtJbl9xWUluMzdNZkdFMF9HY3hlODZaUnRqZ3RHb0M3Uk9OQUt4ZlozeDZsbktUOVRNR3FSdGdIS19QVllkb01zRC0wLUE2Z2MtXzFJeWpLVzJiYjBqN0xMcXJDZU8xbWZ0Qm1OVnd0M191ZDkxVzBaMC1TSV9EV1VNSXZUd2RnWnpDQVV2WHE0ZE5jV1ZkREdrM20xZ3dtUdIBtgFBVV95cUxOU1FUSE5TWEFFQ0czQ1d3QXcxSmhXTzE5dEYwOXF2Z19GQ1c0Wjkwdl9VZVRla0E0T1dod29yRjF4TGp4QVZjVzY4ZlJxQnAzdXB5V1ViSVEwY2dna0dXdkM0RFpsWl9aVFhtTm4yMFVfLWhHWVZOTWhrdTRlMmRtcVhLSXlEUEZtVGlmSU5yUTl4YklWSllndGFGV3FPVERTbktnSmMwdi1wenFDdGdDWHhPbmZJdw?oc=5",
+   "headline_url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
    "headline_lang": "en",
    "first_seen": "2026-12-19T00:00:11Z",
    "last_seen": "2026-12-19T00:00:11Z",
@@ -438,7 +595,7 @@
     {
      "id": "34a2726c55e16f1e",
      "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXl6NWVna01KU2xBVWVfdGt2SE5MRWtJbl9xWUluMzdNZkdFMF9HY3hlODZaUnRqZ3RHb0M3Uk9OQUt4ZlozeDZsbktUOVRNR3FSdGdIS19QVllkb01zRC0wLUE2Z2MtXzFJeWpLVzJiYjBqN0xMcXJDZU8xbWZ0Qm1OVnd0M191ZDkxVzBaMC1TSV9EV1VNSXZUd2RnWnpDQVV2WHE0ZE5jV1ZkREdrM20xZ3dtUdIBtgFBVV95cUxOU1FUSE5TWEFFQ0czQ1d3QXcxSmhXTzE5dEYwOXF2Z19GQ1c0Wjkwdl9VZVRla0E0T1dod29yRjF4TGp4QVZjVzY4ZlJxQnAzdXB5V1ViSVEwY2dna0dXdkM0RFpsWl9aVFhtTm4yMFVfLWhHWVZOTWhrdTRlMmRtcVhLSXlEUEZtVGlmSU5yUTl4YklWSllndGFGV3FPVERTbktnSmMwdi1wenFDdGdDWHhPbmZJdw?oc=5",
+     "url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
      "published": "2026-12-19T00:00:11Z",
      "lang": "en",
      "entities": [
@@ -451,6 +608,65 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "홍콩 소재·알리바바 그룹 소유",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261219_a6be30",
+   "headline": "European Parliament urges EU, Australia to support Taiwan Strait stability",
+   "headline_source": "Taipei Times",
+   "headline_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/19/2003869743",
+   "headline_lang": "en",
+   "first_seen": "2026-12-19T00:00:00Z",
+   "last_seen": "2026-12-19T00:00:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "be918c3c66b88910"
+    ]
+   },
+   "articles": [
+    {
+     "id": "be918c3c66b88910",
+     "title": "European Parliament urges EU, Australia to support Taiwan Strait stability",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/19/2003869743",
+     "published": "2026-12-19T00:00:00Z",
+     "lang": "en",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "Taipei Times",
+     "source_domain": "taipeitimes.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색(친민진당) 성향",
      "hedged": false
     }
    ]
@@ -728,65 +944,6 @@
    ]
   },
   {
-   "id": "evt_20261218_a6be30",
-   "headline": "European Parliament urges EU, Australia to support Taiwan Strait stability",
-   "headline_source": "Taipei Times",
-   "headline_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlNkwyQzRYWWJiMHNpZU5rVEktS25aVVo3NnFMM01QX001bV9vRmdNcmNkcTgwNXJBMzdmYUFqTGZoSFFOWUlIVHlsS2hxS3YzMHF0VVpTeDY4cXF1cEhRb2lCSF9RVGI4SVJvT2JVWEYyTlhBU1JyMGRR?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2026-12-18T16:00:00Z",
-   "last_seen": "2026-12-18T16:00:00Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "C",
-    "d_reason": null,
-    "grade_label": "단일 출처",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 25.8,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "independent"
-    ],
-    "top_tier": "T2",
-    "primary_cited": false,
-    "reasons": [
-     "독립 출처 1곳",
-     "최고 등급 주요 일간"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "be918c3c66b88910"
-    ]
-   },
-   "articles": [
-    {
-     "id": "be918c3c66b88910",
-     "title": "European Parliament urges EU, Australia to support Taiwan Strait stability",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlNkwyQzRYWWJiMHNpZU5rVEktS25aVVo3NnFMM01QX001bV9vRmdNcmNkcTgwNXJBMzdmYUFqTGZoSFFOWUlIVHlsS2hxS3YzMHF0VVpTeDY4cXF1cEhRb2lCSF9RVGI4SVJvT2JVWEYyTlhBU1JyMGRR?oc=5",
-     "published": "2026-12-18T16:00:00Z",
-     "lang": "en",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "Taipei Times",
-     "source_domain": "taipeitimes.com",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": "대만 범녹색(친민진당) 성향",
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261218_392c43",
    "headline": "Japan Strengthens Defenses Amid Rising China-Taiwan Tensions",
    "headline_source": "Voice of Nigeria",
@@ -846,11 +1003,11 @@
   },
   {
    "id": "evt_20261218_e25ec1",
-   "headline": "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees",
+   "headline": "2 retired Air Force officers indicted in China-linked espionage case",
    "headline_source": "中央社 CNA",
-   "headline_url": "https://focustaiwan.tw/politics/202612180006",
+   "headline_url": "https://focustaiwan.tw/society/202612180011",
    "headline_lang": "en",
-   "first_seen": "2026-12-18T04:01:08Z",
+   "first_seen": "2026-12-18T10:04:25Z",
    "last_seen": "2026-12-18T12:49:40Z",
    "langs": [
     "en"
@@ -880,28 +1037,11 @@
    "perspectives": {
     "prc": [],
     "tw_west": [
-     "ca3e07caa59cecef",
      "47e57d7fa2b29801",
      "2a4fb17c75230ea6"
     ]
    },
    "articles": [
-    {
-     "id": "ca3e07caa59cecef",
-     "title": "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees",
-     "url": "https://focustaiwan.tw/politics/202612180006",
-     "published": "2026-12-18T04:01:08Z",
-     "lang": "en",
-     "entities": [],
-     "source_name": "中央社 CNA",
-     "source_domain": "cna.com.tw",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "tw_state",
-     "bloc_label": "대만 국영·정부",
-     "bias": "대만 국영 통신사",
-     "hedged": false
-    },
     {
      "id": "47e57d7fa2b29801",
      "title": "2 retired Air Force officers indicted in China-linked espionage case",
