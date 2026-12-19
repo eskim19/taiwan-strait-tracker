@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T17:12:17Z",
+ "updated": "2026-12-19T21:24:11Z",
  "checked": "2026-12-19",
- "duration_sec": 36.9,
+ "duration_sec": 55.5,
  "rolling_days": 14,
- "n_events": 328,
- "n_articles": 361,
+ "n_events": 332,
+ "n_articles": 363,
  "grades": {
-  "C": 132,
-  "D": 188,
-  "B": 8
+  "C": 135,
+  "D": 190,
+  "B": 7
  },
  "cross_language_events": 2,
  "tension_error": null,
@@ -18,9 +18,9 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 7,
-  "T2": 132,
-  "T3": 69,
-  "T4": 6,
+  "T2": 134,
+  "T3": 68,
+  "T4": 7,
   "T5": 131,
   "TA": 5
  },
@@ -53,7 +53,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 46,
-   "n_adopted": 23,
+   "n_adopted": 21,
    "newest": "2026-12-19T12:02:02+00:00",
    "stale": false,
    "error": null
@@ -79,8 +79,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 67,
-   "newest": "2026-12-19T16:00:00+00:00",
+   "n_adopted": 68,
+   "newest": "2026-12-19T20:10:00+00:00",
    "stale": false,
    "error": null
   },
@@ -106,7 +106,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 2,
-   "newest": "2026-12-19T16:08:00+00:00",
+   "newest": "2026-12-19T14:43:00+00:00",
    "stale": false,
    "error": null
   },
@@ -117,8 +117,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 54,
-   "n_adopted": 7,
+   "n_entries": 29,
+   "n_adopted": 6,
    "newest": "2026-12-19T12:32:35+00:00",
    "stale": false,
    "error": null
@@ -223,7 +223,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-19T15:45:05+00:00",
+   "newest": "2026-12-19T20:56:48+00:00",
    "stale": false,
    "error": null
   },
@@ -293,6 +293,11 @@
    "sample_title": "Taiwan kicks off military drills in face of China threat"
   },
   {
+   "domain": "crntt.tw",
+   "n_articles": 2,
+   "sample_title": "美專家： 台海維和美國要提供威懾之外東西"
+  },
+  {
    "domain": "thedefensepost.com",
    "n_articles": 2,
    "sample_title": "Taiwan Flags 630 Businesses Near Military Sites Over Possible Chinese Spying"
@@ -336,11 +341,6 @@
    "domain": "economy.ac",
    "n_articles": 2,
    "sample_title": "Share of Goods Imports and Exports Passi Through the Taiwan Strait, 2024"
-  },
-  {
-   "domain": "zaobao.com.sg",
-   "n_articles": 2,
-   "sample_title": "Value of Taiwan-US military cooperation contract rises nearly fourfold"
   }
  ]
 }
