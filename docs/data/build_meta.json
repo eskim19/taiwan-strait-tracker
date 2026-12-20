@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T05:07:51Z",
+ "updated": "2026-12-20T12:25:00Z",
  "checked": "2026-12-20",
- "duration_sec": 32.6,
+ "duration_sec": 28.9,
  "rolling_days": 14,
- "n_events": 334,
- "n_articles": 368,
+ "n_events": 332,
+ "n_articles": 365,
  "grades": {
-  "C": 134,
-  "D": 193,
+  "C": 133,
+  "D": 192,
   "B": 7
  },
  "cross_language_events": 2,
@@ -18,10 +18,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 7,
-  "T2": 134,
-  "T3": 69,
+  "T2": 132,
+  "T3": 71,
   "T4": 7,
-  "T5": 135,
+  "T5": 132,
   "TA": 5
  },
  "t1_domains": [
@@ -52,8 +52,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 48,
-   "n_adopted": 22,
+   "n_entries": 49,
+   "n_adopted": 24,
    "newest": "2026-12-20T01:28:24+00:00",
    "stale": false,
    "error": null
@@ -67,7 +67,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 7,
-   "newest": "2026-12-18T01:22:32+00:00",
+   "newest": "2026-12-20T07:23:51+00:00",
    "stale": false,
    "error": null
   },
@@ -79,8 +79,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 71,
-   "newest": "2026-12-20T03:57:02+00:00",
+   "n_adopted": 72,
+   "newest": "2026-12-20T12:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -93,7 +93,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 7,
-   "newest": "2026-12-19T13:11:00+00:00",
+   "newest": "2026-12-20T11:57:58+00:00",
    "stale": false,
    "error": null
   },
@@ -105,8 +105,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 1,
-   "newest": "2026-12-20T02:30:00+00:00",
+   "n_adopted": 2,
+   "newest": "2026-12-20T11:49:57+00:00",
    "stale": false,
    "error": null
   },
@@ -117,9 +117,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 29,
+   "n_entries": 35,
    "n_adopted": 6,
-   "newest": "2026-12-19T12:32:35+00:00",
+   "newest": "2026-12-20T10:19:12+00:00",
    "stale": false,
    "error": null
   },
@@ -145,7 +145,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 2,
-   "newest": "2026-12-20T04:00:14+00:00",
+   "newest": "2026-12-20T10:00:09+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +158,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-20T03:41:00+00:00",
+   "newest": "2026-12-20T11:27:00+00:00",
    "stale": false,
    "error": null
   },
@@ -195,9 +195,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 102,
+   "n_entries": 103,
    "n_adopted": 0,
-   "newest": "2026-12-20T05:00:00+00:00",
+   "newest": "2026-12-20T12:17:53+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +223,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-20T04:32:33+00:00",
+   "newest": "2026-12-20T11:22:57+00:00",
    "stale": false,
    "error": null
   },
@@ -283,6 +283,11 @@
    "sample_title": "美專家揭共軍犯台罩門 「人命犧牲」攸關政權存亡"
   },
   {
+   "domain": "cmoney.tw",
+   "n_articles": 2,
+   "sample_title": "英国智库警告台海现状遭侵蚀 吁盟友制衡中共(图)"
+  },
+  {
    "domain": "turnnewsapp.com",
    "n_articles": 2,
    "sample_title": "谷立言：陸灰帶施壓 升高台海誤判風險"
@@ -336,11 +341,6 @@
    "domain": "ntd.com",
    "n_articles": 2,
    "sample_title": "Defense Bill Targets China, Backs Taiwan; Black-Market Prices for Nvidia Chips S"
-  },
-  {
-   "domain": "botasot.info",
-   "n_articles": 2,
-   "sample_title": "Taiwan's military on alert"
   }
  ]
 }
