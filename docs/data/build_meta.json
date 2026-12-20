@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19T21:24:11Z",
- "checked": "2026-12-19",
- "duration_sec": 55.5,
+ "updated": "2026-12-20T05:07:51Z",
+ "checked": "2026-12-20",
+ "duration_sec": 32.6,
  "rolling_days": 14,
- "n_events": 332,
- "n_articles": 363,
+ "n_events": 334,
+ "n_articles": 368,
  "grades": {
-  "C": 135,
-  "D": 190,
+  "C": 134,
+  "D": 193,
   "B": 7
  },
  "cross_language_events": 2,
@@ -19,9 +19,9 @@
  "tier_articles": {
   "T1": 7,
   "T2": 134,
-  "T3": 68,
+  "T3": 69,
   "T4": 7,
-  "T5": 131,
+  "T5": 135,
   "TA": 5
  },
  "t1_domains": [
@@ -52,9 +52,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 46,
-   "n_adopted": 21,
-   "newest": "2026-12-19T12:02:02+00:00",
+   "n_entries": 48,
+   "n_adopted": 22,
+   "newest": "2026-12-20T01:28:24+00:00",
    "stale": false,
    "error": null
   },
@@ -67,7 +67,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 7,
-   "newest": "2026-12-18T07:30:00+00:00",
+   "newest": "2026-12-18T01:22:32+00:00",
    "stale": false,
    "error": null
   },
@@ -79,8 +79,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 68,
-   "newest": "2026-12-19T20:10:00+00:00",
+   "n_adopted": 71,
+   "newest": "2026-12-20T03:57:02+00:00",
    "stale": false,
    "error": null
   },
@@ -92,7 +92,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 9,
+   "n_adopted": 7,
    "newest": "2026-12-19T13:11:00+00:00",
    "stale": false,
    "error": null
@@ -105,8 +105,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 2,
-   "newest": "2026-12-19T14:43:00+00:00",
+   "n_adopted": 1,
+   "newest": "2026-12-20T02:30:00+00:00",
    "stale": false,
    "error": null
   },
@@ -145,7 +145,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 2,
-   "newest": "2026-12-19T14:00:10+00:00",
+   "newest": "2026-12-20T04:00:14+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +158,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-19T05:48:00+00:00",
+   "newest": "2026-12-20T03:41:00+00:00",
    "stale": false,
    "error": null
   },
@@ -197,7 +197,7 @@
    "http": 200,
    "n_entries": 102,
    "n_adopted": 0,
-   "newest": "2026-12-19T13:01:49+00:00",
+   "newest": "2026-12-20T05:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -210,7 +210,7 @@
    "http": 200,
    "n_entries": 18,
    "n_adopted": 0,
-   "newest": "2026-12-19T03:10:23+00:00",
+   "newest": "2026-12-19T23:05:29+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +223,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-19T20:56:48+00:00",
+   "newest": "2026-12-20T04:32:33+00:00",
    "stale": false,
    "error": null
   },
@@ -244,13 +244,13 @@
  "unrated_domains": [
   {
    "domain": "n.yam.com",
-   "n_articles": 5,
-   "sample_title": "國民黨副主席蕭旭岑會見捷克跨黨派議員團 談台海和平與能源合作"
+   "n_articles": 6,
+   "sample_title": "【湯紹成專欄】兩岸論述如何讓民眾有感？國民黨得說清2028台海風險"
   },
   {
    "domain": "today.line.me",
-   "n_articles": 4,
-   "sample_title": "蔣萬安稱兩岸「對峙」模糊侵擾？綠開轟：敢當面要求中共停止軍事擾台嗎 | 民視新聞網"
+   "n_articles": 5,
+   "sample_title": "共艦5艘、公務船1艘擾台 未偵獲共機活動 | Newtalk"
   },
   {
    "domain": "taiwanhot.net",
@@ -263,6 +263,16 @@
    "sample_title": "經常上政論節目分析台海防空的退役空軍上校周宇平，涉嫌收取9萬元顧問費交付軍事資料，遭北檢依國安法起訴"
   },
   {
+   "domain": "newagebd.net",
+   "n_articles": 3,
+   "sample_title": "Taiwan says China military drone spotted near remote island airport"
+  },
+  {
+   "domain": "crntt.tw",
+   "n_articles": 3,
+   "sample_title": "美專家： 台海維和美國要提供威懾之外東西"
+  },
+  {
    "domain": "facebook.com",
    "n_articles": 3,
    "sample_title": "【蔣萬安雙城論壇喊話減少機艦對峙 陸委會：共軍擾台這幾天沒減少】 （#大表哥）"
@@ -273,9 +283,14 @@
    "sample_title": "美專家揭共軍犯台罩門 「人命犧牲」攸關政權存亡"
   },
   {
-   "domain": "ek21.com",
+   "domain": "turnnewsapp.com",
    "n_articles": 2,
-   "sample_title": "歐洲議會通過決議籲歐澳協調支持台海和平穩定外交部：誠摯感謝- 尋夢新聞"
+   "sample_title": "谷立言：陸灰帶施壓 升高台海誤判風險"
+  },
+  {
+   "domain": "reader.turnnewsapp.com",
+   "n_articles": 2,
+   "sample_title": "美國無人機量產卡關 台海地獄景象停滯"
   },
   {
    "domain": "magzter.com",
@@ -286,16 +301,6 @@
    "domain": "thenewslens.com",
    "n_articles": 2,
    "sample_title": "珠海航展的虛與實：人形機器兵只是煙霧彈？無人艇＋雷射武器才是台海真正威脅"
-  },
-  {
-   "domain": "newagebd.net",
-   "n_articles": 2,
-   "sample_title": "Taiwan kicks off military drills in face of China threat"
-  },
-  {
-   "domain": "crntt.tw",
-   "n_articles": 2,
-   "sample_title": "美專家： 台海維和美國要提供威懾之外東西"
   },
   {
    "domain": "thedefensepost.com",
@@ -336,11 +341,6 @@
    "domain": "botasot.info",
    "n_articles": 2,
    "sample_title": "Taiwan's military on alert"
-  },
-  {
-   "domain": "economy.ac",
-   "n_articles": 2,
-   "sample_title": "Share of Goods Imports and Exports Passi Through the Taiwan Strait, 2024"
   }
  ]
 }
