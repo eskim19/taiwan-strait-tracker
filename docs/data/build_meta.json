@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-21T00:25:27Z",
+ "updated": "2026-12-21T10:41:35Z",
  "checked": "2026-12-21",
- "duration_sec": 30.0,
+ "duration_sec": 32.4,
  "rolling_days": 14,
- "n_events": 337,
- "n_articles": 364,
+ "n_events": 331,
+ "n_articles": 358,
  "grades": {
-  "C": 136,
-  "D": 194,
-  "B": 7
+  "C": 139,
+  "D": 184,
+  "B": 8
  },
- "cross_language_events": 2,
+ "cross_language_events": 1,
  "tension_error": null,
  "archive_months": [
   "2026-12"
  ],
  "all_feeds_failed": false,
  "tier_articles": {
-  "T1": 7,
-  "T2": 133,
-  "T3": 72,
+  "T1": 8,
+  "T2": 138,
+  "T3": 67,
   "T4": 7,
-  "T5": 130,
-  "TA": 5
+  "T5": 122,
+  "TA": 4
  },
  "t1_domains": [
   "aninews.in",
@@ -40,7 +40,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 21,
+   "n_adopted": 17,
    "newest": "2026-12-20T16:00:00+00:00",
    "stale": false,
    "error": null
@@ -52,9 +52,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 45,
-   "n_adopted": 22,
-   "newest": "2026-12-20T01:28:00+00:00",
+   "n_entries": 54,
+   "n_adopted": 26,
+   "newest": "2026-12-21T10:20:11+00:00",
    "stale": false,
    "error": null
   },
@@ -62,14 +62,14 @@
    "id": "gn_ko",
    "name": "Google News (한국어)",
    "critical": true,
-   "status": "ok",
-   "health": "ok",
-   "http": 200,
-   "n_entries": 100,
-   "n_adopted": 7,
-   "newest": "2026-12-20T07:23:51+00:00",
+   "status": "error",
+   "health": "error",
+   "http": 429,
+   "n_entries": 0,
+   "n_adopted": 0,
+   "newest": null,
    "stale": false,
-   "error": null
+   "error": "HTTP 429"
   },
   {
    "id": "gn_zh",
@@ -79,8 +79,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 71,
-   "newest": "2026-12-20T23:50:00+00:00",
+   "n_adopted": 67,
+   "newest": "2026-12-21T09:35:00+00:00",
    "stale": false,
    "error": null
   },
@@ -88,27 +88,27 @@
    "id": "gn_prc_state",
    "name": "Google News (중국 관영 감시)",
    "critical": true,
-   "status": "ok",
-   "health": "ok",
-   "http": 200,
-   "n_entries": 100,
-   "n_adopted": 7,
-   "newest": "2026-12-20T16:01:00+00:00",
+   "status": "error",
+   "health": "error",
+   "http": 429,
+   "n_entries": 0,
+   "n_adopted": 0,
+   "newest": null,
    "stale": false,
-   "error": null
+   "error": "HTTP 429"
   },
   {
    "id": "gn_prc_zh",
    "name": "Google News (중국 관영·중국어)",
    "critical": true,
-   "status": "ok",
-   "health": "ok",
-   "http": 200,
-   "n_entries": 100,
-   "n_adopted": 8,
-   "newest": "2026-12-20T23:54:00+00:00",
+   "status": "error",
+   "health": "error",
+   "http": 429,
+   "n_entries": 0,
+   "n_adopted": 0,
+   "newest": null,
    "stale": false,
-   "error": null
+   "error": "HTTP 429"
   },
   {
    "id": "focustaiwan",
@@ -117,9 +117,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 24,
+   "n_entries": 43,
    "n_adopted": 3,
-   "newest": "2026-12-20T13:19:26+00:00",
+   "newest": "2026-12-21T10:13:29+00:00",
    "stale": false,
    "error": null
   },
@@ -131,7 +131,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 50,
-   "n_adopted": 2,
+   "n_adopted": 1,
    "newest": "2026-12-21T00:00:00+00:00",
    "stale": false,
    "error": null
@@ -145,7 +145,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 2,
-   "newest": "2026-12-20T22:00:18+00:00",
+   "newest": "2026-12-21T10:00:08+00:00",
    "stale": false,
    "error": null
   },
@@ -158,7 +158,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-20T23:31:00+00:00",
+   "newest": "2026-12-21T08:53:00+00:00",
    "stale": false,
    "error": null
   },
@@ -195,9 +195,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 101,
+   "n_entries": 99,
    "n_adopted": 0,
-   "newest": "2026-12-21T00:20:10+00:00",
+   "newest": "2026-12-21T09:51:42+00:00",
    "stale": false,
    "error": null
   },
@@ -208,9 +208,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 18,
+   "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-19T23:05:29+00:00",
+   "newest": "2026-12-21T09:00:45+00:00",
    "stale": false,
    "error": null
   },
@@ -223,7 +223,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-21T00:00:00+00:00",
+   "newest": "2026-12-21T10:35:35+00:00",
    "stale": false,
    "error": null
   },
@@ -248,9 +248,19 @@
    "sample_title": "【湯紹成專欄】兩岸論述如何讓民眾有感？國民黨得說清2028台海風險"
   },
   {
+   "domain": "fountmedia.io",
+   "n_articles": 4,
+   "sample_title": "台灣未來由台灣人民自己決定！歐洲民主黨公布台灣宣言，反對恫嚇脅迫武力改變台海現狀"
+  },
+  {
    "domain": "today.line.me",
    "n_articles": 4,
    "sample_title": "蔣萬安稱兩岸「對峙」模糊侵擾？綠開轟：敢當面要求中共停止軍事擾台嗎 | 民視新聞網"
+  },
+  {
+   "domain": "reader.turnnewsapp.com",
+   "n_articles": 3,
+   "sample_title": "谷立言：陸灰帶施壓 升高台海誤判風險"
   },
   {
    "domain": "shotnews.tw",
@@ -261,11 +271,6 @@
    "domain": "taiwanhot.net",
    "n_articles": 3,
    "sample_title": "歐洲議會通過決議籲歐澳協調支持台海和平穩定 外交部：誠摯感謝"
-  },
-  {
-   "domain": "fountmedia.io",
-   "n_articles": 3,
-   "sample_title": "經常上政論節目分析台海防空的退役空軍上校周宇平，涉嫌收取9萬元顧問費交付軍事資料，遭北檢依國安法起訴"
   },
   {
    "domain": "newagebd.net",
@@ -298,26 +303,6 @@
    "sample_title": "英国智库警告台海现状遭侵蚀 吁盟友制衡中共(图)"
   },
   {
-   "domain": "turnnewsapp.com",
-   "n_articles": 2,
-   "sample_title": "谷立言：陸灰帶施壓 升高台海誤判風險"
-  },
-  {
-   "domain": "reader.turnnewsapp.com",
-   "n_articles": 2,
-   "sample_title": "美國無人機量產卡關 台海地獄景象停滯"
-  },
-  {
-   "domain": "magzter.com",
-   "n_articles": 2,
-   "sample_title": "China accused of using local establishments to infiltrate Taiwan’s military base"
-  },
-  {
-   "domain": "thenewslens.com",
-   "n_articles": 2,
-   "sample_title": "珠海航展的虛與實：人形機器兵只是煙霧彈？無人艇＋雷射武器才是台海真正威脅"
-  },
-  {
    "domain": "thedefensepost.com",
    "n_articles": 2,
    "sample_title": "Taiwan Flags 630 Businesses Near Military Sites Over Possible Chinese Spying"
@@ -341,6 +326,21 @@
    "domain": "technews.tw",
    "n_articles": 2,
    "sample_title": "美專家：人口結構影響中國作戰意願，若發生台海戰爭恐損失重大"
+  },
+  {
+   "domain": "ntd.com",
+   "n_articles": 2,
+   "sample_title": "Defense Bill Targets China, Backs Taiwan; Black-Market Prices for Nvidia Chips S"
+  },
+  {
+   "domain": "botasot.info",
+   "n_articles": 2,
+   "sample_title": "Taiwan's military on alert"
+  },
+  {
+   "domain": "economy.ac",
+   "n_articles": 2,
+   "sample_title": "Share of Goods Imports and Exports Passi Through the Taiwan Strait, 2024"
   }
  ]
 }
