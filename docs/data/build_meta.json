@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T10:20:03Z",
+ "updated": "2026-12-22T19:22:55Z",
  "checked": "2026-12-22",
- "duration_sec": 28.9,
+ "duration_sec": 31.8,
  "rolling_days": 14,
- "n_events": 337,
- "n_articles": 368,
+ "n_events": 331,
+ "n_articles": 364,
  "grades": {
-  "B": 12,
-  "C": 144,
-  "D": 181
+  "D": 180,
+  "C": 138,
+  "B": 13
  },
  "cross_language_events": 1,
  "tension_error": null,
@@ -18,10 +18,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 12,
-  "T2": 142,
-  "T3": 63,
+  "T2": 139,
+  "T3": 62,
   "T4": 6,
-  "T5": 127,
+  "T5": 128,
   "TA": 4
  },
  "t1_domains": [
@@ -41,7 +41,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 20,
+   "n_adopted": 18,
    "newest": "2026-12-21T13:48:52+00:00",
    "stale": false,
    "error": null
@@ -54,8 +54,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 57,
-   "n_adopted": 30,
-   "newest": "2026-12-22T09:37:36+00:00",
+   "n_adopted": 28,
+   "newest": "2026-12-22T17:02:47+00:00",
    "stale": false,
    "error": null
   },
@@ -67,7 +67,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 13,
+   "n_adopted": 14,
    "newest": "2026-12-22T06:29:49+00:00",
    "stale": false,
    "error": null
@@ -80,8 +80,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 64,
-   "newest": "2026-12-22T09:31:25+00:00",
+   "n_adopted": 66,
+   "newest": "2026-12-22T17:14:03+00:00",
    "stale": false,
    "error": null
   },
@@ -94,7 +94,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 3,
-   "newest": "2026-12-22T09:46:00+00:00",
+   "newest": "2026-12-22T14:21:00+00:00",
    "stale": false,
    "error": null
   },
@@ -106,8 +106,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 6,
-   "newest": "2026-12-22T07:08:16+00:00",
+   "n_adopted": 5,
+   "newest": "2026-12-22T14:31:00+00:00",
    "stale": false,
    "error": null
   },
@@ -118,9 +118,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 47,
+   "n_entries": 45,
    "n_adopted": 2,
-   "newest": "2026-12-22T07:45:31+00:00",
+   "newest": "2026-12-22T12:39:55+00:00",
    "stale": false,
    "error": null
   },
@@ -131,9 +131,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 49,
+   "n_entries": 46,
    "n_adopted": 0,
-   "newest": "2026-12-22T00:00:00+00:00",
+   "newest": "2026-12-23T00:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -145,8 +145,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 50,
-   "n_adopted": 3,
-   "newest": "2026-12-22T10:00:18+00:00",
+   "n_adopted": 2,
+   "newest": "2026-12-22T14:00:12+00:00",
    "stale": false,
    "error": null
   },
@@ -158,8 +158,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 30,
-   "n_adopted": 1,
-   "newest": "2026-12-22T09:37:00+00:00",
+   "n_adopted": 0,
+   "newest": "2026-12-22T10:03:00+00:00",
    "stale": false,
    "error": null
   },
@@ -196,9 +196,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 93,
+   "n_entries": 94,
    "n_adopted": 0,
-   "newest": "2026-12-22T09:48:54+00:00",
+   "newest": "2026-12-22T14:46:03+00:00",
    "stale": false,
    "error": null
   },
@@ -211,7 +211,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-22T09:11:43+00:00",
+   "newest": "2026-12-22T12:25:25+00:00",
    "stale": false,
    "error": null
   },
@@ -224,7 +224,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-22T09:26:52+00:00",
+   "newest": "2026-12-22T18:47:59+00:00",
    "stale": false,
    "error": null
   },
@@ -245,18 +245,28 @@
  "unrated_domains": [
   {
    "domain": "n.yam.com",
-   "n_articles": 6,
-   "sample_title": "【湯紹成專欄】兩岸論述如何讓民眾有感？國民黨得說清2028台海風險"
-  },
-  {
-   "domain": "today.line.me",
    "n_articles": 5,
-   "sample_title": "中共凌晨發射火箭飛越台灣防空識別區國防部：無危害| 上報"
+   "sample_title": "【湯紹成專欄】兩岸論述如何讓民眾有感？國民黨得說清2028台海風險"
   },
   {
    "domain": "fountmedia.io",
    "n_articles": 4,
    "sample_title": "台灣未來由台灣人民自己決定！歐洲民主黨公布台灣宣言，反對恫嚇脅迫武力改變台海現狀"
+  },
+  {
+   "domain": "today.line.me",
+   "n_articles": 4,
+   "sample_title": "蔣萬安稱兩岸「對峙」模糊侵擾？綠開轟：敢當面要求中共停止軍事擾台嗎 | 民視新聞網"
+  },
+  {
+   "domain": "upmedia.mg",
+   "n_articles": 3,
+   "sample_title": "中共凌晨發射火箭飛越台灣防空識別區 國防部：無危害"
+  },
+  {
+   "domain": "ctinews.com",
+   "n_articles": 3,
+   "sample_title": "年末大陸火箭又飛越我防空識別區 16機艦持續侵擾台海"
   },
   {
    "domain": "shotnews.tw",
@@ -329,19 +339,9 @@
    "sample_title": "Taiwan Flags 630 Businesses Near Military Sites Over Possible Chinese Spying"
   },
   {
-   "domain": "upmedia.mg",
-   "n_articles": 2,
-   "sample_title": "菲副總統遭15票贊成定罪！永久不得擔任公職 恐牽動菲國台海安全布局"
-  },
-  {
    "domain": "ocacnews.net",
    "n_articles": 2,
    "sample_title": "羅馬大學辦台灣講座 台義學者剖析台海印太關鍵角色|臺灣出場"
-  },
-  {
-   "domain": "businessweekly.com.tw",
-   "n_articles": 2,
-   "sample_title": "2027全球經濟8大變數！AI泡沫、台海戰爭⋯彭博示警台灣恐受重創－聯合新聞網"
   }
  ]
 }
