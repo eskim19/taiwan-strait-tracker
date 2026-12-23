@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T19:22:55Z",
- "checked": "2026-12-22",
- "duration_sec": 31.8,
+ "updated": "2026-12-23T01:26:43Z",
+ "checked": "2026-12-23",
+ "duration_sec": 31.4,
  "rolling_days": 14,
- "n_events": 331,
+ "n_events": 330,
  "n_articles": 364,
  "grades": {
   "D": 180,
-  "C": 138,
-  "B": 13
+  "C": 136,
+  "B": 14
  },
  "cross_language_events": 1,
  "tension_error": null,
@@ -18,11 +18,11 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 12,
-  "T2": 139,
-  "T3": 62,
+  "T2": 138,
+  "T3": 61,
   "T4": 6,
-  "T5": 128,
-  "TA": 4
+  "T5": 130,
+  "TA": 5
  },
  "t1_domains": [
   "aninews.in",
@@ -53,8 +53,8 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 57,
-   "n_adopted": 28,
+   "n_entries": 58,
+   "n_adopted": 27,
    "newest": "2026-12-22T17:02:47+00:00",
    "stale": false,
    "error": null
@@ -80,8 +80,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 66,
-   "newest": "2026-12-22T17:14:03+00:00",
+   "n_adopted": 64,
+   "newest": "2026-12-22T23:37:40+00:00",
    "stale": false,
    "error": null
   },
@@ -94,7 +94,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 3,
-   "newest": "2026-12-22T14:21:00+00:00",
+   "newest": "2026-12-22T15:29:00+00:00",
    "stale": false,
    "error": null
   },
@@ -107,7 +107,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 5,
-   "newest": "2026-12-22T14:31:00+00:00",
+   "newest": "2026-12-22T23:52:00+00:00",
    "stale": false,
    "error": null
   },
@@ -146,7 +146,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 2,
-   "newest": "2026-12-22T14:00:12+00:00",
+   "newest": "2026-12-23T01:00:06+00:00",
    "stale": false,
    "error": null
   },
@@ -158,8 +158,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 30,
-   "n_adopted": 0,
-   "newest": "2026-12-22T10:03:00+00:00",
+   "n_adopted": 1,
+   "newest": "2026-12-23T01:10:00+00:00",
    "stale": false,
    "error": null
   },
@@ -196,9 +196,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 94,
+   "n_entries": 97,
    "n_adopted": 0,
-   "newest": "2026-12-22T14:46:03+00:00",
+   "newest": "2026-12-23T01:19:23+00:00",
    "stale": false,
    "error": null
   },
@@ -211,7 +211,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-22T12:25:25+00:00",
+   "newest": "2026-12-22T18:28:47+00:00",
    "stale": false,
    "error": null
   },
@@ -224,7 +224,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-22T18:47:59+00:00",
+   "newest": "2026-12-23T01:08:42+00:00",
    "stale": false,
    "error": null
   },
@@ -233,12 +233,12 @@
    "name": "Global Taiwan Institute",
    "critical": false,
    "status": "ok",
-   "health": "stale",
+   "health": "ok",
    "http": 200,
    "n_entries": 10,
-   "n_adopted": 0,
-   "newest": "2026-12-08T19:40:42+00:00",
-   "stale": true,
+   "n_adopted": 1,
+   "newest": "2026-12-22T19:54:48+00:00",
+   "stale": false,
    "error": null
   }
  ],
