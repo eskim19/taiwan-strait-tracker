@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T19:02:06Z",
- "checked": "2026-12-23",
- "duration_sec": 34.1,
+ "updated": "2026-12-24T01:30:35Z",
+ "checked": "2026-12-24",
+ "duration_sec": 34.5,
  "rolling_days": 14,
  "n_events": 318,
- "n_articles": 354,
+ "n_articles": 352,
  "grades": {
-  "D": 168,
-  "C": 133,
-  "B": 17
+  "D": 170,
+  "C": 132,
+  "B": 16
  },
  "cross_language_events": 1,
  "tension_error": null,
@@ -18,10 +18,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 14,
-  "T2": 137,
-  "T3": 59,
+  "T2": 134,
+  "T3": 60,
   "T4": 6,
-  "T5": 122,
+  "T5": 123,
   "TA": 5
  },
  "t1_domains": [
@@ -50,14 +50,14 @@
    "id": "gn_en_mil",
    "name": "Google News (영어·군사)",
    "critical": true,
-   "status": "ok",
-   "health": "ok",
-   "http": 200,
-   "n_entries": 54,
-   "n_adopted": 26,
-   "newest": "2026-12-23T13:33:53+00:00",
+   "status": "error",
+   "health": "error",
+   "http": 429,
+   "n_entries": 0,
+   "n_adopted": 0,
+   "newest": null,
    "stale": false,
-   "error": null
+   "error": "HTTP 429"
   },
   {
    "id": "gn_ko",
@@ -67,7 +67,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 13,
+   "n_adopted": 12,
    "newest": "2026-12-23T08:01:38+00:00",
    "stale": false,
    "error": null
@@ -80,7 +80,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 70,
+   "n_adopted": 72,
    "newest": "2026-12-23T17:58:28+00:00",
    "stale": false,
    "error": null
@@ -94,7 +94,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 5,
-   "newest": "2026-12-23T13:37:30+00:00",
+   "newest": "2026-12-24T00:59:47+00:00",
    "stale": false,
    "error": null
   },
@@ -106,8 +106,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 7,
-   "newest": "2026-12-23T14:31:00+00:00",
+   "n_adopted": 9,
+   "newest": "2026-12-24T00:05:00+00:00",
    "stale": false,
    "error": null
   },
@@ -146,7 +146,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 2,
-   "newest": "2026-12-23T15:00:07+00:00",
+   "newest": "2026-12-24T00:00:15+00:00",
    "stale": false,
    "error": null
   },
@@ -159,7 +159,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-23T11:25:00+00:00",
+   "newest": "2026-12-24T01:19:00+00:00",
    "stale": false,
    "error": null
   },
@@ -196,9 +196,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 94,
+   "n_entries": 99,
    "n_adopted": 0,
-   "newest": "2026-12-23T14:24:22+00:00",
+   "newest": "2026-12-24T00:59:59+00:00",
    "stale": false,
    "error": null
   },
@@ -211,7 +211,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-23T08:04:26+00:00",
+   "newest": "2026-12-23T23:00:52+00:00",
    "stale": false,
    "error": null
   },
@@ -224,7 +224,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-23T18:39:31+00:00",
+   "newest": "2026-12-24T01:12:41+00:00",
    "stale": false,
    "error": null
   },
@@ -279,6 +279,11 @@
    "sample_title": "年末大陸火箭又飛越我防空識別區 16機艦持續侵擾台海"
   },
   {
+   "domain": "i-meihua.com",
+   "n_articles": 3,
+   "sample_title": "記者編輯部| 【王崑義專欄】谷立言與希拉蕊的「戰略論」 美國想在台海做什麼"
+  },
+  {
    "domain": "reader.turnnewsapp.com",
    "n_articles": 3,
    "sample_title": "美國無人機量產卡關 台海地獄景象停滯"
@@ -327,11 +332,6 @@
    "domain": "lokmattimes.com",
    "n_articles": 2,
    "sample_title": "Taiwan detects five Chinese naval vessels and one official ship around island"
-  },
-  {
-   "domain": "i-meihua.com",
-   "n_articles": 2,
-   "sample_title": "記者編輯部| 【王崑義專欄】谷立言與希拉蕊的「戰略論」 美國想在台海做什麼"
   },
   {
    "domain": "thedefensepost.com",
