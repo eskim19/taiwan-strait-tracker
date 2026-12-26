@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T01:13:50Z",
+ "updated": "2026-12-26T10:06:25Z",
  "checked": "2026-12-26",
- "duration_sec": 35.1,
+ "duration_sec": 32.9,
  "rolling_days": 14,
- "n_events": 333,
+ "n_events": 334,
  "n_articles": 365,
  "grades": {
   "C": 140,
-  "D": 178,
+  "D": 179,
   "B": 15
  },
  "cross_language_events": 2,
@@ -17,11 +17,11 @@
  ],
  "all_feeds_failed": false,
  "tier_articles": {
-  "T1": 13,
-  "T2": 143,
+  "T1": 14,
+  "T2": 139,
   "T3": 62,
   "T4": 9,
-  "T5": 121,
+  "T5": 123,
   "TA": 4
  },
  "t1_domains": [
@@ -53,9 +53,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 59,
-   "n_adopted": 33,
-   "newest": "2026-12-25T13:07:02+00:00",
+   "n_entries": 61,
+   "n_adopted": 35,
+   "newest": "2026-12-26T07:16:00+00:00",
    "stale": false,
    "error": null
   },
@@ -80,8 +80,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 65,
-   "newest": "2026-12-25T23:52:35+00:00",
+   "n_adopted": 64,
+   "newest": "2026-12-26T09:13:00+00:00",
    "stale": false,
    "error": null
   },
@@ -106,8 +106,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 9,
-   "newest": "2026-12-25T23:39:00+00:00",
+   "n_adopted": 5,
+   "newest": "2026-12-26T09:32:55+00:00",
    "stale": false,
    "error": null
   },
@@ -118,9 +118,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 28,
-   "n_adopted": 2,
-   "newest": "2026-12-25T12:19:01+00:00",
+   "n_entries": 36,
+   "n_adopted": 3,
+   "newest": "2026-12-26T07:34:40+00:00",
    "stale": false,
    "error": null
   },
@@ -146,7 +146,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 1,
-   "newest": "2026-12-26T00:00:12+00:00",
+   "newest": "2026-12-26T10:00:08+00:00",
    "stale": false,
    "error": null
   },
@@ -159,7 +159,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2026-12-26T00:28:00+00:00",
+   "newest": "2026-12-26T06:18:00+00:00",
    "stale": false,
    "error": null
   },
@@ -198,7 +198,7 @@
    "http": 200,
    "n_entries": 98,
    "n_adopted": 0,
-   "newest": "2026-12-26T00:39:56+00:00",
+   "newest": "2026-12-26T09:27:43+00:00",
    "stale": false,
    "error": null
   },
@@ -224,7 +224,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-26T01:01:03+00:00",
+   "newest": "2026-12-26T09:48:32+00:00",
    "stale": false,
    "error": null
   },
@@ -304,6 +304,11 @@
    "sample_title": "美專家揭共軍犯台罩門 「人命犧牲」攸關政權存亡"
   },
   {
+   "domain": "news.vocofm.com",
+   "n_articles": 2,
+   "sample_title": "Daily Chinese Government Ship Incursions Near Taiwan Surge 7-Fold; Defense Insti"
+  },
+  {
    "domain": "ocacnews.net",
    "n_articles": 2,
    "sample_title": "政大外籍生與外交官對談 關注台海安全、半導體|戰略臺灣"
@@ -337,11 +342,6 @@
    "domain": "english.hindusthansamachar.in",
    "n_articles": 2,
    "sample_title": "Taiwan Tensions May Escalate in 2027, Threatening Global Chip Supply: Russian Sp"
-  },
-  {
-   "domain": "lokmattimes.com",
-   "n_articles": 2,
-   "sample_title": "Taiwan detects five Chinese naval vessels and one official ship around island"
   }
  ]
 }
