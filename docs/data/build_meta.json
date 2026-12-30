@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30T17:03:18Z",
+ "updated": "2026-12-30T23:40:20Z",
  "checked": "2026-12-30",
- "duration_sec": 34.4,
+ "duration_sec": 33.7,
  "rolling_days": 14,
- "n_events": 425,
- "n_articles": 471,
+ "n_events": 446,
+ "n_articles": 492,
  "grades": {
-  "C": 183,
-  "D": 220,
-  "B": 22
+  "B": 23,
+  "C": 187,
+  "D": 236
  },
  "cross_language_events": 2,
  "tension_error": null,
@@ -18,15 +18,14 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 17,
-  "T2": 186,
-  "T3": 59,
+  "T2": 192,
+  "T3": 60,
   "T4": 14,
-  "T5": 176,
+  "T5": 188,
   "TA": 2
  },
  "t1_domains": [
   "aninews.in",
-  "apnews.com",
   "bloomberg.com",
   "kyodonews.net",
   "pts.org.tw",
@@ -54,9 +53,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 73,
-   "n_adopted": 40,
-   "newest": "2026-12-30T16:11:44+00:00",
+   "n_entries": 90,
+   "n_adopted": 48,
+   "newest": "2026-12-30T23:24:54+00:00",
    "stale": false,
    "error": null
   },
@@ -68,8 +67,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 21,
-   "newest": "2026-12-30T14:59:15+00:00",
+   "n_adopted": 25,
+   "newest": "2026-12-30T23:10:51+00:00",
    "stale": false,
    "error": null
   },
@@ -82,7 +81,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 75,
-   "newest": "2026-12-30T16:15:26+00:00",
+   "newest": "2026-12-30T23:35:14+00:00",
    "stale": false,
    "error": null
   },
@@ -94,7 +93,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 5,
+   "n_adopted": 6,
    "newest": "2026-12-30T13:44:47+00:00",
    "stale": false,
    "error": null
@@ -107,8 +106,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 12,
-   "newest": "2026-12-30T12:11:00+00:00",
+   "n_adopted": 13,
+   "newest": "2026-12-30T23:31:10+00:00",
    "stale": false,
    "error": null
   },
@@ -147,7 +146,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 0,
-   "newest": "2026-12-30T14:00:19+00:00",
+   "newest": "2026-12-30T22:00:23+00:00",
    "stale": false,
    "error": null
   },
@@ -199,7 +198,7 @@
    "http": 200,
    "n_entries": 94,
    "n_adopted": 0,
-   "newest": "2026-12-30T12:00:54+00:00",
+   "newest": "2026-12-30T23:14:10+00:00",
    "stale": false,
    "error": null
   },
@@ -212,7 +211,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-30T08:25:19+00:00",
+   "newest": "2026-12-30T19:17:46+00:00",
    "stale": false,
    "error": null
   },
@@ -225,7 +224,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-30T16:23:27+00:00",
+   "newest": "2026-12-30T22:46:57+00:00",
    "stale": false,
    "error": null
   },
@@ -234,12 +233,12 @@
    "name": "Global Taiwan Institute",
    "critical": false,
    "status": "ok",
-   "health": "ok",
+   "health": "stale",
    "http": 200,
    "n_entries": 10,
    "n_adopted": 1,
    "newest": "2026-12-22T19:54:48+00:00",
-   "stale": false,
+   "stale": true,
    "error": null
   }
  ],
@@ -248,6 +247,11 @@
    "domain": "crntt.tw",
    "n_articles": 6,
    "sample_title": "特朗普稱控晶片恐釀台海衝突 黃齊元：他只在意台積電"
+  },
+  {
+   "domain": "thetaiwantimes.com",
+   "n_articles": 5,
+   "sample_title": "The Pentagon warns about China's military preparations for a possible invasion o"
   },
   {
    "domain": "i-meihua.com",
@@ -285,14 +289,14 @@
    "sample_title": "China ends day of military ‘warning’ drills around Taiwan"
   },
   {
-   "domain": "cmoney.tw",
-   "n_articles": 3,
-   "sample_title": "2330 台積電 - 台海若開戰全球市場會怎樣？分析師示警：美GDP恐減6.6% 還不只科技股遭殃- 股市爆料同學會"
-  },
-  {
    "domain": "news.vocofm.com",
    "n_articles": 3,
    "sample_title": "US Military Power Report: PLA Incursions into Taiwan Air Defense Zone Up 22% in "
+  },
+  {
+   "domain": "cmoney.tw",
+   "n_articles": 3,
+   "sample_title": "2330 台積電 - 台海若開戰全球市場會怎樣？分析師示警：美GDP恐減6.6% 還不只科技股遭殃- 股市爆料同學會"
   },
   {
    "domain": "finance.biggo.com.tw",
@@ -312,7 +316,7 @@
   {
    "domain": "en.yenisafak.com",
    "n_articles": 3,
-   "sample_title": "Pentagon warns of China’s expanding military, increasing pressure on Taiwan"
+   "sample_title": "Pentagon warns of China’s expanding military, increasing pressure on Taiwan | Am"
   },
   {
    "domain": "zaobao.com.sg",
@@ -328,11 +332,6 @@
    "domain": "taiwandaily.net",
    "n_articles": 3,
    "sample_title": "靖遠開講-川普大反轉拒簽晶片法案 與台海開戰有關 1228"
-  },
-  {
-   "domain": "thetaiwantimes.com",
-   "n_articles": 3,
-   "sample_title": "China, the fate of Taiwan against the backdrop of the new military doctrine"
   },
   {
    "domain": "botasot.info",
