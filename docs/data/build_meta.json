@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T17:15:40Z",
+ "updated": "2026-12-31T23:39:30Z",
  "checked": "2026-12-31",
- "duration_sec": 32.0,
+ "duration_sec": 32.4,
  "rolling_days": 14,
- "n_events": 470,
- "n_articles": 516,
+ "n_events": 472,
+ "n_articles": 519,
  "grades": {
-  "C": 195,
-  "D": 247,
-  "B": 28
+  "C": 193,
+  "D": 250,
+  "B": 29
  },
  "cross_language_events": 2,
  "tension_error": null,
@@ -19,10 +19,10 @@
  "tier_articles": {
   "T1": 21,
   "T2": 199,
-  "T3": 66,
+  "T3": 68,
   "T4": 13,
-  "T5": 193,
-  "TA": 2
+  "T5": 194,
+  "TA": 1
  },
  "t1_domains": [
   "aninews.in",
@@ -42,7 +42,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 21,
+   "n_adopted": 22,
    "newest": "2026-12-31T10:01:54+00:00",
    "stale": false,
    "error": null
@@ -55,8 +55,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 49,
-   "newest": "2026-12-31T16:15:26+00:00",
+   "n_adopted": 48,
+   "newest": "2026-12-31T22:40:31+00:00",
    "stale": false,
    "error": null
   },
@@ -68,8 +68,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 19,
-   "newest": "2026-12-31T11:31:33+00:00",
+   "n_adopted": 20,
+   "newest": "2026-12-31T21:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -82,7 +82,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 79,
-   "newest": "2026-12-31T14:30:00+00:00",
+   "newest": "2026-12-31T19:45:36+00:00",
    "stale": false,
    "error": null
   },
@@ -94,8 +94,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 7,
-   "newest": "2026-12-31T11:41:00+00:00",
+   "n_adopted": 8,
+   "newest": "2026-12-31T18:11:50+00:00",
    "stale": false,
    "error": null
   },
@@ -108,7 +108,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 12,
-   "newest": "2026-12-31T12:01:00+00:00",
+   "newest": "2026-12-31T22:33:52+00:00",
    "stale": false,
    "error": null
   },
@@ -147,7 +147,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 3,
-   "newest": "2026-12-31T14:30:07+00:00",
+   "newest": "2026-12-31T22:00:18+00:00",
    "stale": false,
    "error": null
   },
@@ -159,8 +159,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 30,
-   "n_adopted": 1,
-   "newest": "2026-12-31T16:00:00+00:00",
+   "n_adopted": 0,
+   "newest": "2026-12-31T23:00:00+00:00",
    "stale": false,
    "error": null
   },
@@ -199,7 +199,7 @@
    "http": 200,
    "n_entries": 101,
    "n_adopted": 0,
-   "newest": "2026-12-31T14:53:48+00:00",
+   "newest": "2026-12-31T22:26:34+00:00",
    "stale": false,
    "error": null
   },
@@ -212,7 +212,7 @@
    "http": 200,
    "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2026-12-31T13:29:33+00:00",
+   "newest": "2026-12-31T17:53:40+00:00",
    "stale": false,
    "error": null
   },
@@ -225,7 +225,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2026-12-31T17:00:00+00:00",
+   "newest": "2026-12-31T22:27:48+00:00",
    "stale": false,
    "error": null
   },
@@ -234,12 +234,12 @@
    "name": "Global Taiwan Institute",
    "critical": false,
    "status": "ok",
-   "health": "stale",
+   "health": "ok",
    "http": 200,
    "n_entries": 10,
    "n_adopted": 1,
-   "newest": "2026-12-22T19:54:48+00:00",
-   "stale": true,
+   "newest": "2026-12-31T18:00:00+00:00",
+   "stale": false,
    "error": null
   }
  ],
@@ -250,14 +250,14 @@
    "sample_title": "記者編輯部| 【梅花評論】川普簽署《豪豬法案》對台海局勢的影響"
   },
   {
+   "domain": "crntt.com",
+   "n_articles": 5,
+   "sample_title": "南海與台海危險關聯 美專家：美國不應陷入台海漩渦"
+  },
+  {
    "domain": "thetaiwantimes.com",
    "n_articles": 5,
    "sample_title": "The Pentagon warns about China's military preparations for a possible invasion o"
-  },
-  {
-   "domain": "crntt.com",
-   "n_articles": 4,
-   "sample_title": "美古戰事添台海變數？許宇甄促賴清德出面說明"
   },
   {
    "domain": "nownews.com",
