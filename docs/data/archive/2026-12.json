@@ -1,29 +1,30 @@
 {
  "month": "2026-12",
- "n_events": 874,
+ "n_events": 876,
  "events": [
   {
-   "id": "evt_20261231_c6e16b",
-   "headline": "Trump signs law to expedite Taiwan arms sales",
-   "headline_source": "Taipei Times",
-   "headline_url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425",
+   "id": "evt_20261230_c6e16b",
+   "headline": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+   "headline_source": "SCMP",
+   "headline_url": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers",
    "headline_lang": "en",
-   "first_seen": "2026-12-31T02:47:55Z",
-   "last_seen": "2027-01-01T00:00:00Z",
+   "first_seen": "2026-12-30T05:16:00Z",
+   "last_seen": "2027-01-01T11:00:10Z",
    "langs": [
-    "en"
+    "en",
+    "zh"
    ],
-   "cross_language": false,
+   "cross_language": true,
    "credibility": {
     "grade": "B",
     "d_reason": null,
     "grade_label": "개연적",
-    "n_originals": 2,
+    "n_originals": 4,
     "n_unrated": 0,
-    "score": 45.9,
-    "n_independent": 2,
-    "n_articles": 4,
-    "n_domains": 4,
+    "score": 81.1,
+    "n_independent": 4,
+    "n_articles": 5,
+    "n_domains": 5,
     "blocs": [
      "independent",
      "prc_state",
@@ -33,10 +34,11 @@
     "top_tier": "T2",
     "primary_cited": false,
     "reasons": [
-     "독립 출처 2곳",
+     "독립 출처 4곳",
      "최고 등급 주요 일간",
+     "2개 언어권에서 확인",
      "중국·대만 양측 모두 보도",
-     "VOA 원고를 中央社 CNA·Taipei Times 가 전재 — 1곳으로 계산"
+     "VOA 원고를 中央社 CNA 가 전재 — 1곳으로 계산"
     ]
    },
    "perspectives": {
@@ -44,12 +46,34 @@
      "2dbea216fcc9ba9a"
     ],
     "tw_west": [
+     "3e334a21d712fae7",
      "fa251d3cccdcf7dd",
      "f101d65b0e86e07e",
-     "6feea5333f54327f"
+     "fca6c9bc927a6bfe"
     ]
    },
    "articles": [
+    {
+     "id": "3e334a21d712fae7",
+     "title": "中共4海警船再闖金門海域 台海巡署譴責",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44TngtODRNUXZnWWpfZU54ZjFweGVSRUpMczMyck9SZERmN0tKNE1abHhQZ29FUGFuUEtrcXljQUpwcXhlU0F5eDlWaHBfQjFLMHNXTzBZa0hpRVpxU1RlSzNR0gFnQVVfeXFMTURIRXJoUkV1U0lhNDhWVzlvVVZMcUE2ajlBc2p6V2lrOEJFUGpVcXJoWjdUWW9VMk5SZU56eHNla0JpbnpWbjVQVHkxa0M4aHItVmJZZG9PZXVoamhwOXZ5MWQweTFENA?oc=5",
+     "published": "2026-12-30T05:16:00Z",
+     "lang": "zh",
+     "entities": [
+      "coast_guard",
+      "condemn",
+      "kinmen",
+      "taiwan_strait"
+     ],
+     "source_name": "大紀元 Epoch Times",
+     "source_domain": "epochtimes.com",
+     "tier": "T4",
+     "tier_label": "성향 매체",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "파룬궁 계열·강한 반중공 논조",
+     "hedged": false
+    },
     {
      "id": "fa251d3cccdcf7dd",
      "title": "Trump signs law to streamline arms sales to Taiwan",
@@ -108,22 +132,21 @@
      "hedged": false
     },
     {
-     "id": "6feea5333f54327f",
-     "title": "Trump signs law to expedite Taiwan arms sales",
-     "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425",
-     "published": "2027-01-01T00:00:00Z",
+     "id": "fca6c9bc927a6bfe",
+     "title": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers",
+     "published": "2027-01-01T11:00:10Z",
      "lang": "en",
      "entities": [
-      "arms_sale",
-      "trump"
+      "arms_sale"
      ],
-     "source_name": "Taipei Times",
-     "source_domain": "taipeitimes.com",
+     "source_name": "SCMP",
+     "source_domain": "scmp.com",
      "tier": "T2",
      "tier_label": "주요 일간",
      "bloc": "independent",
      "bloc_label": "독립",
-     "bias": "대만 범녹색(친민진당) 성향",
+     "bias": "홍콩 소재·알리바바 그룹 소유",
      "hedged": false
     }
    ]
@@ -302,66 +325,6 @@
      ],
      "source_name": "공감신문",
      "source_domain": "gokorea.kr",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261231_99f7f3",
-   "headline": "China’s Taiwan invasion threat: Is the US ready for war?",
-   "headline_source": "NewsNation",
-   "headline_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkM2amIzemVXLWc1OFM3Z0xfbXRXTVR5NHlxdTBnMlVEWndJSWdSRjRGcVRscFBmMVhKVEduUDdibURzRlJBMW1EM1pEWU5pcUZjUVdGUU1JdGsxa294SDdlMDM0RVlJdFdhRzFoZXdiNzVGSXBLWk9YQktUQnZEWDlzTGVXWldCcUHSAY8BQVVfeXFMTnNDTmE5UF9RVUtBNFRHUnAzU2w1azFuRDVNVXJQdEtpWHA2ZWxXVGdXV0l0N1ZFZ1dLNHFsYzdHVEcyWHJZN3dMMUV4T0N4SlYyZXozd2lVZGFuNHc4UnZsQjhaQzZLVGs0Qk9NYW10YjFndWgxdV9ZMkRUQ0xtVGh5cTZqNkt6dEkxUTI0dzQ?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2026-12-31T19:51:25Z",
-   "last_seen": "2026-12-31T19:51:25Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "unrated",
-    "grade_label": "출처 미확인",
-    "n_originals": 1,
-    "n_unrated": 1,
-    "score": 2.1,
-    "n_independent": 0,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "unknown"
-    ],
-    "top_tier": "T5",
-    "primary_cited": false,
-    "reasons": [
-     "등급표에 없는 매체만 보도",
-     "최고 등급 미분류",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "a1e562c8609676ae"
-    ]
-   },
-   "articles": [
-    {
-     "id": "a1e562c8609676ae",
-     "title": "China’s Taiwan invasion threat: Is the US ready for war?",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkM2amIzemVXLWc1OFM3Z0xfbXRXTVR5NHlxdTBnMlVEWndJSWdSRjRGcVRscFBmMVhKVEduUDdibURzRlJBMW1EM1pEWU5pcUZjUVdGUU1JdGsxa294SDdlMDM0RVlJdFdhRzFoZXdiNzVGSXBLWk9YQktUQnZEWDlzTGVXWldCcUHSAY8BQVVfeXFMTnNDTmE5UF9RVUtBNFRHUnAzU2w1azFuRDVNVXJQdEtpWHA2ZWxXVGdXV0l0N1ZFZ1dLNHFsYzdHVEcyWHJZN3dMMUV4T0N4SlYyZXozd2lVZGFuNHc4UnZsQjhaQzZLVGs0Qk9NYW10YjFndWgxdV9ZMkRUQ0xtVGh5cTZqNkt6dEkxUTI0dzQ?oc=5",
-     "published": "2026-12-31T19:51:25Z",
-     "lang": "en",
-     "entities": [
-      "invasion"
-     ],
-     "source_name": "NewsNation",
-     "source_domain": "newsnationnow.com",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
@@ -872,64 +835,6 @@
    ]
   },
   {
-   "id": "evt_20261231_c9cb26",
-   "headline": "Chinese defense spokesperson urges U.S. to stop arming Taiwan",
-   "headline_source": "巴士的報",
-   "headline_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0p1aHQwWXJBdEtlNmJvNlp3Q2I2Y1FpcHNrRzkwN1BWR19VY3NFazRZYm5HTW9IY3dQVzZTRjhhQ1Q5eDB1MjZHNW1UVDJZSzBLazRCN0Z0aFhnQVJWQlcwZlBCY09JWXprdWNqWDBna2RzM3FZX0F2b2NJSldCaFlHS1BqYnBYdzBrWnZyaTJNeWJlLXg0cEJGX3hRTTkzZDQ5QldFU04xSVFUak9OaU5n?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2026-12-31T14:01:00Z",
-   "last_seen": "2026-12-31T14:01:00Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "state_only",
-    "grade_label": "발표 단독",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 20.0,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "prc_state"
-    ],
-    "top_tier": "T3",
-    "primary_cited": false,
-    "reasons": [
-     "중국 관영 진영 단독 보도",
-     "최고 등급 관영·정부",
-     "중국 관영 발표만 존재"
-    ]
-   },
-   "perspectives": {
-    "prc": [
-     "4ae7ca68f1649fa3"
-    ],
-    "tw_west": []
-   },
-   "articles": [
-    {
-     "id": "4ae7ca68f1649fa3",
-     "title": "Chinese defense spokesperson urges U.S. to stop arming Taiwan",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0p1aHQwWXJBdEtlNmJvNlp3Q2I2Y1FpcHNrRzkwN1BWR19VY3NFazRZYm5HTW9IY3dQVzZTRjhhQ1Q5eDB1MjZHNW1UVDJZSzBLazRCN0Z0aFhnQVJWQlcwZlBCY09JWXprdWNqWDBna2RzM3FZX0F2b2NJSldCaFlHS1BqYnBYdzBrWnZyaTJNeWJlLXg0cEJGX3hRTTkzZDQ5QldFU04xSVFUak9OaU5n?oc=5",
-     "published": "2026-12-31T14:01:00Z",
-     "lang": "en",
-     "entities": [],
-     "source_name": "巴士的報",
-     "source_domain": "bastillepost.com",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "홍콩 친중공 매체",
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261231_d1788f",
    "headline": "【林子立時間】面對中共複合式施壓 邱垂正解析台海安全與國安防護",
    "headline_source": "中央廣播電臺",
@@ -1239,6 +1144,124 @@
      "entities": [],
      "source_name": "Fox News",
      "source_domain": "foxnews.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261231_c9cb26",
+   "headline": "Chinese defense spokesperson urges U.S. to stop arming Taiwan",
+   "headline_source": "新華社 Xinhua",
+   "headline_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lSE9IT1FYMi1lT05DZ1dsMW9FUUJka2ZZMFZ2WXo4bWdPUk4xcnVwTzZDckxyZDFuc3A2Z1BZaUg4ODBUNmRXR0lxOS1qSllWNldiMVpCQ18xWXF1SmJ1ZVdHZ0VkakNQZ1FOLUlJX3VQSC1Db2FGMjkySmc?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-31T11:50:16Z",
+   "last_seen": "2026-12-31T11:50:16Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "4ae7ca68f1649fa3"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "4ae7ca68f1649fa3",
+     "title": "Chinese defense spokesperson urges U.S. to stop arming Taiwan",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lSE9IT1FYMi1lT05DZ1dsMW9FUUJka2ZZMFZ2WXo4bWdPUk4xcnVwTzZDckxyZDFuc3A2Z1BZaUg4ODBUNmRXR0lxOS1qSllWNldiMVpCQ18xWXF1SmJ1ZVdHZ0VkakNQZ1FOLUlJX3VQSC1Db2FGMjkySmc?oc=5",
+     "published": "2026-12-31T11:50:16Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "新華社 Xinhua",
+     "source_domain": "xinhuanet.com",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 통신사",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261231_99f7f3",
+   "headline": "China’s Taiwan invasion threat: Is the US ready for war?",
+   "headline_source": "NewsNation",
+   "headline_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkM2amIzemVXLWc1OFM3Z0xfbXRXTVR5NHlxdTBnMlVEWndJSWdSRjRGcVRscFBmMVhKVEduUDdibURzRlJBMW1EM1pEWU5pcUZjUVdGUU1JdGsxa294SDdlMDM0RVlJdFdhRzFoZXdiNzVGSXBLWk9YQktUQnZEWDlzTGVXWldCcUHSAY8BQVVfeXFMTnNDTmE5UF9RVUtBNFRHUnAzU2w1azFuRDVNVXJQdEtpWHA2ZWxXVGdXV0l0N1ZFZ1dLNHFsYzdHVEcyWHJZN3dMMUV4T0N4SlYyZXozd2lVZGFuNHc4UnZsQjhaQzZLVGs0Qk9NYW10YjFndWgxdV9ZMkRUQ0xtVGh5cTZqNkt6dEkxUTI0dzQ?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-31T11:45:44Z",
+   "last_seen": "2026-12-31T11:45:44Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "a1e562c8609676ae"
+    ]
+   },
+   "articles": [
+    {
+     "id": "a1e562c8609676ae",
+     "title": "China’s Taiwan invasion threat: Is the US ready for war?",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkM2amIzemVXLWc1OFM3Z0xfbXRXTVR5NHlxdTBnMlVEWndJSWdSRjRGcVRscFBmMVhKVEduUDdibURzRlJBMW1EM1pEWU5pcUZjUVdGUU1JdGsxa294SDdlMDM0RVlJdFdhRzFoZXdiNzVGSXBLWk9YQktUQnZEWDlzTGVXWldCcUHSAY8BQVVfeXFMTnNDTmE5UF9RVUtBNFRHUnAzU2w1azFuRDVNVXJQdEtpWHA2ZWxXVGdXV0l0N1ZFZ1dLNHFsYzdHVEcyWHJZN3dMMUV4T0N4SlYyZXozd2lVZGFuNHc4UnZsQjhaQzZLVGs0Qk9NYW10YjFndWgxdV9ZMkRUQ0xtVGh5cTZqNkt6dEkxUTI0dzQ?oc=5",
+     "published": "2026-12-31T11:45:44Z",
+     "lang": "en",
+     "entities": [
+      "invasion"
+     ],
+     "source_name": "NewsNation",
+     "source_domain": "newsnationnow.com",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
@@ -1737,135 +1760,46 @@
    ]
   },
   {
-   "id": "evt_20261229_9a2ede",
-   "headline": "台海若遭封鎖怎麼補給？美軍研發「毒梟半潛艇」運糧彈藥",
-   "headline_source": "自由時報",
-   "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tVlhkQUN3NGxIaUxNSlF2YjBhSk5UU0dBdVI5Z2JXUDhsYWsxWDRjMVM4TXhRT0lUdFpkR0NDeGxTZjZjNVVLRl9UUVhvYndqcTNRdTBjQzREcEpuU2lKNdIBZkFVX3lxTFBnQkZCWmZacERxN2s1RW5FVEpsOWh4c3ZWNUZfUzZsQ0s4RkU4SVI1QXFRcWR1Qy1HQjAzUWNlc0JYUlZJdXF5dm5BWkhLMjVfZ1dSTTRPMS1IOEdaQU9LV01iUk5RUQ?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-12-29T08:12:00Z",
+   "id": "evt_20261231_b0518c",
+   "headline": "China Rehearsed Blockades and Strikes Near Taiwan, Pentagon Report Says, as Trump Calls Attack 'Inevitable'",
+   "headline_source": "Sacramento Bee",
+   "headline_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PM01jdGhPLWkyM2M1SkZhUDlSdlJzTGFQM25XcW5MQjZRV0QwYzVhQ2YyZ3JQeVlfTkZ3SUF5bTVIRWVVTzhIMm4waThsTk5pQXVxOUp1TWNNUzRNaldscGpBRS1GYkcxX00tcXRUNE5CT2ZmcnRma0FiTQ?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-31T09:54:07Z",
    "last_seen": "2026-12-31T09:54:07Z",
    "langs": [
-    "en",
-    "zh"
+    "en"
    ],
-   "cross_language": true,
+   "cross_language": false,
    "credibility": {
-    "grade": "B",
-    "d_reason": null,
-    "grade_label": "개연적",
-    "n_originals": 5,
-    "n_unrated": 2,
-    "score": 82.3,
-    "n_independent": 3,
-    "n_articles": 5,
-    "n_domains": 5,
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 9.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
     "blocs": [
-     "independent",
      "unknown"
     ],
-    "top_tier": "T2",
+    "top_tier": "T5",
     "primary_cited": true,
     "reasons": [
-     "독립 출처 3곳",
-     "최고 등급 주요 일간",
-     "2개 언어권에서 확인",
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
      "정부·군 공식 발표 인용",
-     "미분류 매체 2곳 추가 보도(교차검증 미산입)"
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
     ]
    },
    "perspectives": {
     "prc": [],
     "tw_west": [
-     "da1c7f56c65a90a2",
-     "a24f9f688b31c25c",
-     "e66a72f5db0fac87",
-     "73e3621ec0a2b162",
      "f2a0f6a9469bbc84"
     ]
    },
    "articles": [
-    {
-     "id": "da1c7f56c65a90a2",
-     "title": "台海若遭封鎖怎麼補給？美軍研發「毒梟半潛艇」運糧彈藥",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tVlhkQUN3NGxIaUxNSlF2YjBhSk5UU0dBdVI5Z2JXUDhsYWsxWDRjMVM4TXhRT0lUdFpkR0NDeGxTZjZjNVVLRl9UUVhvYndqcTNRdTBjQzREcEpuU2lKNdIBZkFVX3lxTFBnQkZCWmZacERxN2s1RW5FVEpsOWh4c3ZWNUZfUzZsQ0s4RkU4SVI1QXFRcWR1Qy1HQjAzUWNlc0JYUlZJdXF5dm5BWkhLMjVfZ1dSTTRPMS1IOEdaQU9LV01iUk5RUQ?oc=5",
-     "published": "2026-12-29T08:12:00Z",
-     "lang": "zh",
-     "entities": [
-      "blockade",
-      "submarine",
-      "taiwan_strait",
-      "us_military"
-     ],
-     "source_name": "自由時報",
-     "source_domain": "ltn.com.tw",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": "대만 범녹색(친민진당) 성향",
-     "hedged": false
-    },
-    {
-     "id": "a24f9f688b31c25c",
-     "title": "Chilling Pentagon report warns China’s Taiwan war games risk sparking US clash",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHFQN0ZjVlBxQjI2WG11Ry1BTy1OU0hBaktGbjlVTEZlNHZRSkVLWUR2MUc3bk90R1gySUw4cTF1RW1GRFBnU3cxSnFtODRkREwwMzhWbjE1NEF5OU9nZ3hmZk4zdnltQzFYV0RMd0FzMVpHYWZYcXE5RTVtZEs3T3JkVEI2ek95T1ZFel8xS01zWWwxaE5j?oc=5",
-     "published": "2026-12-30T11:21:00Z",
-     "lang": "en",
-     "entities": [
-      "pentagon",
-      "tabletop_wargame"
-     ],
-     "source_name": "The Independent",
-     "source_domain": "independent.co.uk",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "e66a72f5db0fac87",
-     "title": "War games, blockade practice: Pentagon details China’s military build-up around Taiwan",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOclVfUXhNRlYwaDNULWZ0dnJOV2Y5bDhzeS1qT3ZhdWxMcjJvdko1M1F5cTY4NGZmUlFxVVZUZGdRSHZ1TzFqY0xOMk10dVlxTzI0Yy1ON2tiLTRIUWVYTE12ZEhWZE5ndkxZWnZyN1VTZVROVmN0S1pEcElUeWwzYTd0dkdoOGtrZXQ4R0Vja1RwUTVpRHZGTTl2QkdIZ1JFbHhWcUw0Z2JQY0J0WGZ6X0xLcWxlSkVlY1Vjby10VzNIRUtRLW1TWTZoR0ZUbzlyemRSLTlpOTdFc2NHek5oaWZtTThWeUZPS0FkZWlpUm0yOGt6eDh0b0xYS3dNZzFTWjg1X9IBiwJBVV95cUxPUFRrVWZHanZLc1M0Y2JoaHBYZHdrWjRNdlJTUkFuT0xCQ1R6T1RQa0lhUWw2dGFiM0ZZX0hWNUt6VFpXWGFHSmYzUTAzdENXOWREMXRWN0FLTVIyOWZFa2lUcTZya1ZyeG0tN1hZU0FWdm9WTFU5UDZlanhaRXBVYzRzYTJBbWg3LVVMaEhoeU9fX1N2dzRRczYyQzRxLTVSVzNTMmZTMWh2T3R5QUJCU0ZhMkpDc3hOS3hGX1liY3F0eGk2SWZGVDlVY3UyY1RjMjNTSFFVbFEyYnViTEp0SXFYaF90OVIzU0dtQXBCQk13QUw3b0hOQ0R4WEhFS3paLXFKNW1XWUJTZjQ?oc=5",
-     "published": "2026-12-30T14:16:28Z",
-     "lang": "en",
-     "entities": [
-      "blockade",
-      "pentagon",
-      "tabletop_wargame"
-     ],
-     "source_name": "The Financial Express",
-     "source_domain": "financialexpress.com",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "73e3621ec0a2b162",
-     "title": "12/28國際晚報｜台海封鎖台灣天然氣僅撐11天恐波及半導體、川普稱美軍F-35空襲古巴投32枚炸彈、新千歲機場暴雪3900人過夜| 國際中心| 新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QTDlBWnVPZ2Jiejc3b3J6Z2hEN3lDcmNWMlBhSDEwSmRkVUpLY21nbnpjZkg5MkRVeHFoWlozdS1zWGJTLVFMVlhmZUlCdw?oc=5",
-     "published": "2026-12-30T23:35:14Z",
-     "lang": "zh",
-     "entities": [
-      "blockade",
-      "chip_war",
-      "taiwan_strait",
-      "trump",
-      "us_military"
-     ],
-     "source_name": "風傳媒",
-     "source_domain": "storm.mg",
-     "tier": "T2",
-     "tier_label": "주요 일간",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": null,
-     "hedged": false
-    },
     {
      "id": "f2a0f6a9469bbc84",
      "title": "China Rehearsed Blockades and Strikes Near Taiwan, Pentagon Report Says, as Trump Calls Attack 'Inevitable'",
@@ -2010,12 +1944,12 @@
    ]
   },
   {
-   "id": "evt_20261231_d63a20",
-   "headline": "China still preparing for possible invasion of Taiwan: US report",
-   "headline_source": "Mothership",
-   "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52QlpNR3ZabkRNOEJTZDlEZTVaOXFYXzRvc19jU2g3eVdYUzY0YUlwQ3NtQk16OHM2NnNvaUZNbVRRYnhEeThtTGNMalhUTERwbHpISFV3bGFiMHNDblVxUmJySHZJVUcteHQzYQ?oc=5",
+   "id": "evt_20261230_79032b",
+   "headline": "China ramping up military might for possible invasion of Taiwan, Pentagon says",
+   "headline_source": "Just The News",
+   "headline_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnBFaXlCNzY0LXJmYUZEN0g2SEdIdjNTQ2lxOEdER2VWdklxLUlFNEpkc3pYaGYzTHdyWkxWNWlOTW91cThxV3ZVczBNWG1UclVFWmdlSHBpUmhaWnh5ZzBEMmI1MDJRelk1RzJQc1NiSC1SU0NhemozZ0V0OERfOXBmQWxlc0tDdzgtT05KVHFVWi13dmcxNGlLSXZONXlnUVR4bFhaY1BTUm1TRDNVeg?oc=5",
    "headline_lang": "en",
-   "first_seen": "2026-12-31T08:58:44Z",
+   "first_seen": "2026-12-30T16:35:34Z",
    "last_seen": "2026-12-31T08:58:44Z",
    "langs": [
     "en"
@@ -2025,30 +1959,51 @@
     "grade": "D",
     "d_reason": "unrated",
     "grade_label": "출처 미확인",
-    "n_originals": 1,
-    "n_unrated": 1,
-    "score": 2.1,
+    "n_originals": 2,
+    "n_unrated": 2,
+    "score": 14.4,
     "n_independent": 0,
-    "n_articles": 1,
-    "n_domains": 1,
+    "n_articles": 2,
+    "n_domains": 2,
     "blocs": [
      "unknown"
     ],
     "top_tier": "T5",
-    "primary_cited": false,
+    "primary_cited": true,
     "reasons": [
      "등급표에 없는 매체만 보도",
      "최고 등급 미분류",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+     "정부·군 공식 발표 인용",
+     "미분류 매체 2곳 추가 보도(교차검증 미산입)"
     ]
    },
    "perspectives": {
     "prc": [],
     "tw_west": [
+     "547892f9e4e615a7",
      "e103a4b9b5d7638b"
     ]
    },
    "articles": [
+    {
+     "id": "547892f9e4e615a7",
+     "title": "China ramping up military might for possible invasion of Taiwan, Pentagon says",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnBFaXlCNzY0LXJmYUZEN0g2SEdIdjNTQ2lxOEdER2VWdklxLUlFNEpkc3pYaGYzTHdyWkxWNWlOTW91cThxV3ZVczBNWG1UclVFWmdlSHBpUmhaWnh5ZzBEMmI1MDJRelk1RzJQc1NiSC1SU0NhemozZ0V0OERfOXBmQWxlc0tDdzgtT05KVHFVWi13dmcxNGlLSXZONXlnUVR4bFhaY1BTUm1TRDNVeg?oc=5",
+     "published": "2026-12-30T16:35:34Z",
+     "lang": "en",
+     "entities": [
+      "invasion",
+      "pentagon"
+     ],
+     "source_name": "Just The News",
+     "source_domain": "justthenews.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
     {
      "id": "e103a4b9b5d7638b",
      "title": "China still preparing for possible invasion of Taiwan: US report",
@@ -2130,6 +2085,67 @@
    ]
   },
   {
+   "id": "evt_20261231_cb3223",
+   "headline": "Pentagon Warns China Is Preparing to Fight a Taiwan War Even if U.S. Forces Intervene",
+   "headline_source": "Pop Smoke Media",
+   "headline_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa21JNXp1RjUxczZ5cndCWVlmUXBMNTV2RGh0NThjdTNsMlRiQU94V1VSY2VoaFBWVzFvV3BKZW11OTZ1TUdSaUVhemlnYkNCZjktbTBxcDRBeEVoY28wUTJZak1kRkhLb0ptVy10alA0S1JWR21vYzRvMm1weDZIbm5SczZVWHB6UXdsZERYam43dlZ3Qkd6R0Z3XzBQU1llZWZIZkR6R3hLWmNXXzRibTA1QTJPRU1JMlR3?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-31T07:43:10Z",
+   "last_seen": "2026-12-31T07:43:10Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 9.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": true,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "정부·군 공식 발표 인용",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "9d80a2ffdabcc481"
+    ]
+   },
+   "articles": [
+    {
+     "id": "9d80a2ffdabcc481",
+     "title": "Pentagon Warns China Is Preparing to Fight a Taiwan War Even if U.S. Forces Intervene",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa21JNXp1RjUxczZ5cndCWVlmUXBMNTV2RGh0NThjdTNsMlRiQU94V1VSY2VoaFBWVzFvV3BKZW11OTZ1TUdSaUVhemlnYkNCZjktbTBxcDRBeEVoY28wUTJZak1kRkhLb0ptVy10alA0S1JWR21vYzRvMm1weDZIbm5SczZVWHB6UXdsZERYam43dlZ3Qkd6R0Z3XzBQU1llZWZIZkR6R3hLWmNXXzRibTA1QTJPRU1JMlR3?oc=5",
+     "published": "2026-12-31T07:43:10Z",
+     "lang": "en",
+     "entities": [
+      "pentagon"
+     ],
+     "source_name": "Pop Smoke Media",
+     "source_domain": "popsmokemedia.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261231_6b16d2",
    "headline": "五角大廈：中國曾演練阻美軍介入台海 求美介入仍能取勝",
    "headline_source": "中央廣播電臺",
@@ -2188,85 +2204,6 @@
      "bloc": "tw_state",
      "bloc_label": "대만 국영·정부",
      "bias": "대만 국영 방송",
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261231_446351",
-   "headline": "福建发布推进两岸融合发展示范区建设第六批政策措施",
-   "headline_source": "中國新聞網",
-   "headline_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZM09WWUNWd3RRS3JvRnlrWUgycE9uQ1ZVQ3hLQkh2SjdHVnJxbURkY3dha2NBMFdpVmMzQnNYb19xWXBjQWpaaWUwc3ktWmVNOWhMZGRWTTQyN0VadkdEUGgzbnkzakhYRXE1LVdITjltdw?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-12-31T02:29:12Z",
-   "last_seen": "2026-12-31T06:57:27Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "state_only",
-    "grade_label": "발표 단독",
-    "n_originals": 2,
-    "n_unrated": 0,
-    "score": 23.1,
-    "n_independent": 1,
-    "n_articles": 2,
-    "n_domains": 1,
-    "blocs": [
-     "prc_state"
-    ],
-    "top_tier": "T3",
-    "primary_cited": false,
-    "reasons": [
-     "중국 관영 진영 단독 보도",
-     "최고 등급 관영·정부",
-     "중국 관영 발표만 존재"
-    ]
-   },
-   "perspectives": {
-    "prc": [
-     "f2c60a8d792dcd8d",
-     "2d10baa655af7a15"
-    ],
-    "tw_west": []
-   },
-   "articles": [
-    {
-     "id": "f2c60a8d792dcd8d",
-     "title": "福建发布推进两岸融合发展示范区建设第六批政策措施",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZM09WWUNWd3RRS3JvRnlrWUgycE9uQ1ZVQ3hLQkh2SjdHVnJxbURkY3dha2NBMFdpVmMzQnNYb19xWXBjQWpaaWUwc3ktWmVNOWhMZGRWTTQyN0VadkdEUGgzbnkzakhYRXE1LVdITjltdw?oc=5",
-     "published": "2026-12-31T02:29:12Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "中國新聞網",
-     "source_domain": "chinanews.com.cn",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "중국 국영 통신사",
-     "hedged": false
-    },
-    {
-     "id": "2d10baa655af7a15",
-     "title": "建设两岸融合发展示范区 福建出台第六批19条政策措施",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Jd3pxcHlENmZFRjJoSG5ubUpRVzhRa21RSHVZZGt5NWVZa3Bfb3owZ2tYWWFtQ01JakdrOVhSbDMxemFqSExwS2l2Zk9hSFFJQ3ZoYk1ZQzlaS0J2bDFmZjFCbzl2alVRb3ExS0ZJNzU?oc=5",
-     "published": "2026-12-31T06:57:27Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "中國新聞網",
-     "source_domain": "chinanews.com.cn",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "중국 국영 통신사",
      "hedged": false
     }
    ]
@@ -3050,6 +2987,66 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "대만 범녹색 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261231_851b21",
+   "headline": "福建发布推进两岸融合发展示范区建设第六批政策措施",
+   "headline_source": "中國新聞網",
+   "headline_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZM09WWUNWd3RRS3JvRnlrWUgycE9uQ1ZVQ3hLQkh2SjdHVnJxbURkY3dha2NBMFdpVmMzQnNYb19xWXBjQWpaaWUwc3ktWmVNOWhMZGRWTTQyN0VadkdEUGgzbnkzakhYRXE1LVdITjltdw?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-31T02:29:12Z",
+   "last_seen": "2026-12-31T02:29:12Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 20.0,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "f2c60a8d792dcd8d"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "f2c60a8d792dcd8d",
+     "title": "福建发布推进两岸融合发展示范区建设第六批政策措施",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZM09WWUNWd3RRS3JvRnlrWUgycE9uQ1ZVQ3hLQkh2SjdHVnJxbURkY3dha2NBMFdpVmMzQnNYb19xWXBjQWpaaWUwc3ktWmVNOWhMZGRWTTQyN0VadkdEUGgzbnkzakhYRXE1LVdITjltdw?oc=5",
+     "published": "2026-12-31T02:29:12Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "中國新聞網",
+     "source_domain": "chinanews.com.cn",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 통신사",
      "hedged": false
     }
    ]
@@ -4844,68 +4841,6 @@
    ]
   },
   {
-   "id": "evt_20261230_79032b",
-   "headline": "China ramping up military might for possible invasion of Taiwan, Pentagon says",
-   "headline_source": "Just The News",
-   "headline_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnBFaXlCNzY0LXJmYUZEN0g2SEdIdjNTQ2lxOEdER2VWdklxLUlFNEpkc3pYaGYzTHdyWkxWNWlOTW91cThxV3ZVczBNWG1UclVFWmdlSHBpUmhaWnh5ZzBEMmI1MDJRelk1RzJQc1NiSC1SU0NhemozZ0V0OERfOXBmQWxlc0tDdzgtT05KVHFVWi13dmcxNGlLSXZONXlnUVR4bFhaY1BTUm1TRDNVeg?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2026-12-30T16:35:34Z",
-   "last_seen": "2026-12-30T16:35:34Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "unrated",
-    "grade_label": "출처 미확인",
-    "n_originals": 1,
-    "n_unrated": 1,
-    "score": 9.1,
-    "n_independent": 0,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "unknown"
-    ],
-    "top_tier": "T5",
-    "primary_cited": true,
-    "reasons": [
-     "등급표에 없는 매체만 보도",
-     "최고 등급 미분류",
-     "정부·군 공식 발표 인용",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "547892f9e4e615a7"
-    ]
-   },
-   "articles": [
-    {
-     "id": "547892f9e4e615a7",
-     "title": "China ramping up military might for possible invasion of Taiwan, Pentagon says",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnBFaXlCNzY0LXJmYUZEN0g2SEdIdjNTQ2lxOEdER2VWdklxLUlFNEpkc3pYaGYzTHdyWkxWNWlOTW91cThxV3ZVczBNWG1UclVFWmdlSHBpUmhaWnh5ZzBEMmI1MDJRelk1RzJQc1NiSC1SU0NhemozZ0V0OERfOXBmQWxlc0tDdzgtT05KVHFVWi13dmcxNGlLSXZONXlnUVR4bFhaY1BTUm1TRDNVeg?oc=5",
-     "published": "2026-12-30T16:35:34Z",
-     "lang": "en",
-     "entities": [
-      "invasion",
-      "pentagon"
-     ],
-     "source_name": "Just The News",
-     "source_domain": "justthenews.com",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261230_739086",
    "headline": "黃齊元／外在因素交錯 台海危機升高",
    "headline_source": "聯合報",
@@ -5791,88 +5726,6 @@
    ]
   },
   {
-   "id": "evt_20261230_515012",
-   "headline": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
-   "headline_source": "中國新聞網",
-   "headline_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VkNoMGMtWGw2Z2xpWVdfSXgwRnRtVlMxa041cXNJM19TcVdkSkZMdWFWc3dVTWdoMWI1d0tqTEcyOTNIT2ltejhWUzQtc2xZVkhaT2V5SEJHeXVwdzNWTEpad01WVmxf?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-12-30T11:25:16Z",
-   "last_seen": "2026-12-30T12:11:00Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "state_only",
-    "grade_label": "발표 단독",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 21.0,
-    "n_independent": 1,
-    "n_articles": 2,
-    "n_domains": 2,
-    "blocs": [
-     "prc_state"
-    ],
-    "top_tier": "T3",
-    "primary_cited": false,
-    "reasons": [
-     "중국 관영 진영 단독 보도",
-     "최고 등급 관영·정부",
-     "中國新聞網 원고를 CCTV 中央電視台 가 전재 — 1곳으로 계산",
-     "중국 관영 발표만 존재"
-    ]
-   },
-   "perspectives": {
-    "prc": [
-     "71754d26de64a165",
-     "8f55cc4833e3a10c"
-    ],
-    "tw_west": []
-   },
-   "articles": [
-    {
-     "id": "71754d26de64a165",
-     "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VkNoMGMtWGw2Z2xpWVdfSXgwRnRtVlMxa041cXNJM19TcVdkSkZMdWFWc3dVTWdoMWI1d0tqTEcyOTNIT2ltejhWUzQtc2xZVkhaT2V5SEJHeXVwdzNWTEpad01WVmxf?oc=5",
-     "published": "2026-12-30T11:25:16Z",
-     "lang": "zh",
-     "entities": [
-      "coast_guard",
-      "east_china_sea"
-     ],
-     "source_name": "中國新聞網",
-     "source_domain": "chinanews.com.cn",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "중국 국영 통신사",
-     "hedged": false
-    },
-    {
-     "id": "8f55cc4833e3a10c",
-     "title": "[军事报道]中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kMlA1ZHhtWktZQVVqZUpyVkRldTVjM1BjaVVsQ0JkMHdqaGs4SjJrWDZ3XzNwSmk1NDRWNEpCbWsxcGs0NW1DM2FzM3hpVTlTbmRyUElzYVFYSTE1ZEZEVThEV0dVbTlhay0tOGpIQzdrc2Jjd2c?oc=5",
-     "published": "2026-12-30T12:11:00Z",
-     "lang": "zh",
-     "entities": [
-      "coast_guard",
-      "east_china_sea"
-     ],
-     "source_name": "CCTV 中央電視台",
-     "source_domain": "cctv.com",
-     "tier": "T3",
-     "tier_label": "관영·정부",
-     "bloc": "prc_state",
-     "bloc_label": "중국 관영",
-     "bias": "중국 국영 방송",
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261230_f50bfa",
    "headline": "Chinese Military Expands Exercises Around Taiwan… U.S. Department of Defense Says \"Joint Operations Strengthened\"",
    "headline_source": "재경일보",
@@ -5990,6 +5843,191 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "대만 범녹색(친민진당) 성향",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261230_515012",
+   "headline": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
+   "headline_source": "中國新聞網",
+   "headline_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VkNoMGMtWGw2Z2xpWVdfSXgwRnRtVlMxa041cXNJM19TcVdkSkZMdWFWc3dVTWdoMWI1d0tqTEcyOTNIT2ltejhWUzQtc2xZVkhaT2V5SEJHeXVwdzNWTEpad01WVmxf?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-30T11:25:16Z",
+   "last_seen": "2026-12-30T11:25:16Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "state_only",
+    "grade_label": "발표 단독",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 21.0,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "prc_state"
+    ],
+    "top_tier": "T3",
+    "primary_cited": false,
+    "reasons": [
+     "중국 관영 진영 단독 보도",
+     "최고 등급 관영·정부",
+     "中國新聞網 원고를 CCTV 中央電視台 가 전재 — 1곳으로 계산",
+     "중국 관영 발표만 존재"
+    ]
+   },
+   "perspectives": {
+    "prc": [
+     "71754d26de64a165"
+    ],
+    "tw_west": []
+   },
+   "articles": [
+    {
+     "id": "71754d26de64a165",
+     "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VkNoMGMtWGw2Z2xpWVdfSXgwRnRtVlMxa041cXNJM19TcVdkSkZMdWFWc3dVTWdoMWI1d0tqTEcyOTNIT2ltejhWUzQtc2xZVkhaT2V5SEJHeXVwdzNWTEpad01WVmxf?oc=5",
+     "published": "2026-12-30T11:25:16Z",
+     "lang": "zh",
+     "entities": [
+      "coast_guard",
+      "east_china_sea"
+     ],
+     "source_name": "中國新聞網",
+     "source_domain": "chinanews.com.cn",
+     "tier": "T3",
+     "tier_label": "관영·정부",
+     "bloc": "prc_state",
+     "bloc_label": "중국 관영",
+     "bias": "중국 국영 통신사",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261230_76ccce",
+   "headline": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
+   "headline_source": "Newswav",
+   "headline_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmhCamFfQmtZdXVMUUxVMnZuLXU5dWZtNW53NXlrMVMtTWRaZk5NRFF0LVAzSTliZGJNZUNVQXV0MGxpYWpweGNBVmpiYkVybGw0NHNNaDhJSUUybUZwVVhkNDJQQVY4eDRoWXd0VHlRRDJOWVFoM0t0NkJ6T0kwdXRxenkxcm5sY0ZXR0hOREtNYW54dHdQTklTWU9LTklEQzZDVjUwY0MzTllCaFp0ZC1iNTNiX2c?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-30T11:21:42Z",
+   "last_seen": "2026-12-30T11:21:42Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 9.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": true,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "정부·군 공식 발표 인용",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "cfc24ae3fdcba40c"
+    ]
+   },
+   "articles": [
+    {
+     "id": "cfc24ae3fdcba40c",
+     "title": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmhCamFfQmtZdXVMUUxVMnZuLXU5dWZtNW53NXlrMVMtTWRaZk5NRFF0LVAzSTliZGJNZUNVQXV0MGxpYWpweGNBVmpiYkVybGw0NHNNaDhJSUUybUZwVVhkNDJQQVY4eDRoWXd0VHlRRDJOWVFoM0t0NkJ6T0kwdXRxenkxcm5sY0ZXR0hOREtNYW54dHdQTklTWU9LTklEQzZDVjUwY0MzTllCaFp0ZC1iNTNiX2c?oc=5",
+     "published": "2026-12-30T11:21:42Z",
+     "lang": "en",
+     "entities": [
+      "pentagon",
+      "us_military"
+     ],
+     "source_name": "Newswav",
+     "source_domain": "newswav.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261230_15aeff",
+   "headline": "Chilling Pentagon report warns China’s Taiwan war games risk sparking US clash",
+   "headline_source": "The Independent",
+   "headline_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHFQN0ZjVlBxQjI2WG11Ry1BTy1OU0hBaktGbjlVTEZlNHZRSkVLWUR2MUc3bk90R1gySUw4cTF1RW1GRFBnU3cxSnFtODRkREwwMzhWbjE1NEF5OU9nZ3hmZk4zdnltQzFYV0RMd0FzMVpHYWZYcXE5RTVtZEs3T3JkVEI2ek95T1ZFel8xS01zWWwxaE5j?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-30T11:21:00Z",
+   "last_seen": "2026-12-30T11:21:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 32.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": true,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간",
+     "정부·군 공식 발표 인용"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "a24f9f688b31c25c"
+    ]
+   },
+   "articles": [
+    {
+     "id": "a24f9f688b31c25c",
+     "title": "Chilling Pentagon report warns China’s Taiwan war games risk sparking US clash",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHFQN0ZjVlBxQjI2WG11Ry1BTy1OU0hBaktGbjlVTEZlNHZRSkVLWUR2MUc3bk90R1gySUw4cTF1RW1GRFBnU3cxSnFtODRkREwwMzhWbjE1NEF5OU9nZ3hmZk4zdnltQzFYV0RMd0FzMVpHYWZYcXE5RTVtZEs3T3JkVEI2ek95T1ZFel8xS01zWWwxaE5j?oc=5",
+     "published": "2026-12-30T11:21:00Z",
+     "lang": "en",
+     "entities": [
+      "pentagon",
+      "tabletop_wargame"
+     ],
+     "source_name": "The Independent",
+     "source_domain": "independent.co.uk",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
      "hedged": false
     }
    ]
@@ -7090,104 +7128,6 @@
    ]
   },
   {
-   "id": "evt_20261229_e0b573",
-   "headline": "Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan",
-   "headline_source": "Anadolu Ajansı",
-   "headline_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGJZT3FPSUdBT2xRVXdfelEzVzRZMGJxMnBKUkwzQUtJeWhaYXdTVzFUMDZLa1JsTEV6aE85bWp1TnJmWGlIUGU3eWROS0xGUzFTd3lkSDZDTWVuRGZjZ3BWVlhMRDFsZTF3SGlYdGJ5OEJYMVNoTVlIN1hpaG5pMkc3TEYyY3lwaTMwTGNkRGx0TlgxVXc1c3dMQ3NOX0pTVVJFaXFxdTJ0NlloRUFyaWM3UW14ZlZLWl93cHA3TWFxZjZlNjVWTDd4ZW1iVEdOa3VzNmxR?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2026-12-29T23:30:20Z",
-   "last_seen": "2026-12-30T09:05:56Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "unrated",
-    "grade_label": "출처 미확인",
-    "n_originals": 1,
-    "n_unrated": 1,
-    "score": 13.7,
-    "n_independent": 0,
-    "n_articles": 4,
-    "n_domains": 4,
-    "blocs": [
-     "unknown"
-    ],
-    "top_tier": "T5",
-    "primary_cited": true,
-    "reasons": [
-     "등급표에 없는 매체만 보도",
-     "최고 등급 미분류",
-     "정부·군 공식 발표 인용",
-     "Anadolu Ajansı 원고를 Hindustan Times·Yeni Safak English·Türkiye Today 가 전재 — 1곳으로 계산",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "e99ecf8e8cc7570c",
-     "547a3b3683245ed1",
-     "2130c84f176fb951"
-    ]
-   },
-   "articles": [
-    {
-     "id": "e99ecf8e8cc7570c",
-     "title": "Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGJZT3FPSUdBT2xRVXdfelEzVzRZMGJxMnBKUkwzQUtJeWhaYXdTVzFUMDZLa1JsTEV6aE85bWp1TnJmWGlIUGU3eWROS0xGUzFTd3lkSDZDTWVuRGZjZ3BWVlhMRDFsZTF3SGlYdGJ5OEJYMVNoTVlIN1hpaG5pMkc3TEYyY3lwaTMwTGNkRGx0TlgxVXc1c3dMQ3NOX0pTVVJFaXFxdTJ0NlloRUFyaWM3UW14ZlZLWl93cHA3TWFxZjZlNjVWTDd4ZW1iVEdOa3VzNmxR?oc=5",
-     "published": "2026-12-29T23:30:20Z",
-     "lang": "en",
-     "entities": [
-      "pentagon"
-     ],
-     "source_name": "Anadolu Ajansı",
-     "source_domain": "aa.com.tr",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "547a3b3683245ed1",
-     "title": "US report warns of China's expanding military capabilities, rising military pressure around Taiwan | World News",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTmlNODc2NTU0SHJFdmlPY05POTh2N256eWd4Uk5BbWdRV1hJVkVwS2VnQTFaZHdnRDBub1NJdVFwaHlZVFdvZnFIZkIzWVV0SWhLTmNJMHNPYlhzMU9TOXdHVkE1MTF4RFJJcmdNNHlJWUVLdFg1a0F6WG9UMU1aZ0ZQT1RfUGdXVGpDWlRmbUVidGEyNmQwUHRZNDVEM252RzQyZXRrRjRxSjhBSnk1MF9ObFpKbFJRQ2stSjd3SURKMmt4ZjNha0o2dU5pNk15VFhLaFJyX19kT0dGcmZ2LVBfUVZlcHk5dkZvS21mejDSAfYBQVVfeXFMUHFaaFQ3Z3BYNU9mOHlVYVNIVjJaR0FUc1RtTDZxdUJRQlpubVM4eDNfS283cVpPN3NkRXo3blRqMnc2Rkc0a0RSRFc2eWdGMlVGaS1YaEdHSm9pRDRkOUl5UHRFMU9iX3poMnNtblBTdWZLLUFfY1ZWNFZhbDFnT0dhVHBxX1ZwR25RMnhtS0lLQXRfZUI4bkh0OWpTRGFLWmpwR3dUZXNTLTk2WmZ4bjlPeW9HZ19keFFaVi13RlJyRVhlZFB1eGdUeF9HYXRRamZIdkpNaHU0TlBxb0p1eUVRZjZoSEpXXzY4Mlk4RXpiVXNWajZn?oc=5",
-     "published": "2026-12-30T05:29:53Z",
-     "lang": "en",
-     "entities": [],
-     "source_name": "Hindustan Times",
-     "source_domain": "hindustantimes.com",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    },
-    {
-     "id": "2130c84f176fb951",
-     "title": "Pentagon warns of China’s expanding military, increasing pressure on Taiwan | America News",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUFRYUFKcDJrMW1wQ2xzQzllanNRVzVXcEZvNU1zMVpLWkdLTEtsWVEzZUhncTVJVS1JUzQzUkxYSjkzallCRUloZlpjanNnTEVRMXNWWnMzMGVYcXdXNXdxWXh4SXNKRWNXOW1Za0RTQVVpZFBKcFFnbVpyUjVZaEtmWC10N1lWZGY3OFM0MFBCektTcFlpZEdrQWhHSVNhdENRd09XeHlta29lN0VEckV3?oc=5",
-     "published": "2026-12-30T09:05:56Z",
-     "lang": "en",
-     "entities": [
-      "pentagon"
-     ],
-     "source_name": "Yeni Safak English",
-     "source_domain": "en.yenisafak.com",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20261230_c89c6a",
    "headline": "Differences in systems no obstacle to cross-Strait reunification: spokeswoman",
    "headline_source": "China Daily",
@@ -8226,6 +8166,85 @@
    ]
   },
   {
+   "id": "evt_20261229_d968d1",
+   "headline": "Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan",
+   "headline_source": "Anadolu Ajansı",
+   "headline_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGJZT3FPSUdBT2xRVXdfelEzVzRZMGJxMnBKUkwzQUtJeWhaYXdTVzFUMDZLa1JsTEV6aE85bWp1TnJmWGlIUGU3eWROS0xGUzFTd3lkSDZDTWVuRGZjZ3BWVlhMRDFsZTF3SGlYdGJ5OEJYMVNoTVlIN1hpaG5pMkc3TEYyY3lwaTMwTGNkRGx0TlgxVXc1c3dMQ3NOX0pTVVJFaXFxdTJ0NlloRUFyaWM3UW14ZlZLWl93cHA3TWFxZjZlNjVWTDd4ZW1iVEdOa3VzNmxR?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2026-12-29T23:30:20Z",
+   "last_seen": "2026-12-30T05:29:53Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 12.7,
+    "n_independent": 0,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": true,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "정부·군 공식 발표 인용",
+     "Anadolu Ajansı 원고를 Hindustan Times 가 전재 — 1곳으로 계산",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "e99ecf8e8cc7570c",
+     "547a3b3683245ed1"
+    ]
+   },
+   "articles": [
+    {
+     "id": "e99ecf8e8cc7570c",
+     "title": "Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGJZT3FPSUdBT2xRVXdfelEzVzRZMGJxMnBKUkwzQUtJeWhaYXdTVzFUMDZLa1JsTEV6aE85bWp1TnJmWGlIUGU3eWROS0xGUzFTd3lkSDZDTWVuRGZjZ3BWVlhMRDFsZTF3SGlYdGJ5OEJYMVNoTVlIN1hpaG5pMkc3TEYyY3lwaTMwTGNkRGx0TlgxVXc1c3dMQ3NOX0pTVVJFaXFxdTJ0NlloRUFyaWM3UW14ZlZLWl93cHA3TWFxZjZlNjVWTDd4ZW1iVEdOa3VzNmxR?oc=5",
+     "published": "2026-12-29T23:30:20Z",
+     "lang": "en",
+     "entities": [
+      "pentagon"
+     ],
+     "source_name": "Anadolu Ajansı",
+     "source_domain": "aa.com.tr",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "547a3b3683245ed1",
+     "title": "US report warns of China's expanding military capabilities, rising military pressure around Taiwan | World News",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTmlNODc2NTU0SHJFdmlPY05POTh2N256eWd4Uk5BbWdRV1hJVkVwS2VnQTFaZHdnRDBub1NJdVFwaHlZVFdvZnFIZkIzWVV0SWhLTmNJMHNPYlhzMU9TOXdHVkE1MTF4RFJJcmdNNHlJWUVLdFg1a0F6WG9UMU1aZ0ZQT1RfUGdXVGpDWlRmbUVidGEyNmQwUHRZNDVEM252RzQyZXRrRjRxSjhBSnk1MF9ObFpKbFJRQ2stSjd3SURKMmt4ZjNha0o2dU5pNk15VFhLaFJyX19kT0dGcmZ2LVBfUVZlcHk5dkZvS21mejDSAfYBQVVfeXFMUHFaaFQ3Z3BYNU9mOHlVYVNIVjJaR0FUc1RtTDZxdUJRQlpubVM4eDNfS283cVpPN3NkRXo3blRqMnc2Rkc0a0RSRFc2eWdGMlVGaS1YaEdHSm9pRDRkOUl5UHRFMU9iX3poMnNtblBTdWZLLUFfY1ZWNFZhbDFnT0dhVHBxX1ZwR25RMnhtS0lLQXRfZUI4bkh0OWpTRGFLWmpwR3dUZXNTLTk2WmZ4bjlPeW9HZ19keFFaVi13RlJyRVhlZFB1eGdUeF9HYXRRamZIdkpNaHU0TlBxb0p1eUVRZjZoSEpXXzY4Mlk4RXpiVXNWajZn?oc=5",
+     "published": "2026-12-30T05:29:53Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Hindustan Times",
+     "source_domain": "hindustantimes.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261230_c8d7d6",
    "headline": "川普把台灣當籌碼？外媒曝台海戰爭慘痛代價 美中都難全身而退",
    "headline_source": "自由時報",
@@ -8281,68 +8300,6 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "대만 범녹색(친민진당) 성향",
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261230_a23122",
-   "headline": "中共4海警船再闖金門海域 台海巡署譴責",
-   "headline_source": "大紀元 Epoch Times",
-   "headline_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44TngtODRNUXZnWWpfZU54ZjFweGVSRUpMczMyck9SZERmN0tKNE1abHhQZ29FUGFuUEtrcXljQUpwcXhlU0F5eDlWaHBfQjFLMHNXTzBZa0hpRVpxU1RlSzNR0gFnQVVfeXFMTURIRXJoUkV1U0lhNDhWVzlvVVZMcUE2ajlBc2p6V2lrOEJFUGpVcXJoWjdUWW9VMk5SZU56eHNla0JpbnpWbjVQVHkxa0M4aHItVmJZZG9PZXVoamhwOXZ5MWQweTFENA?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-12-30T05:16:00Z",
-   "last_seen": "2026-12-30T05:16:00Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "partisan",
-    "grade_label": "성향 단독",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 16.5,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "independent"
-    ],
-    "top_tier": "T4",
-    "primary_cited": false,
-    "reasons": [
-     "독립 출처 1곳",
-     "최고 등급 성향 매체"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "3e334a21d712fae7"
-    ]
-   },
-   "articles": [
-    {
-     "id": "3e334a21d712fae7",
-     "title": "中共4海警船再闖金門海域 台海巡署譴責",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44TngtODRNUXZnWWpfZU54ZjFweGVSRUpMczMyck9SZERmN0tKNE1abHhQZ29FUGFuUEtrcXljQUpwcXhlU0F5eDlWaHBfQjFLMHNXTzBZa0hpRVpxU1RlSzNR0gFnQVVfeXFMTURIRXJoUkV1U0lhNDhWVzlvVVZMcUE2ajlBc2p6V2lrOEJFUGpVcXJoWjdUWW9VMk5SZU56eHNla0JpbnpWbjVQVHkxa0M4aHItVmJZZG9PZXVoamhwOXZ5MWQweTFENA?oc=5",
-     "published": "2026-12-30T05:16:00Z",
-     "lang": "zh",
-     "entities": [
-      "coast_guard",
-      "condemn",
-      "kinmen",
-      "taiwan_strait"
-     ],
-     "source_name": "大紀元 Epoch Times",
-     "source_domain": "epochtimes.com",
-     "tier": "T4",
-     "tier_label": "성향 매체",
-     "bloc": "independent",
-     "bloc_label": "독립",
-     "bias": "파룬궁 계열·강한 반중공 논조",
      "hedged": false
     }
    ]
@@ -9881,11 +9838,11 @@
   {
    "id": "evt_20261229_395ec4",
    "headline": "快評：特朗普心目中的台海現狀是什麼？",
-   "headline_source": "中國評論新聞",
-   "headline_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByUVRnUzFWZS1rLWtQVHdBWWpDV05CRmc0N0tBYnlaeXRGRTZOa3huaVVSVHppVmZjSGVtMkd6QUVPTy1zQlpYWkdfZUJqTUh4dDFjM05relhYV3ZEMFhCX1NR?oc=5",
+   "headline_source": "www.crntt.tw",
+   "headline_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5reDcxSEhJWTZwbHc1b1VSTWpQempPb0ZGZ1ZMZ3BPQjdSckFSa1laY1ZrT1pUT2hQWU1ob0dDb2JLQTc5akM0T2E4RVBiR3k5TGtxNHB3LUc?oc=5",
    "headline_lang": "zh",
-   "first_seen": "2026-12-29T17:55:59Z",
-   "last_seen": "2026-12-29T17:55:59Z",
+   "first_seen": "2026-12-29T17:56:00Z",
+   "last_seen": "2026-12-29T17:56:00Z",
    "langs": [
     "zh"
    ],
@@ -9921,16 +9878,16 @@
     {
      "id": "3d655036b4230a42",
      "title": "快評：特朗普心目中的台海現狀是什麼？",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByUVRnUzFWZS1rLWtQVHdBWWpDV05CRmc0N0tBYnlaeXRGRTZOa3huaVVSVHppVmZjSGVtMkd6QUVPTy1zQlpYWkdfZUJqTUh4dDFjM05relhYV3ZEMFhCX1NR?oc=5",
-     "published": "2026-12-29T17:55:59Z",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5reDcxSEhJWTZwbHc1b1VSTWpQempPb0ZGZ1ZMZ3BPQjdSckFSa1laY1ZrT1pUT2hQWU1ob0dDb2JLQTc5akM0T2E4RVBiR3k5TGtxNHB3LUc?oc=5",
+     "published": "2026-12-29T17:56:00Z",
      "lang": "zh",
      "entities": [
       "status_quo",
       "taiwan_strait",
       "trump"
      ],
-     "source_name": "中國評論新聞",
-     "source_domain": "crntt.com",
+     "source_name": "www.crntt.tw",
+     "source_domain": "crntt.tw",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
@@ -11042,6 +10999,68 @@
      "bloc": "unknown",
      "bloc_label": "미분류",
      "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20261229_48fa09",
+   "headline": "台海若遭封鎖怎麼補給？美軍研發「毒梟半潛艇」運糧彈藥",
+   "headline_source": "自由時報",
+   "headline_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tVlhkQUN3NGxIaUxNSlF2YjBhSk5UU0dBdVI5Z2JXUDhsYWsxWDRjMVM4TXhRT0lUdFpkR0NDeGxTZjZjNVVLRl9UUVhvYndqcTNRdTBjQzREcEpuU2lKNdIBZkFVX3lxTFBnQkZCWmZacERxN2s1RW5FVEpsOWh4c3ZWNUZfUzZsQ0s4RkU4SVI1QXFRcWR1Qy1HQjAzUWNlc0JYUlZJdXF5dm5BWkhLMjVfZ1dSTTRPMS1IOEdaQU9LV01iUk5RUQ?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-29T08:12:00Z",
+   "last_seen": "2026-12-29T08:12:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "da1c7f56c65a90a2"
+    ]
+   },
+   "articles": [
+    {
+     "id": "da1c7f56c65a90a2",
+     "title": "台海若遭封鎖怎麼補給？美軍研發「毒梟半潛艇」運糧彈藥",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tVlhkQUN3NGxIaUxNSlF2YjBhSk5UU0dBdVI5Z2JXUDhsYWsxWDRjMVM4TXhRT0lUdFpkR0NDeGxTZjZjNVVLRl9UUVhvYndqcTNRdTBjQzREcEpuU2lKNdIBZkFVX3lxTFBnQkZCWmZacERxN2s1RW5FVEpsOWh4c3ZWNUZfUzZsQ0s4RkU4SVI1QXFRcWR1Qy1HQjAzUWNlc0JYUlZJdXF5dm5BWkhLMjVfZ1dSTTRPMS1IOEdaQU9LV01iUk5RUQ?oc=5",
+     "published": "2026-12-29T08:12:00Z",
+     "lang": "zh",
+     "entities": [
+      "blockade",
+      "submarine",
+      "taiwan_strait",
+      "us_military"
+     ],
+     "source_name": "自由時報",
+     "source_domain": "ltn.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범녹색(친민진당) 성향",
      "hedged": false
     }
    ]
@@ -19159,6 +19178,67 @@
    ]
   },
   {
+   "id": "evt_20261224_33b99e",
+   "headline": "演習級的日常：2026年中共公務船在臺海周邊活動的常態化",
+   "headline_source": "國防安全研究院",
+   "headline_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UbjZ6Y1BBTUZNbTVYQXpBQ1NzR0gyVTVQRVNLX3ZLakFZUHRtRG9xVWZ5ajlkUDZTRU95UHZlRlk4OHFYTEFDZjdEc2Z0RXl5LUhxbkdzUk51Y1lCZnZOZXJEc2EwOVdodWc?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2026-12-24T08:00:00Z",
+   "last_seen": "2026-12-24T08:00:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "e4936eb78fe41a2a"
+    ]
+   },
+   "articles": [
+    {
+     "id": "e4936eb78fe41a2a",
+     "title": "演習級的日常：2026年中共公務船在臺海周邊活動的常態化",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UbjZ6Y1BBTUZNbTVYQXpBQ1NzR0gyVTVQRVNLX3ZLakFZUHRtRG9xVWZ5ajlkUDZTRU95UHZlRlk4OHFYTEFDZjdEc2Z0RXl5LUhxbkdzUk51Y1lCZnZOZXJEc2EwOVdodWc?oc=5",
+     "published": "2026-12-24T08:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "military_drill",
+      "taiwan_strait"
+     ],
+     "source_name": "國防安全研究院",
+     "source_domain": "indsr.org.tw",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20261224_430797",
    "headline": "Nailong wins hearts among young people across the Taiwan Strait",
    "headline_source": "China Daily",
@@ -20289,67 +20369,6 @@
      "entities": [],
      "source_name": "The Strategist | ASPI's analysis and commentary site",
      "source_domain": "aspistrategist.org.au",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20261224_33b99e",
-   "headline": "演習級的日常：2026年中共公務船在臺海周邊活動的常態化",
-   "headline_source": "國防安全研究院",
-   "headline_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UbjZ6Y1BBTUZNbTVYQXpBQ1NzR0gyVTVQRVNLX3ZLakFZUHRtRG9xVWZ5ajlkUDZTRU95UHZlRlk4OHFYTEFDZjdEc2Z0RXl5LUhxbkdzUk51Y1lCZnZOZXJEc2EwOVdodWc?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2026-12-24T00:02:37Z",
-   "last_seen": "2026-12-24T00:02:37Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "unrated",
-    "grade_label": "출처 미확인",
-    "n_originals": 1,
-    "n_unrated": 1,
-    "score": 2.1,
-    "n_independent": 0,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "unknown"
-    ],
-    "top_tier": "T5",
-    "primary_cited": false,
-    "reasons": [
-     "등급표에 없는 매체만 보도",
-     "최고 등급 미분류",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "e4936eb78fe41a2a"
-    ]
-   },
-   "articles": [
-    {
-     "id": "e4936eb78fe41a2a",
-     "title": "演習級的日常：2026年中共公務船在臺海周邊活動的常態化",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UbjZ6Y1BBTUZNbTVYQXpBQ1NzR0gyVTVQRVNLX3ZLakFZUHRtRG9xVWZ5ajlkUDZTRU95UHZlRlk4OHFYTEFDZjdEc2Z0RXl5LUhxbkdzUk51Y1lCZnZOZXJEc2EwOVdodWc?oc=5",
-     "published": "2026-12-24T00:02:37Z",
-     "lang": "zh",
-     "entities": [
-      "military_drill",
-      "taiwan_strait"
-     ],
-     "source_name": "國防安全研究院",
-     "source_domain": "indsr.org.tw",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
