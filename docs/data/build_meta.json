@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01T23:43:49Z",
- "checked": "2027-01-01",
- "duration_sec": 32.5,
+ "updated": "2027-01-02T06:28:38Z",
+ "checked": "2027-01-02",
+ "duration_sec": 33.2,
  "rolling_days": 14,
- "n_events": 494,
- "n_articles": 538,
+ "n_events": 497,
+ "n_articles": 542,
  "grades": {
-  "B": 34,
-  "D": 261,
-  "C": 199
+  "D": 265,
+  "C": 198,
+  "B": 34
  },
- "cross_language_events": 1,
+ "cross_language_events": 2,
  "tension_error": null,
  "archive_months": [
   "2026-12",
@@ -19,10 +19,10 @@
  "all_feeds_failed": false,
  "tier_articles": {
   "T1": 27,
-  "T2": 206,
+  "T2": 205,
   "T3": 71,
   "T4": 13,
-  "T5": 200,
+  "T5": 205,
   "TA": 1
  },
  "t1_domains": [
@@ -45,7 +45,7 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 21,
+   "n_adopted": 24,
    "newest": "2027-01-01T18:54:00+00:00",
    "stale": false,
    "error": null
@@ -58,8 +58,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 47,
-   "newest": "2027-01-01T22:48:39+00:00",
+   "n_adopted": 49,
+   "newest": "2027-01-02T04:53:26+00:00",
    "stale": false,
    "error": null
   },
@@ -71,8 +71,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 19,
-   "newest": "2027-01-01T06:27:32+00:00",
+   "n_adopted": 21,
+   "newest": "2027-01-02T01:59:00+00:00",
    "stale": false,
    "error": null
   },
@@ -84,8 +84,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 75,
-   "newest": "2027-01-01T15:36:23+00:00",
+   "n_adopted": 74,
+   "newest": "2027-01-02T06:07:00+00:00",
    "stale": false,
    "error": null
   },
@@ -98,7 +98,7 @@
    "http": 200,
    "n_entries": 100,
    "n_adopted": 7,
-   "newest": "2027-01-01T11:49:00+00:00",
+   "newest": "2027-01-02T04:37:00+00:00",
    "stale": false,
    "error": null
   },
@@ -110,8 +110,8 @@
    "health": "ok",
    "http": 200,
    "n_entries": 100,
-   "n_adopted": 10,
-   "newest": "2027-01-01T22:44:08+00:00",
+   "n_adopted": 3,
+   "newest": "2027-01-02T05:27:00+00:00",
    "stale": false,
    "error": null
   },
@@ -122,9 +122,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 39,
+   "n_entries": 42,
    "n_adopted": 4,
-   "newest": "2027-01-01T11:24:46+00:00",
+   "newest": "2027-01-02T04:03:12+00:00",
    "stale": false,
    "error": null
   },
@@ -150,7 +150,7 @@
    "http": 200,
    "n_entries": 50,
    "n_adopted": 4,
-   "newest": "2027-01-01T22:00:18+00:00",
+   "newest": "2027-01-02T05:36:03+00:00",
    "stale": false,
    "error": null
   },
@@ -163,7 +163,7 @@
    "http": 200,
    "n_entries": 30,
    "n_adopted": 0,
-   "newest": "2027-01-01T23:04:00+00:00",
+   "newest": "2027-01-02T05:19:00+00:00",
    "stale": false,
    "error": null
   },
@@ -200,9 +200,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 104,
+   "n_entries": 102,
    "n_adopted": 0,
-   "newest": "2027-01-01T21:42:51+00:00",
+   "newest": "2027-01-02T06:12:43+00:00",
    "stale": false,
    "error": null
   },
@@ -213,9 +213,9 @@
    "status": "ok",
    "health": "ok",
    "http": 200,
-   "n_entries": 18,
+   "n_entries": 17,
    "n_adopted": 0,
-   "newest": "2027-01-01T22:23:24+00:00",
+   "newest": "2027-01-02T02:33:52+00:00",
    "stale": false,
    "error": null
   },
@@ -228,7 +228,7 @@
    "http": 200,
    "n_entries": 25,
    "n_adopted": 0,
-   "newest": "2027-01-01T23:14:56+00:00",
+   "newest": "2027-01-02T06:01:19+00:00",
    "stale": false,
    "error": null
   },
@@ -263,6 +263,16 @@
    "sample_title": "The Pentagon warns about China's military preparations for a possible invasion o"
   },
   {
+   "domain": "crntt.tw",
+   "n_articles": 5,
+   "sample_title": "快評：特朗普心目中的台海現狀是什麼？"
+  },
+  {
+   "domain": "thedefensepost.com",
+   "n_articles": 4,
+   "sample_title": "Lai Says Taiwan Must Keep Boosting Defenses as China’s Threats Escalate"
+  },
+  {
    "domain": "news.nextapple.com",
    "n_articles": 4,
    "sample_title": "從蔣中正「清黨」到共軍建軍百年 解放軍目標：具備攻台能力"
@@ -278,24 +288,14 @@
    "sample_title": "發表新年談話！賴清德宣示維護台海現狀：追求民主不應被視為挑釁 | 政治快訊 | 要聞"
   },
   {
-   "domain": "crntt.com",
-   "n_articles": 4,
-   "sample_title": "南海與台海危險關聯 美專家：美國不應陷入台海漩渦"
-  },
-  {
-   "domain": "crntt.tw",
-   "n_articles": 4,
-   "sample_title": "快評：特朗普心目中的台海現狀是什麼？"
-  },
-  {
    "domain": "facebook.com",
    "n_articles": 3,
    "sample_title": "【五角大廈報告曝！ 解放軍曾演練「阻止美軍介入台海」】 在2027年解放軍建軍百年之際... （#豬頭皮）"
   },
   {
-   "domain": "thedefensepost.com",
+   "domain": "crntt.com",
    "n_articles": 3,
-   "sample_title": "Pentagon Says China Kept Refining Taiwan Invasion Options Throughout 2025"
+   "sample_title": "南海與台海危險關聯 美專家：美國不應陷入台海漩渦"
   },
   {
    "domain": "finance.biggo.com.tw",
