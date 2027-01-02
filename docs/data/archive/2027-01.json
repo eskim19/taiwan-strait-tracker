@@ -1,15 +1,296 @@
 {
  "month": "2027-01",
- "n_events": 51,
+ "n_events": 56,
  "events": [
+  {
+   "id": "evt_20270101_f43bae",
+   "headline": "鄭麗文許下新年八願 盼朝野和解、台海長久和平",
+   "headline_source": "臺灣導報",
+   "headline_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWRlI3YnpMY0ZZNjhIQmlMQ1ZSOVVnSkFpSUVranRPMWNUTUY4YVhMZTRyb3BxX25SNzliN1ljTDkyWW9CYzBpMmFqb0lqalF4UmZzVw?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2027-01-01T11:16:06Z",
+   "last_seen": "2027-01-02T15:34:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 8.4,
+    "n_independent": 0,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "臺灣導報 원고를 威傳媒 가 전재 — 1곳으로 계산",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "90865ee4bdbd834a",
+     "647758f5ba866bb3"
+    ]
+   },
+   "articles": [
+    {
+     "id": "90865ee4bdbd834a",
+     "title": "鄭麗文許下新年八願 盼朝野和解、台海長久和平",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWRlI3YnpMY0ZZNjhIQmlMQ1ZSOVVnSkFpSUVranRPMWNUTUY4YVhMZTRyb3BxX25SNzliN1ljTDkyWW9CYzBpMmFqb0lqalF4UmZzVw?oc=5",
+     "published": "2027-01-01T11:16:06Z",
+     "lang": "zh",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "臺灣導報",
+     "source_domain": "taiwanreports.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "647758f5ba866bb3",
+     "title": "鄭麗文元旦升旗許「新年八願」 再向賴清德遞橄欖枝 盼朝野和解、回到九二共識、台海長久和平",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93Ym9rSnY0YU0xQnotYUl1NUh6YkNkajg0eGhLZV9fd0VNMWhhMmpWTkhpamlBYjNfb1FyUktfSDhlN1B1WXU4eFpB?oc=5",
+     "published": "2027-01-02T15:34:00Z",
+     "lang": "zh",
+     "entities": [
+      "1992_consensus",
+      "lai_chingte",
+      "taiwan_strait"
+     ],
+     "source_name": "威傳媒",
+     "source_domain": "winnews.com.tw",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20270102_b99c67",
+   "headline": "Taiwan accuses China of expanding military, maritime pressure across the Indo-Pacific region",
+   "headline_source": "ANI",
+   "headline_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcENDTFlaQTJ5eGZHdGg5XzlDSlNmWi1TNG42ZUp4N0sxUnpJQy1GdzRKVlhtOThfd0dlZzE1VXNsUmE0OHFFU1JwQUJQSGN3ZlpkTUF5ZC1QLUJZakk4R1hYNkw2bzNJMDRSS1VkOWhjeWphRV9VVWRFbTFnMmstWlZxdlM1M0JVanROckE1OFVRWWdkenh6MWlEOUw5SndrTUF1Y3pqX2RtRnhsMzFJSVpPUDlfcVZrd1N3U2dSRFpaQV9ZSFhqenFtOEFxb05aWHNhWHoyQWY5aVI0LUE?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2027-01-02T12:31:00Z",
+   "last_seen": "2027-01-02T13:14:05Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "B",
+    "d_reason": null,
+    "grade_label": "개연적",
+    "n_originals": 2,
+    "n_unrated": 1,
+    "score": 31.5,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "independent",
+     "unknown"
+    ],
+    "top_tier": "T1",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 통신사·공영",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "309cc76ab1294e3e",
+     "ea34ebc603b9a4d0"
+    ]
+   },
+   "articles": [
+    {
+     "id": "309cc76ab1294e3e",
+     "title": "Taiwan accuses China of expanding military, maritime pressure across the Indo-Pacific region",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcENDTFlaQTJ5eGZHdGg5XzlDSlNmWi1TNG42ZUp4N0sxUnpJQy1GdzRKVlhtOThfd0dlZzE1VXNsUmE0OHFFU1JwQUJQSGN3ZlpkTUF5ZC1QLUJZakk4R1hYNkw2bzNJMDRSS1VkOWhjeWphRV9VVWRFbTFnMmstWlZxdlM1M0JVanROckE1OFVRWWdkenh6MWlEOUw5SndrTUF1Y3pqX2RtRnhsMzFJSVpPUDlfcVZrd1N3U2dSRFpaQV9ZSFhqenFtOEFxb05aWHNhWHoyQWY5aVI0LUE?oc=5",
+     "published": "2027-01-02T12:31:00Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "ANI",
+     "source_domain": "aninews.in",
+     "tier": "T1",
+     "tier_label": "통신사·공영",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "ea34ebc603b9a4d0",
+     "title": "Taiwan accuses China of military expansion in Indo-Pacific | Tap to know more | Inshorts",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM25KRXlhZ2tpcnE0bXNTM2djNFJJWVpGajZUZ3RULXhSbGZWY0NoSEpIUEozX1REeDdJcXVSWUo4UDIxTkotTkdwcWphZDBRRGUxeUlvV0NOZWd1NF8yRVg4a2E0ZXlRZW1JR181b3pZWmw5S2YwbTFoV3hUdEtqVmVhdXlHZFRuNDFzZm8xRUdVQ1NMRnlCWDBDS21PLV85WTItWm5uZ9IBrAFBVV95cUxQMW5uSnJZX1NJSW1JVUs3eWRDbmxxR0pxUGlwYXdqLUp0MEo4Vi1TSkpkQzBLMUpSbkU2ZkZTbnRrVnhxSFFjTllQaUM1MFVBYndEdTktMDBTbVRGSnp5bzE0QS1JaVRBVnQ1NkRHUlBDckpaRUtBUzNkZXp1ZWMtZnZ6MjJlQ2xBRzVvUndlTDMtTEFEbVpjMlJaMHRNR2VqRGt5eXE4Tm56T19H?oc=5",
+     "published": "2027-01-02T13:14:05Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Inshorts",
+     "source_domain": "inshorts.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20270102_ae17b4",
+   "headline": "1/2國際晚報｜美軍打伊朗恐排擠台海防空！智庫估耗三分之二愛國者飛彈、蕭美琴密訪奧地利返台、阿聯酋航空一度停報到，杜拜多班機取消| 國際中心| 新聞",
+   "headline_source": "風傳媒",
+   "headline_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GWVFOQ2hSZXk3RHNhZWx3R1BEZGdXZmY3WW5RWnM0TVh5d25UeUlQOF9iSDlaRERhQ1hjR0tDY0ZKbFIxMVV5OS11NlhkQQ?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2027-01-02T10:00:00Z",
+   "last_seen": "2027-01-02T10:00:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "ebfd88fc363e7fe9"
+    ]
+   },
+   "articles": [
+    {
+     "id": "ebfd88fc363e7fe9",
+     "title": "1/2國際晚報｜美軍打伊朗恐排擠台海防空！智庫估耗三分之二愛國者飛彈、蕭美琴密訪奧地利返台、阿聯酋航空一度停報到，杜拜多班機取消| 國際中心| 新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GWVFOQ2hSZXk3RHNhZWx3R1BEZGdXZmY3WW5RWnM0TVh5d25UeUlQOF9iSDlaRERhQ1hjR0tDY0ZKbFIxMVV5OS11NlhkQQ?oc=5",
+     "published": "2027-01-02T10:00:00Z",
+     "lang": "zh",
+     "entities": [
+      "hsiao_bikhim",
+      "missile",
+      "taiwan_strait",
+      "us_military"
+     ],
+     "source_name": "風傳媒",
+     "source_domain": "storm.mg",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20270102_c09b5c",
+   "headline": "共軍擾台換招了？共機大減「公務船暴增225％」 海上動作藏玄機",
+   "headline_source": "TVBS",
+   "headline_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xUGFGY255ZjZVUDJaa2pRTFJiZUtvQ3ltXzNEaVVVQ21WeE1BMFA0aEk4S2F6VmIzNWhKTmJBaTVfaWpBVE1mV0pQSUlQSUE2Q2tJ?oc=5",
+   "headline_lang": "zh",
+   "first_seen": "2027-01-02T09:50:00Z",
+   "last_seen": "2027-01-02T09:50:00Z",
+   "langs": [
+    "zh"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "C",
+    "d_reason": null,
+    "grade_label": "단일 출처",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 25.8,
+    "n_independent": 1,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T2",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 주요 일간"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "b8d1d47c3c403553"
+    ]
+   },
+   "articles": [
+    {
+     "id": "b8d1d47c3c403553",
+     "title": "共軍擾台換招了？共機大減「公務船暴增225％」 海上動作藏玄機",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xUGFGY255ZjZVUDJaa2pRTFJiZUtvQ3ltXzNEaVVVQ21WeE1BMFA0aEk4S2F6VmIzNWhKTmJBaTVfaWpBVE1mV0pQSUlQSUE2Q2tJ?oc=5",
+     "published": "2027-01-02T09:50:00Z",
+     "lang": "zh",
+     "entities": [
+      "aircraft_sortie",
+      "incursion",
+      "pla"
+     ],
+     "source_name": "TVBS",
+     "source_domain": "tvbs.com.tw",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
   {
    "id": "evt_20270102_7f2245",
    "headline": "China’s military rise is no longer confined to the Taiwan Strait",
    "headline_source": "Sri Lanka Guardian",
    "headline_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlZ1a0ctUTh2ZHJWTFg4TnltYmo0bTRIakh6QkcyV3JZN2FTWmt0Y0lfbnVCalBWUnRQQVNnMTF2VWpBS3JsdFBpaGpNcUdxTmNuZUZrNFFiUHVnb0VMT054RVlBUldCM0hucmM5WFdRVTAwYXpqV1RkQ0FRaWhtQ0xfOVBCckxfT0MxSXBSTWg?oc=5",
    "headline_lang": "en",
-   "first_seen": "2027-01-02T04:53:26Z",
-   "last_seen": "2027-01-02T04:53:26Z",
+   "first_seen": "2027-01-02T05:09:37Z",
+   "last_seen": "2027-01-02T05:09:37Z",
    "langs": [
     "en"
    ],
@@ -46,7 +327,7 @@
      "id": "02dfdef19da9f56e",
      "title": "China’s military rise is no longer confined to the Taiwan Strait",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlZ1a0ctUTh2ZHJWTFg4TnltYmo0bTRIakh6QkcyV3JZN2FTWmt0Y0lfbnVCalBWUnRQQVNnMTF2VWpBS3JsdFBpaGpNcUdxTmNuZUZrNFFiUHVnb0VMT054RVlBUldCM0hucmM5WFdRVTAwYXpqV1RkQ0FRaWhtQ0xfOVBCckxfT0MxSXBSTWg?oc=5",
-     "published": "2027-01-02T04:53:26Z",
+     "published": "2027-01-02T05:09:37Z",
      "lang": "en",
      "entities": [
       "taiwan_strait"
@@ -242,6 +523,85 @@
      "bloc": "independent",
      "bloc_label": "독립",
      "bias": "홍콩 소재",
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20270101_566e94",
+   "headline": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+   "headline_source": "Reuters",
+   "headline_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2027-01-01T10:57:43Z",
+   "last_seen": "2027-01-02T01:59:28Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "B",
+    "d_reason": null,
+    "grade_label": "개연적",
+    "n_originals": 1,
+    "n_unrated": 0,
+    "score": 34.4,
+    "n_independent": 1,
+    "n_articles": 2,
+    "n_domains": 2,
+    "blocs": [
+     "independent"
+    ],
+    "top_tier": "T1",
+    "primary_cited": false,
+    "reasons": [
+     "독립 출처 1곳",
+     "최고 등급 통신사·공영",
+     "Reuters 원고를 AsiaOne 가 전재 — 1곳으로 계산"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "9133832073308956",
+     "b91eff7620ce696e"
+    ]
+   },
+   "articles": [
+    {
+     "id": "9133832073308956",
+     "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4?oc=5",
+     "published": "2027-01-01T10:57:43Z",
+     "lang": "en",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "Reuters",
+     "source_domain": "reuters.com",
+     "tier": "T1",
+     "tier_label": "통신사·공영",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
+     "hedged": false
+    },
+    {
+     "id": "b91eff7620ce696e",
+     "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says, Asia News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUE3eGNGVkl4elItOWY4UmFobkJ3clNwa3FMZmxQN2FPQXZySFk1ME9xZnA2cS1adFhTOUtsYUdMWGo0emZiZnN1OW01MHNiellESlBrUEZnN3BKRWN2bEVQMnpCZjhnOWFLTWZJUktzUmhnbS1lbGx4a2dWb0Nab3BTcGFza0dBblVJMHBGZzU5MHFOdFloand6a1ByZTZyTnc?oc=5",
+     "published": "2027-01-02T01:59:28Z",
+     "lang": "en",
+     "entities": [
+      "taiwan_strait"
+     ],
+     "source_name": "AsiaOne",
+     "source_domain": "asiaone.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": null,
      "hedged": false
     }
    ]
@@ -761,6 +1121,66 @@
    ]
   },
   {
+   "id": "evt_20270101_154129",
+   "headline": "China Targets Taiwan By 2027: US warns Beijing can defeat Taiwan; Taiwan boosts defence spending",
+   "headline_source": "inkl",
+   "headline_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGN1X3JtaHM1bFNjV2J3WjhqanAyS3lpVnFyWDlJZXRQQVo2OEw4N1Bmd1NTQXdiSHBrVmdUSmhoZ1VpOEV4NkgxSkVkRVRCN0drMlZJSFFDMWRKZU1uWFFXajRzaVE0eXNGNGhHR08xYTF5cXVWZExSWUQ0ZXNzeW01MjZjSjExbnhLR2d6VEtSaUIzREpURTJSdDJaOGczNURIMFdfWm0zakNoc2JGR29OYTBJSnFjYnk5SA?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2027-01-01T14:12:00Z",
+   "last_seen": "2027-01-01T14:12:00Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "4d9547121579cf1d"
+    ]
+   },
+   "articles": [
+    {
+     "id": "4d9547121579cf1d",
+     "title": "China Targets Taiwan By 2027: US warns Beijing can defeat Taiwan; Taiwan boosts defence spending",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGN1X3JtaHM1bFNjV2J3WjhqanAyS3lpVnFyWDlJZXRQQVo2OEw4N1Bmd1NTQXdiSHBrVmdUSmhoZ1VpOEV4NkgxSkVkRVRCN0drMlZJSFFDMWRKZU1uWFFXajRzaVE0eXNGNGhHR08xYTF5cXVWZExSWUQ0ZXNzeW01MjZjSjExbnhLR2d6VEtSaUIzREpURTJSdDJaOGczNURIMFdfWm0zakNoc2JGR29OYTBJSnFjYnk5SA?oc=5",
+     "published": "2027-01-01T14:12:00Z",
+     "lang": "en",
+     "entities": [
+      "beijing"
+     ],
+     "source_name": "inkl",
+     "source_domain": "inkl.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
    "id": "evt_20270101_26f606",
    "headline": "批中國侵擾台灣海域「帶來風險」 歐盟：反對以武力脅迫改變台海現況",
    "headline_source": "三立新聞",
@@ -1242,66 +1662,6 @@
    ]
   },
   {
-   "id": "evt_20270101_c5a7b6",
-   "headline": "鄭麗文許下新年八願 盼朝野和解、台海長久和平",
-   "headline_source": "臺灣導報",
-   "headline_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWRlI3YnpMY0ZZNjhIQmlMQ1ZSOVVnSkFpSUVranRPMWNUTUY4YVhMZTRyb3BxX25SNzliN1ljTDkyWW9CYzBpMmFqb0lqalF4UmZzVw?oc=5",
-   "headline_lang": "zh",
-   "first_seen": "2027-01-01T11:16:06Z",
-   "last_seen": "2027-01-01T11:16:06Z",
-   "langs": [
-    "zh"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "D",
-    "d_reason": "unrated",
-    "grade_label": "출처 미확인",
-    "n_originals": 1,
-    "n_unrated": 1,
-    "score": 2.1,
-    "n_independent": 0,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "unknown"
-    ],
-    "top_tier": "T5",
-    "primary_cited": false,
-    "reasons": [
-     "등급표에 없는 매체만 보도",
-     "최고 등급 미분류",
-     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "90865ee4bdbd834a"
-    ]
-   },
-   "articles": [
-    {
-     "id": "90865ee4bdbd834a",
-     "title": "鄭麗文許下新年八願 盼朝野和解、台海長久和平",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWRlI3YnpMY0ZZNjhIQmlMQ1ZSOVVnSkFpSUVranRPMWNUTUY4YVhMZTRyb3BxX25SNzliN1ljTDkyWW9CYzBpMmFqb0lqalF4UmZzVw?oc=5",
-     "published": "2027-01-01T11:16:06Z",
-     "lang": "zh",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "臺灣導報",
-     "source_domain": "taiwanreports.com",
-     "tier": "T5",
-     "tier_label": "미분류",
-     "bloc": "unknown",
-     "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
    "id": "evt_20270101_9665bb",
    "headline": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
    "headline_source": "WFIW",
@@ -1356,65 +1716,6 @@
      "tier_label": "미분류",
      "bloc": "unknown",
      "bloc_label": "미분류",
-     "bias": null,
-     "hedged": false
-    }
-   ]
-  },
-  {
-   "id": "evt_20270101_566e94",
-   "headline": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
-   "headline_source": "Reuters",
-   "headline_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4?oc=5",
-   "headline_lang": "en",
-   "first_seen": "2027-01-01T10:57:43Z",
-   "last_seen": "2027-01-01T10:57:43Z",
-   "langs": [
-    "en"
-   ],
-   "cross_language": false,
-   "credibility": {
-    "grade": "B",
-    "d_reason": null,
-    "grade_label": "개연적",
-    "n_originals": 1,
-    "n_unrated": 0,
-    "score": 29.3,
-    "n_independent": 1,
-    "n_articles": 1,
-    "n_domains": 1,
-    "blocs": [
-     "independent"
-    ],
-    "top_tier": "T1",
-    "primary_cited": false,
-    "reasons": [
-     "독립 출처 1곳",
-     "최고 등급 통신사·공영"
-    ]
-   },
-   "perspectives": {
-    "prc": [],
-    "tw_west": [
-     "9133832073308956"
-    ]
-   },
-   "articles": [
-    {
-     "id": "9133832073308956",
-     "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4?oc=5",
-     "published": "2027-01-01T10:57:43Z",
-     "lang": "en",
-     "entities": [
-      "taiwan_strait"
-     ],
-     "source_name": "Reuters",
-     "source_domain": "reuters.com",
-     "tier": "T1",
-     "tier_label": "통신사·공영",
-     "bloc": "independent",
-     "bloc_label": "독립",
      "bias": null,
      "hedged": false
     }
@@ -2232,11 +2533,11 @@
   },
   {
    "id": "evt_20270101_029033",
-   "headline": "2027台海情勢升溫？賴清德：有信心也有能力守護主權",
-   "headline_source": "壹蘋新聞網",
-   "headline_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdjhfWG9zcTMzN3M2LXFXRUw1U3R3S0ZfVE0wZXgxZjE5UkZqcHNiekJKQ2FQRlFoVXFBT3RicmVVTURjVFZ1MEZOMUI5X2psd1dhalRaVXNWcmRzc0tDcGZGVXdVa0tabVBvVmFGR3d4TUt1TmtMZlJCRVBjTnVtaTVQUQ?oc=5",
+   "headline": "2027台海風險加劇？賴清德：有信心也有能力守護主權與安全",
+   "headline_source": "中國時報",
+   "headline_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyN1hoOWo2QWtDZFdGMDlXMU1WXzkzNVI4WjlCYUZRM2VLb2JLQ1hrZXBCQ1ZRVlRZMDczbTMtc0ZzR2MwTWxVcjF0bDlvbDFWUDdYWjl5Z3VYQkhIUW5wZlVia2c0SE9RNi1YeG13?oc=5",
    "headline_lang": "zh",
-   "first_seen": "2027-01-01T06:50:00Z",
+   "first_seen": "2027-01-01T03:05:59Z",
    "last_seen": "2027-01-01T06:50:00Z",
    "langs": [
     "zh"
@@ -2267,10 +2568,30 @@
    "perspectives": {
     "prc": [],
     "tw_west": [
+     "ea226984562bef57",
      "48af6e5491bfdee4"
     ]
    },
    "articles": [
+    {
+     "id": "ea226984562bef57",
+     "title": "2027台海風險加劇？賴清德：有信心也有能力守護主權與安全",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyN1hoOWo2QWtDZFdGMDlXMU1WXzkzNVI4WjlCYUZRM2VLb2JLQ1hrZXBCQ1ZRVlRZMDczbTMtc0ZzR2MwTWxVcjF0bDlvbDFWUDdYWjl5Z3VYQkhIUW5wZlVia2c0SE9RNi1YeG13?oc=5",
+     "published": "2027-01-01T03:05:59Z",
+     "lang": "zh",
+     "entities": [
+      "lai_chingte",
+      "taiwan_strait"
+     ],
+     "source_name": "中國時報",
+     "source_domain": "chinatimes.com",
+     "tier": "T2",
+     "tier_label": "주요 일간",
+     "bloc": "independent",
+     "bloc_label": "독립",
+     "bias": "대만 범파란(친국민당) 성향",
+     "hedged": false
+    },
     {
      "id": "48af6e5491bfdee4",
      "title": "2027台海情勢升溫？賴清德：有信心也有能力守護主權",
@@ -3127,6 +3448,64 @@
      ],
      "source_name": "NOWnews今日新聞",
      "source_domain": "nownews.com",
+     "tier": "T5",
+     "tier_label": "미분류",
+     "bloc": "unknown",
+     "bloc_label": "미분류",
+     "bias": null,
+     "hedged": false
+    }
+   ]
+  },
+  {
+   "id": "evt_20270101_a7a5da",
+   "headline": "Xi rings in 2027 eyeing Taiwan and a “world-class” army as China’s growth cools",
+   "headline_source": "Il Politico Web",
+   "headline_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODc5ODZoY0RaU3M4djNfajZYS1VfUFcwTUNhSEtjV1RZTzIyV0xkWThDSTFjUm1jQjJhaGY1d2dINk84Z1Y0SjUyc09rNmlnZ3lmZ0hLdXllYVFnc1pBdElMVmxUQk45cnRlMVk3RENjY3BqeVRDcUtFamdGVFVzTWd0a3loWVk?oc=5",
+   "headline_lang": "en",
+   "first_seen": "2027-01-01T00:37:16Z",
+   "last_seen": "2027-01-01T00:37:16Z",
+   "langs": [
+    "en"
+   ],
+   "cross_language": false,
+   "credibility": {
+    "grade": "D",
+    "d_reason": "unrated",
+    "grade_label": "출처 미확인",
+    "n_originals": 1,
+    "n_unrated": 1,
+    "score": 2.1,
+    "n_independent": 0,
+    "n_articles": 1,
+    "n_domains": 1,
+    "blocs": [
+     "unknown"
+    ],
+    "top_tier": "T5",
+    "primary_cited": false,
+    "reasons": [
+     "등급표에 없는 매체만 보도",
+     "최고 등급 미분류",
+     "미분류 매체 1곳 추가 보도(교차검증 미산입)"
+    ]
+   },
+   "perspectives": {
+    "prc": [],
+    "tw_west": [
+     "d2c9e0c501f678dd"
+    ]
+   },
+   "articles": [
+    {
+     "id": "d2c9e0c501f678dd",
+     "title": "Xi rings in 2027 eyeing Taiwan and a “world-class” army as China’s growth cools",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODc5ODZoY0RaU3M4djNfajZYS1VfUFcwTUNhSEtjV1RZTzIyV0xkWThDSTFjUm1jQjJhaGY1d2dINk84Z1Y0SjUyc09rNmlnZ3lmZ0hLdXllYVFnc1pBdElMVmxUQk45cnRlMVk3RENjY3BqeVRDcUtFamdGVFVzTWd0a3loWVk?oc=5",
+     "published": "2027-01-01T00:37:16Z",
+     "lang": "en",
+     "entities": [],
+     "source_name": "Il Politico Web",
+     "source_domain": "ilpoliticoweb.it",
      "tier": "T5",
      "tier_label": "미분류",
      "bloc": "unknown",
